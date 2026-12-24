@@ -89,7 +89,7 @@ async function init(mode, auto) {
     Promise.all(names.map(n => fetchCachedBytes('./onnx/' + n + '.onnx', cache)))
   ]);
   fetchMs = now() - fetchStart;
-  [cfg, table] = meta;
+  const [loadedCfg, loadedTable] = meta;
 
   for (let i = 0; i < names.length; i++) {
     const name = names[i];
@@ -106,6 +106,8 @@ async function init(mode, auto) {
       logSeverityLevel: 3
     });
   }
+  cfg = loadedCfg;
+  table = loadedTable;
   initMs = now() - start;
 }
 
@@ -168,7 +170,9 @@ async function synth(o) {
   if (!styles.has(o.voice)) {
     const res = await fetch('voice_styles/' + o.voice + '.bin');
     if (!res.ok) throw Error('voice_styles/' + o.voice + '.bin ' + res.status);
-    const f32 = f16ToF32(new Uint16Array(await res.arrayBuffer()));
+    const buf = await res.arrayBuffer();
+    if (buf.byteLength !== 25856) throw Error('Invalid voice style file: ' + o.voice);
+    const f32 = f16ToF32(new Uint16Array(buf));
     styles.set(o.voice, {
       style_ttl: F(f32.subarray(0, 12800), [1, 50, 256]),
       style_dp: F(f32.subarray(12800, 12928), [1, 8, 16])
@@ -185,6 +189,7 @@ async function synth(o) {
     stage('frontend');
     const t = now();
     const ids = Array.from(normalized(str, o.lang), c => table[c.codePointAt(0)]).filter(i => i >= 0);
+    if (!ids.length) throw Error('Please enter readable text.');
     const base = { text_ids: new ort.Tensor('int64', BigInt64Array.from(ids, BigInt), [1, ids.length]), text_mask: mask(ids.length) };
     const { duration } = await session.duration_predictor.run({ ...base, style_dp });
     const sec = Math.fround(duration.data[0] / o.speed);

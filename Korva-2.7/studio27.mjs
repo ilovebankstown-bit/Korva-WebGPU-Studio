@@ -290,7 +290,9 @@ $('pair').onclick = async () => {
     refs[characters] ??= clips;
     const ref = refs[characters];
     let sum = 0, max = 0, n = 0, durationMs = 0;
+    if (ref.length !== clips.length) throw Error('Clip count changed');
     for (const [i, c] of clips.entries()) {
+      if (c.sr !== ref[i].sr || c.pcm.length !== ref[i].pcm.length || !c.pcm.length) throw Error('Clip size changed');
       for (let j = 0; j < c.pcm.length; j++) { const diff = c.pcm[j] - ref[i].pcm[j]; sum += diff * diff; max = Math.max(max, Math.abs(diff)); }
       n += c.pcm.length; durationMs += 1000 * c.pcm.length / c.sr;
     }

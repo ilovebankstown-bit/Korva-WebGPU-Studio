@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Korva Studio 2.7 · WebGPU TTS</title>
+<link rel="icon" href="data:,">
 <script src="coi-serviceworker.js"></script>
 <style>
 *{box-sizing:border-box}
@@ -128,7 +129,7 @@ th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #ced8ca}
           </label>
         </div>
         <div class="row">
-          <small id="device">WebGPU · Mix Q8/Asym-Q4 (~118 MB, parallel cache, limit 32)</small>
+          <small id="device">WebGPU · Mix Q8/Asym-Q4 (~116 MB, parallel cache, limit 32)</small>
           <div class="row">
             <button id="release" class="alt" style="padding:8px 14px;font-size:13px">Release engine</button>
             <button id="clearCache" class="alt" style="padding:8px 14px;font-size:13px">Clear model cache</button>
@@ -153,7 +154,7 @@ th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #ced8ca}
         <button id="pair" class="alt">Test 8 lengths</button>
         <button id="twice" class="alt">Read twice</button>
         <button id="trace" class="alt">Profile shaders</button>
-        <a id="raw" hidden download="korva-2.6-bench.json" style="margin-left:auto">Save benchmark JSON</a>
+        <a id="raw" hidden download="korva-2.7-bench.json" style="margin-left:auto">Save benchmark JSON</a>
       </div>
       <progress id="meter" hidden max="32" value="0" style="width:100%;margin-top:10px;accent-color:#006e5b"></progress>
       <div style="overflow:auto">

@@ -17,8 +17,16 @@ if (typeof window === 'undefined') {
     );
   });
 } else if (!window.crossOriginIsolated && 'serviceWorker' in navigator && location.protocol === 'https:') {
+  const reloadOnce = () => {
+    if (!sessionStorage.getItem('korva-coi-reloaded')) {
+      sessionStorage.setItem('korva-coi-reloaded', '1');
+      location.reload();
+    }
+  };
   navigator.serviceWorker.register('./coi-serviceworker.js').then(reg => {
-    reg.addEventListener('updatefound', () => location.reload());
-    if (reg.active && !navigator.serviceWorker.controller) location.reload();
+    if (reg.active && !navigator.serviceWorker.controller) return reloadOnce();
+    const watch = w => w && w.addEventListener('statechange', () => { if (w.state === 'activated') reloadOnce(); });
+    watch(reg.installing || reg.waiting);
+    reg.addEventListener('updatefound', () => watch(reg.installing));
   }).catch(() => {});
 }
