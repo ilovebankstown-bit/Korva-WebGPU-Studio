@@ -1,5 +1,6 @@
 import { plan, take } from './plan26.mjs';
 import { normalizeVi } from './vi_norm.mjs';
+import { alignWords } from './align.mjs';
 import { identity, profile, begin, stage, finish } from './trace22.mjs';
 import * as ort from './vendor/ort.webgpu.min.mjs';
 
@@ -249,11 +250,12 @@ async function synth(o) {
       frontendMs: e - t, flowHostMs: v - e, vocoderAndWaitMs: now() - vocStart
     });
 
+    const words = o.timings ? alignWords(pcm, sr, str, o.lang) : null;
     const next = adaptive && seq.length ? readLead() : null;
     const ratio = Math.min(2, Math.max(0.5, (now() - t) / (cost.fixed + cost.perChar * str.length)));
     const kCost = 0.75 + 0.25 * ratio;
     cost = { fixed: cost.fixed * kCost, perChar: cost.perChar * kCost };
-    postMessage({ pcm, sr, index: ix, total: count, needLead: !!next }, [pcm.buffer]);
+    postMessage({ pcm, sr, index: ix, total: count, text: str, words, needLead: !!next }, [pcm.buffer]);
     if (next) bufferMs = await next;
   }
 
