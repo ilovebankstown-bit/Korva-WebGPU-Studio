@@ -1,25 +1,47 @@
-// Zero-dependency PCM pause-aligned word timing estimator for Vietnamese & English.
-// Usage: import { alignWords } from './align.mjs';
-//   const words = alignWords(pcmFloat32, 44100, text, 'vi');
+// Zero-dependency, single-file drop-in PCM pause-aligned word timing estimator.
+// Works with any browser/Node TTS engine at any sample rate (Korva 44.1 kHz, VieNeu 48 kHz, etc.).
+//
+// Usage:
+//   import { alignWords } from './align.mjs';
+//   const words = alignWords(pcmFloat32, sampleRate, text, 'vi');
 //   // -> [{ word, startMs, endMs, charStart, charEnd }, ...]
-import { normalizeVi } from './vi_norm.mjs';
 
-function syllableWeight(word, lang) {
+function estimateNumericSyllables(word) {
+  // Built-in Vietnamese spoken syllable estimator for standalone 1-file use (no external normalizer needed)
+  let w = 0;
+  const nums = word.match(/\d+/g) || [];
+  for (const n of nums) {
+    const len = n.length;
+    if (len === 1) w += 1;
+    else if (len === 2) w += n.startsWith('1') ? 2 : 3;
+    else if (len === 3) w += 4;
+    else w += Math.min(10, len + 2);
+  }
+  if (/[–‑—-]/.test(word) && nums.length >= 2) w += 1; // "đến"
+  if (/%/.test(word)) w += 2; // "phần trăm"
+  if (/[₫đ]/i.test(word)) w += 1; // "đồng"
+  if (/\$/.test(word)) w += 2; // "đô la"
+  if (/°/.test(word)) w += 1; // "độ"
+  if (/[.,]/.test(word) && nums.length >= 2 && !/\d{1,3}(?:\.\d{3})+/.test(word)) w += 1; // "phẩy"
+  return Math.max(1, w);
+}
+
+function syllableWeight(word, lang, normalizer) {
   const clean = word.replace(/^[^\p{L}\d]+|[^\p{L}\d]+$/gu, '');
   if (!clean) return 0.4;
-  // If Vietnamese and contains digits/symbols, count spoken Vietnamese words after normalization
   if (lang === 'vi' && /[\d%°₫$]/.test(word)) {
-    const expanded = normalizeVi(word).trim().split(/\s+/).filter(Boolean);
-    return Math.max(1, expanded.length);
+    if (typeof normalizer === 'function') {
+      const expanded = normalizer(word).trim().split(/\s+/).filter(Boolean);
+      return Math.max(1, expanded.length);
+    }
+    return estimateNumericSyllables(word);
   }
-  // Vietnamese words with diacritics are almost always 1 syllable
   if (/[\u00C0-\u024F\u1E00-\u1EFF]/.test(clean)) return 1;
-  // ASCII / English code-switched words: estimate syllables by vowel clusters
   const groups = clean.toLowerCase().replace(/(?:e|es|ed)$/, '').match(/[aeiouy]+/g);
   return Math.max(1, groups ? groups.length : 1);
 }
 
-function tokenize(text, lang) {
+function tokenize(text, lang, normalizer) {
   const tokens = [];
   const re = /\S+/g;
   let m;
@@ -32,7 +54,7 @@ function tokenize(text, lang) {
       word: raw,
       charStart: m.index,
       charEnd: m.index + raw.length,
-      weight: syllableWeight(raw, lang),
+      weight: syllableWeight(raw, lang, normalizer),
       pauseWeight: isMajor ? 1.8 : isMinor ? 0.9 : 0,
       isBoundary: isMajor || isMinor
     });
@@ -104,8 +126,8 @@ function distribute(tokens, startMs, endMs) {
   });
 }
 
-export function alignWords(pcm, sr, text, lang = 'vi') {
-  const tokens = tokenize(text, lang);
+export function alignWords(pcm, sr, text, lang = 'vi', normalizer = null) {
+  const tokens = tokenize(text, lang, normalizer);
   if (!tokens.length || !pcm?.length) return [];
 
   const { startMs, endMs, gaps } = analyzePcm(pcm, sr);

@@ -250,7 +250,7 @@ async function synth(o) {
       frontendMs: e - t, flowHostMs: v - e, vocoderAndWaitMs: now() - vocStart
     });
 
-    const words = o.timings ? alignWords(pcm, sr, str, o.lang) : null;
+    const words = o.timings ? alignWords(pcm, sr, str, o.lang, o.lang === 'vi' ? normalizeVi : null) : null;
     const next = adaptive && seq.length ? readLead() : null;
     const ratio = Math.min(2, Math.max(0.5, (now() - t) / (cost.fixed + cost.perChar * str.length)));
     const kCost = 0.75 + 0.25 * ratio;
