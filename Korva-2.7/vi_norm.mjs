@@ -120,12 +120,16 @@ export function normalizeVi(text) {
   // 11. Decimals: 28,5 or 3.14 (not followed by another dot)
   s = s.replace(/\b(\d+)[,.](\d+)\b/g, (_, a, b) => viDecimal(a, b));
 
-  // 12. Remaining integers (leading zero like 05 -> không năm; otherwise viInt)
-  s = s.replace(/\b(\d+)\b/g, (_, num) =>
-    num.length > 1 && num.startsWith('0') ? viDigits(num) : viInt(num)
-  );
+  // 12. Remaining integers (including digits attached to letters like "5lần" -> "năm lần")
+  s = s.replace(/(\p{L})?(\d+)(\p{L})?/gu, (_, pre = '', num, post = '') => {
+    const words = num.length > 1 && num.startsWith('0') ? viDigits(num) : viInt(num);
+    return (pre ? pre + ' ' : '') + words + (post ? ' ' + post : '');
+  });
 
-  // 13. Standalone symbols
+  // 13. Ensure space after sentence punctuation jammed against next word (e.g. "xỏ.hai.Quấn" -> "xỏ. hai. Quấn")
+  s = s.replace(/([.!?;:])(?=\p{L})/gu, '$1 ');
+
+  // 14. Standalone symbols
   s = s.replaceAll('%', ' phần trăm').replaceAll('₫', ' đồng');
 
   return s;
