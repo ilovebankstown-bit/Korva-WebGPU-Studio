@@ -8,13 +8,14 @@ from pathlib import Path
 os.chdir(Path(__file__).resolve().parent)
 
 REQUIRED_MODELS = [
-    "onnx/condition.onnx",
-    "onnx/duration_predictor.onnx",
-    "onnx/fusion17.onnx",
-    "onnx/text_encoder.onnx",
-    "onnx/vocoder.onnx",
+    "onnx/condition.onnx.gz",
+    "onnx/duration_predictor.onnx.gz",
+    "onnx/fusion17.onnx.gz",
+    "onnx/text_encoder.onnx.gz",
+    "onnx/vocoder.onnx.gz",
     "onnx/tts.json",
     "onnx/unicode_indexer.json",
+    "vendor/ort-wasm-simd-threaded.asyncify.wasm.gz",
 ]
 
 class Handler(http.server.SimpleHTTPRequestHandler):

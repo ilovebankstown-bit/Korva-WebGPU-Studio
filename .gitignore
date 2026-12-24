@@ -4,7 +4,7 @@
 
 # Compact v2.6 & v2.7 models (<50 MB each) ARE tracked in Git
 !Korva-2.6/onnx/*.onnx
-!Korva-2.7/onnx/*.onnx
+!Korva-2.7/onnx/*.onnx.gz
 
 # Local quantization experiment scratch folders
 Korva-2.5-fp16/

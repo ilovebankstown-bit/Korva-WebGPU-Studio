@@ -73,8 +73,8 @@ const spawn = (g, t, trace = false, limit = 32, detail = false) =>
 function deviceLabel(s) {
   const i = s.adapterInfo;
   $('device').textContent = s.mode === 'gpu'
-    ? `WebGPU · ${[i?.vendor, i?.architecture, i?.description].filter(Boolean).join(' ') || 'adapter ready'} · limit ${s.limit} · ${s.cacheHits}/5 cached`
-    : `CPU · ${s.threads} WASM threads · ${s.cacheHits}/5 cached`;
+    ? `WebGPU · ${[i?.vendor, i?.architecture, i?.description].filter(Boolean).join(' ') || 'adapter ready'} · limit ${s.limit} · ${s.cacheHits}/6 cached`
+    : `CPU · ${s.threads} WASM threads · ${s.cacheHits}/6 cached`;
 }
 
 function run(opts, start, fallback = '') {

@@ -12,7 +12,8 @@ const model = params.get('g') || 'fusion17';
 
 ort.env.wasm.numThreads = Number(params.get('threads')) ||
   (self.crossOriginIsolated ? Math.max(1, Math.min(4, Math.floor((navigator.hardwareConcurrency || 2) / 2))) : 1);
-ort.env.wasm.wasmPaths = new URL('./vendor/', import.meta.url).href;
+const mjsUrl = new URL('./vendor/ort-wasm-simd-threaded.asyncify.mjs', import.meta.url).href;
+let wasmBlobUrl = null;
 
 const now = () => performance.now();
 const F = (data, dims) => new ort.Tensor('float32', data, dims);
@@ -27,24 +28,22 @@ function readLead() {
   });
 }
 
-async function fetchCachedBytes(url, cache) {
+async function fetchGzBytes(url, cache, contentType = 'application/octet-stream') {
   const abs = new URL(url, location.href).href;
   if (cache) {
     try {
       const hit = await cache.match(abs);
       if (hit) return { bytes: new Uint8Array(await hit.arrayBuffer()), cached: true };
-      const res = await fetch(abs);
-      if (!res.ok) throw Error(url + ' ' + res.status);
-      const buf = await res.arrayBuffer();
-      await cache.put(abs, new Response(buf.slice(0), { headers: { 'Content-Type': 'application/octet-stream' } })).catch(() => {});
-      return { bytes: new Uint8Array(buf), cached: false };
-    } catch {
-      // Fall back to direct fetch if Cache API is blocked/quota-limited
-    }
+    } catch {}
   }
   const res = await fetch(abs);
   if (!res.ok) throw Error(url + ' ' + res.status);
-  return { bytes: new Uint8Array(await res.arrayBuffer()), cached: false };
+  const stream = res.body.pipeThrough(new DecompressionStream('gzip'));
+  const buf = await new Response(stream).arrayBuffer();
+  if (cache) {
+    await cache.put(abs, new Response(buf.slice(0), { headers: { 'Content-Type': contentType } })).catch(() => {});
+  }
+  return { bytes: new Uint8Array(buf), cached: false };
 }
 
 function f16ToF32(u16) {
@@ -82,13 +81,18 @@ async function init(mode, auto) {
   const names = ['condition', model, 'vocoder', 'duration_predictor', 'text_encoder'];
   const cache = typeof caches !== 'undefined' ? await caches.open(CACHE_NAME).catch(() => null) : null;
 
-  status('Loading 5 models in parallel…');
+  status('Loading runtime & 5 models in parallel…');
   const fetchStart = now();
-  const [meta, loaded] = await Promise.all([
+  const [meta, wasmLoaded, loaded] = await Promise.all([
     Promise.all(['tts', 'unicode_indexer'].map(n => getJSON('onnx/' + n + '.json'))),
-    Promise.all(names.map(n => fetchCachedBytes('./onnx/' + n + '.onnx', cache)))
+    fetchGzBytes('./vendor/ort-wasm-simd-threaded.asyncify.wasm.gz', cache, 'application/wasm'),
+    Promise.all(names.map(n => fetchGzBytes('./onnx/' + n + '.onnx.gz', cache)))
   ]);
   fetchMs = now() - fetchStart;
+  if (wasmLoaded.cached) cacheHits++;
+  if (wasmBlobUrl) URL.revokeObjectURL(wasmBlobUrl);
+  wasmBlobUrl = URL.createObjectURL(new Blob([wasmLoaded.bytes], { type: 'application/wasm' }));
+  ort.env.wasm.wasmPaths = { mjs: mjsUrl, wasm: wasmBlobUrl };
   const [loadedCfg, loadedTable] = meta;
 
   for (let i = 0; i < names.length; i++) {

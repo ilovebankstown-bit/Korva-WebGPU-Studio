@@ -6,7 +6,7 @@ Independent local browser port of [KorvaTTS](https://github.com/dogenthq/KorvaTT
 
 All versions from **1.0** through **2.7** are included:
 
-- **[Korva-2.7/](Korva-2.7/)** *(Latest — self-contained & ready to run)*: **115.7 MB total** with all 5 quantized ONNX models included right in the repo (every file `< 50 MB`, zero `shader-f16` required), **FP16 binary voice styles** (`252 KB` for all 10 voices, −90.5%), **parallel Browser Cache API preload** (`80.8 ms` cached fetch), tunable GPU dispatch limit (`32 / 64 / 128`), clean Studio UI, and static web hosting (`_headers` + `coi-serviceworker.js`).
+- **[Korva-2.7/](Korva-2.7/)** *(Latest — self-contained & ready to run)*: **86.7 MB total** (−79.1% vs FP32!) with gzipped quantized ONNX models + gzipped WASM runtime (all `< 46 MB`, decompressed natively via `DecompressionStream('gzip')` into Browser Cache API), **FP16 binary voice styles** (`252 KB` for all 10 voices), tunable GPU dispatch limit (`32 / 64 / 128`), zero `shader-f16` required, and static web hosting (`_headers` + `coi-serviceworker.js`).
 - **[Korva-2.6/](Korva-2.6/)**: First compact 118 MB Mix Q8/Asym-Q4 release with sequential Cache API and fixed `limit=32`.
 - **[Korva-1.0/](Korva-1.0/) through [Korva-2.5/](Korva-2.5/)**: Historical FP32 release folders and `*.patch` builders. *(Large `onnx/*.onnx` FP32 binaries are excluded from Git; place v1.0 base FP32 models in `<version>/onnx/` to run v1.0–v2.5 locally.)*
 
@@ -31,7 +31,7 @@ All versions from **1.0** through **2.7** are included:
 | **1.6–2.5** | [Korva-1.6 to 2.5/](Korva-1.6%20to%202.5/) | `Start-Tuner.bat` … `Start-Batch25.bat` | `8798–8808` | Cumulative v1.6–v2.5 suite (Tuner, Fusion, Stable, Pace, Resident, Fold, Schedule, Persist, Batch24/25) | [Batch25.md](Korva-1.6%20to%202.5/Batch25.md) |
 | **2.5** | [Korva-2.5/](Korva-2.5/) | `Start-Batch25.bat` / `start_batch25.py` | `8808` | Standalone minimal v2.5 FP32 extraction (active `fusion17` runtime only) | [Batch25.md](Korva-2.5/Batch25.md) |
 | **2.6** | [Korva-2.6/](Korva-2.6/) | `Start-Korva26.bat` / `start26.py` | `8809` | **118 MB** Mix Q8/Asym-Q4 + INT8 vocoder (all files <50 MB), Browser Cache API, clean UI, static web deploy | [README.md](Korva-2.6/README.md) |
-| **2.7** | **[Korva-2.7/](Korva-2.7/)** | `Start-Korva27.bat` / `start27.py` | `8810` | **115.7 MB** total, **FP16 `.bin` voices** (`252 KB`), **parallel Cache API preload** (`80.8 ms`), UI GPU dispatch selector (`32/64/128`) | [README.md](Korva-2.7/README.md) |
+| **2.7** | **[Korva-2.7/](Korva-2.7/)** | `Start-Korva27.bat` / `start27.py` | `8810` | **86.7 MB** total (`.onnx.gz` + `.wasm.gz` via `DecompressionStream`), **FP16 `.bin` voices** (`252 KB`), **parallel Cache API** (`99 ms`), UI GPU dispatch selector | [README.md](Korva-2.7/README.md) |
 
 ## Version-by-Version Summary
 
@@ -122,11 +122,11 @@ All versions from **1.0** through **2.7** are included:
   - **NVIDIA GTX 1050 Ti (Pascal):** `800.7 ms` (5.13× RT) FP32 → **`467.8 ms` (8.79× RT)** v2.6 (**1.71× faster**, cold init `7.85 s → 3.82 s`)
   - **AMD Radeon RX 580 (Polaris):** `1,763.0 ms` (2.33× RT) FP32 → **`871.3 ms` (4.72× RT)** v2.6 (**2.02× faster**, cold init `3.91 s → 2.36 s`)
 
-### v2.7 — Parallel Cache, FP16 Voices & Tunable Dispatch ([Korva-2.7/README.md](Korva-2.7/README.md))
-- Converts all 10 voice styles from `.json` (`2.59 MB`) to little-endian **FP16 `.bin`** (`252.5 KB`, **−90.5%**, `25.3 KB`/voice, max round-trip error `0.0008`), bringing total folder size to **115.7 MB** (−72.1% vs v2.5 FP32).
-- Upgrades model loading to **parallel Cache API preload** (`Promise.all` across all 5 `.onnx` models, `80.8 ms` cached fetch vs `562.8 ms` uncached — **7× faster fetch**, zero `.onnx` network requests on reload).
-- Adds a **GPU dispatch batch selector (`32 / 64 / 128`)** in the Engine drawer (`32` default after benchmarking `32`, `64`, and `128` on GTX 1050 Ti), retuned adaptive cost prior (`400 ms + 6.5 ms/char`), and `fetchMs` telemetry.
-- Verified on **CPU · WASM (6 threads)** fallback as well: **`1.60×` real-time** (`2,574 ms` warm, `3,854 ms` cold init).
+### v2.7 — 86.7 MB Gzipped Package, Parallel Cache & FP16 Voices ([Korva-2.7/README.md](Korva-2.7/README.md))
+- Losslessly compresses all 5 `.onnx` models and `ort-wasm-simd-threaded.asyncify.wasm` (`27.42 MB → 6.78 MB`) with `gzip -9`, decompressed natively in-browser via `DecompressionStream('gzip')` and cached as decompressed bytes in **Browser Cache API (`korva-v2.7`, 6 / 6 cached, `99 ms` reload fetch, zero network requests)**.
+- Converts all 10 voice styles from `.json` (`2.59 MB`) to little-endian **FP16 `.bin`** (`252.5 KB`, **−90.5%**, `25.3 KB`/voice), bringing total folder size to **86.67 MB (−79.1% vs 414.5 MB FP32)**.
+- Adds a **GPU dispatch batch selector (`32 / 64 / 128`)** in the Engine drawer (`32` default), retuned adaptive cost prior (`400 ms + 6.5 ms/char`), and `fetchMs` telemetry.
+- Live verified on **GTX 1050 Ti WebGPU**: **`392.4 ms`** warm synthesis (**`10.47×` real-time**, `0.40 s` wall time for `4.11 s` audio) and **CPU · WASM (6 threads)**: **`1.60×` real-time**.
 
 ## v2.6 Profile (Size, 2-GPU Speed & Compression)
 
