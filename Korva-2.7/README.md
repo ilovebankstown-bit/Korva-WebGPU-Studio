@@ -1,6 +1,6 @@
 # Korva Studio 2.7 · Compact WebGPU TTS (Parallel Cache)
 
-Self-contained, offline-capable browser voice studio built on [KorvaTTS](https://github.com/dogenthq/KorvaTTS) and ONNX Runtime Web 1.31.1.
+Self-contained, offline-capable browser voice studio built on [KorvaTTS](https://github.com/dogenthq/KorvaTTS) (99M-parameter from-scratch [Supertonic 3](https://github.com/supertone-inc/supertonic) flow-matching architecture + [BlueCodec](https://github.com/maxmelichov/BlueTTS) 44.1 kHz vocoder for Vietnamese with natural English code-switching) and ONNX Runtime Web 1.31.1.
 
 ## What's New in v2.7
 

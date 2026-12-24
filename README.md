@@ -1,6 +1,10 @@
 # Korva WebGPU Studio (v1.0–v2.7)
 
-Independent local browser port of [KorvaTTS](https://github.com/dogenthq/KorvaTTS) built on ONNX Runtime Web (WebGPU + threaded WASM fallback). All versions from **1.0** through **2.7** are included:
+Independent local browser port of [KorvaTTS](https://github.com/dogenthq/KorvaTTS) built on ONNX Runtime Web (WebGPU + threaded WASM fallback).
+
+> **About KorvaTTS:** An open-source Vietnamese-focused TTS model with natural English code-switching (brand names, tech terms, mixed sentences) outputting 44.1 kHz audio. It is a from-scratch re-implementation of the 99M-parameter [Supertonic 3](https://github.com/supertone-inc/supertonic) flow-matching architecture with a [BlueCodec](https://github.com/maxmelichov/BlueTTS)-based vocoder trained on Vietnamese speech (no Supertonic checkpoint used).
+
+All versions from **1.0** through **2.7** are included:
 
 - **[Korva-2.7/](Korva-2.7/)** *(Latest — self-contained & ready to run)*: **118 MB total** with all 5 quantized ONNX models included right in the repo (every file `< 50 MB`, zero `shader-f16` required), **parallel Browser Cache API preload** (`80.8 ms` cached fetch), tunable GPU dispatch limit (`32 / 64 / 128`), clean Studio UI, and static web hosting (`_headers` + `coi-serviceworker.js`).
 - **[Korva-2.6/](Korva-2.6/)**: First compact 118 MB Mix Q8/Asym-Q4 release with sequential Cache API and fixed `limit=32`.
