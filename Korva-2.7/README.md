@@ -10,7 +10,8 @@ Self-contained, offline-capable browser voice studio built on [KorvaTTS](https:/
 - **Configurable GPU Dispatch Batch (`32 / 64 / 128`):** Exposed in the Engine drawer (`32` default for `fusion17` Mix Q8/Asym-Q4, tunable per GPU).
 - **Retuned v2.7 adaptive cost prior** (`400 ms + 6.5 ms/char`) and clean Studio UI.
 - **Proven `fusion17` Mix Q8/Asym-Q4 + INT8 vocoder (86.67 MB total, every file < 46 MB, zero `shader-f16`):**
-  - **NVIDIA GTX 1050 Ti WebGPU:** **`392 ms`** warm (**`10.47×` RT**, `0.40 s` for `4.11 s` audio), `3.93 s` cached cold init.
+  - **NVIDIA GTX 1050 Ti WebGPU (8-length sweep, 30–300 chars):** **`5.90× – 14.14×` RT** (`216 ms + 3.44 ms/char`, 24/24 hits ≥ 3×; **3.4×–4.7× faster** than v2.5 FP32).
+  - **555-char Adaptive Live Narration:** **`12.41×` RT** (`33.92 s` audio in `2.73 s`, first clip ready in **`557 ms`**, `0 ms` gap).
   - **AMD Radeon RX 580 WebGPU:** `871 ms` warm (**4.72× RT**, 2.02× faster than FP32), `2.36 s` cold init.
   - **Chrome CPU · WASM (6 threads):** `2,574 ms` warm (**1.60× RT**), `3.85 s` cold init.
 

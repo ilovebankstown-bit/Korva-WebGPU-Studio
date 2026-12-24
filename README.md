@@ -128,34 +128,60 @@ All versions from **1.0** through **2.7** are included:
 - Adds a **GPU dispatch batch selector (`32 / 64 / 128`)** in the Engine drawer (`32` default), retuned adaptive cost prior (`400 ms + 6.5 ms/char`), and `fetchMs` telemetry.
 - Live verified on **GTX 1050 Ti WebGPU**: **`392.4 ms`** warm synthesis (**`10.47×` real-time**, `0.40 s` wall time for `4.11 s` audio) and **CPU · WASM (6 threads)**: **`1.60×` real-time**.
 
-## v2.6 Profile (Size, 2-GPU Speed & Compression)
+## v2.7 vs v2.5 Profile (86.7 MB, Up to 14.14× Real-Time)
 
-### v2.6 vs v2.5 Footprint (−71.5%, every file < 50 MB)
+### Footprint Comparison (−79.1%, every file < 46 MB)
 
-| Component | v2.5 (FP32) | v2.6 (`Korva-2.6/`) | Format in v2.6 |
+| Component | v2.5 (FP32) | v2.7 (`Korva-2.7/`) | Format in v2.7 |
 | --- | ---: | ---: | --- |
-| `fusion17.onnx` | 244.46 MB | **49.24 MB** | 44 Q8 + 44 Asym-Q4 `MatMulNBits` |
-| `vocoder.onnx` | 96.67 MB | **24.50 MB** | Per-channel INT8 `DequantizeLinear` |
-| `text_encoder.onnx` | 33.98 MB | **8.77 MB** | Native INT8 (`QUInt8` WASM) |
-| `duration_predictor.onnx` | 3.37 MB | **3.37 MB** | FP32 *(exact timing)* |
-| `condition.onnx` | 5.03 MB | **1.44 MB** | 8-bit `MatMulNBits` |
+| `fusion17.onnx` | 244.46 MB | **45.91 MB** | 44 Q8 + 44 Asym-Q4 `MatMulNBits` (`.gz`) |
+| `vocoder.onnx` | 96.67 MB | **21.56 MB** | Per-channel INT8 `DequantizeLinear` (`.gz`) |
+| `text_encoder.onnx` | 33.98 MB | **6.96 MB** | Native INT8 `QUInt8` WASM (`.gz`) |
+| `duration_predictor.onnx` | 3.37 MB | **3.07 MB** | FP32 *(exact timing)* (`.gz`) |
+| `condition.onnx` | 5.03 MB | **1.36 MB** | 8-bit `MatMulNBits` (`.gz`) |
 | `tts.json` + `unicode_indexer.json` | 0.27 MB | **0.27 MB** | JSON |
-| **ONNX subtotal** | **383.78 MB** | **87.59 MB** | **−77.2%** |
-| `vendor/` (ORT Web 1.31.1) | 27.86 MB | **27.86 MB** | WASM + JS *(~8 MB gzipped)* |
-| `voice_styles/` (10 voices) | 2.59 MB | **2.59 MB** | JSON |
-| **Total folder** | **414.45 MB** | **118.09 MB** | **−71.5%** |
+| **ONNX subtotal** | **383.78 MB** | **79.13 MB** | **−79.4%** |
+| `vendor/` (ORT Web 1.31.1) | 27.86 MB | **7.22 MB** | `.wasm.gz` (`6.78 MB`) + JS |
+| `voice_styles/` (10 voices) | 2.59 MB | **0.25 MB** | Little-endian FP16 `.bin` (`25.3 KB`/voice) |
+| **Total folder** | **414.45 MB** | **86.67 MB** | **−79.1%** |
 
-### 2-GPU WebGPU Benchmark (59-char Vietnamese, Bảo Kim, 7 steps, `4.11 s` audio)
+### 8-Length WebGPU Calibration Sweep (GTX 1050 Ti, 32 Requests, Bảo Kim, 7 Steps, Limit 32)
 
-| GPU | Build | Cold `initMs` | Warm `synthMs` | Warm `flowHostMs` | Warm `vocoderAndWaitMs` | Warm RTF | Speedup |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **NVIDIA GTX 1050 Ti** *(Pascal)* | v2.5 FP32 | 7,849 ms | 800.7 ms | 625.9 ms | 66.4 ms | 5.13× | — |
-| **NVIDIA GTX 1050 Ti** *(Pascal)* | **v2.6 Mix Q8/Q4** | **3,815 ms** | **467.8 ms** | **355.1 ms** | **57.5 ms** | **8.79×** | **1.71×** |
-| **AMD Radeon RX 580** *(Polaris)* | v2.5 FP32 | 3,909 ms | 1,763.0 ms | 1,511.8 ms | 135.6 ms | 2.33× | — |
-| **AMD Radeon RX 580** *(Polaris)* | **v2.6 Mix Q8/Q4** | **2,358 ms** | **871.3 ms** | **700.3 ms** | **125.8 ms** | **4.72×** | **2.02×** |
+- **v2.5 FP32 linear fit:** `1,116.6 ms + 12.72 ms/char` (13 / 24 hits ≥ 3×)
+- **v2.7 Compact linear fit:** **`215.9 ms + 3.44 ms/char`** (**24 / 24 hits ≥ 3×**)
 
-- **Why Mix Q8/Asym-Q4 won:** Neither Pascal (GTX 1050 Ti) nor Polaris (RX 580) exposes WebGPU `shader-f16`, so native FP16 graphs cannot run on them. Pure 4-bit `fusion17` degraded audio quality (`corr = 0.545`), while keeping attention + edge FFN blocks in 8-bit and using asymmetric 4-bit only on middle FFN blocks preserved natural sound while delivering **1.71×–2.02×** GPU speedups and **−71.5%** size.
-- **Browser Cache API (`korva-v2.6`):** Verified **5 / 5** `.onnx` models cached locally after first run (`cacheHits: 5`, zero `.onnx` network requests on reload).
+| Chars | Audio (s) | v2.5 FP32 (ms) | v2.5 RTF | **v2.7 (ms)** | **v2.7 RTF** | **Speedup** |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 30 | 2.20 | 1,266 | 1.75× | **373** | **5.90×** | **3.40×** |
+| 60 | 4.13 | 1,666 | 2.48× | **364** | **11.35×** | **4.58×** |
+| 90 | 6.16 | 2,094 | 2.94× | **448** | **13.75×** | **4.68×** |
+| 120 | 9.00 | 3,025 | 2.98× | **667** | **13.50×** | **4.54×** |
+| 160 | 11.24 | 3,429 | 3.28× | **795** | **14.14×** | **4.31×** |
+| 200 | 12.98 | 3,866 | 3.36× | **928** | **13.98×** | **4.16×** |
+| 240 | 14.66 | 4,515 | 3.25× | **1,083** | **13.55×** | **4.17×** |
+| 300 | 15.84 | 4,335 | 3.65× | **1,197** | **13.23×** | **3.62×** |
+
+### 555-Char Live Adaptive Narration (`Read aloud`, Retained Calibrated Worker)
+
+| Metric | v2.5 (FP32) | **v2.7 (86.67 MB)** | Improvement |
+| --- | ---: | ---: | ---: |
+| Total elapsed | 6,574 ms | **2,783 ms** (`synthMs: 2,733 ms`) | **2.36× faster** |
+| Real-time factor | 5.62× | **12.41×** (`33.92 s` audio in `2.73 s`) | **2.21× higher** |
+| First audio ready (`readyMs`) | 1,207 ms | **557 ms** | **2.17× faster** |
+| Playback gaps (`totalGapMs`) | 0 ms | **0 ms** (3 clips, gapless) | — |
+
+### 2-GPU & CPU/WASM Summary (59-char Vietnamese, Bảo Kim, 7 Steps)
+
+| Hardware | Build | Cold `initMs` | Warm `synthMs` | Warm RTF | Speedup vs FP32 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| **NVIDIA GTX 1050 Ti** *(WebGPU)* | v2.5 FP32 | 7,849 ms | 800.7 ms | 5.13× | — |
+| **NVIDIA GTX 1050 Ti** *(WebGPU)* | **v2.7 Compact** | **3,931 ms** *(99 ms cache)* | **364–392 ms** | **10.47×–11.35×** | **~2.1×** |
+| **AMD Radeon RX 580** *(WebGPU)* | v2.5 FP32 | 3,909 ms | 1,763.0 ms | 2.33× | — |
+| **AMD Radeon RX 580** *(WebGPU)* | **v2.7 Compact** | **2,358 ms** | **871.3 ms** | **4.72×** | **2.02×** |
+| **Chrome CPU · WASM (6T)** | **v2.7 Compact** | **3,854 ms** | **2,573.9 ms** | **1.60×** | — |
+
+- **Why Mix Q8/Asym-Q4 won:** Neither Pascal (GTX 1050 Ti) nor Polaris (RX 580) exposes WebGPU `shader-f16`, so native FP16 graphs cannot run on them. Pure 4-bit `fusion17` degraded audio quality (`corr = 0.545`), while keeping attention + edge FFN blocks in 8-bit and using asymmetric 4-bit only on middle FFN blocks preserved natural sound while delivering **2×–4.7×** GPU speedups and **−79.1%** total size.
+- **Browser Cache API (`korva-v2.7`):** Verified **6 / 6** binaries (5 `.onnx.gz` + `.wasm.gz`) cached locally as decompressed bytes (`cacheHits: 6`, `99 ms` reload fetch, zero `.gz` network requests on reload).
 
 ## v2.5 Profile (Size, Speed & Sample)
 
