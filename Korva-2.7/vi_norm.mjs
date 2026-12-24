@@ -94,6 +94,9 @@ export function normalizeVi(text) {
   // 5. Vietnamese phone numbers starting with 0 (9-11 digits, optionally grouped)
   s = s.replace(/(?<!\d)(0\d{2,3}[.\s-]\d{3}[.\s-]\d{3,4}|0\d{8,10})(?!\d)/g, m => viDigits(m));
 
+  // 5b. Numeric ranges: 95–98%, 5-10, 20–30°C -> "95 đến 98"
+  s = s.replace(/\b(\d+(?:[.,]\d+)?)\s?[–‑—-]\s?(\d+(?:[.,]\d+)?)\b/g, '$1 đến $2');
+
   // 6. Currency: $50, $12.50, 150.000đ, 150.000₫, 150.000 VND
   s = s.replace(/\$(\d+(?:[.,]\d+)?)/g, (_, num) => {
     const m = num.match(/^(\d+)[.,](\d+)$/);
