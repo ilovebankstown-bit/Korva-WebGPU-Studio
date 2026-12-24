@@ -47,6 +47,15 @@ async function fetchCachedBytes(url, cache) {
   return { bytes: new Uint8Array(await res.arrayBuffer()), cached: false };
 }
 
+function f16ToF32(u16) {
+  const out = new Float32Array(u16.length);
+  for (let i = 0; i < u16.length; i++) {
+    const h = u16[i], s = (h & 0x8000) ? -1 : 1, e = (h >> 10) & 0x1f, m = h & 0x3ff;
+    out[i] = e === 0 ? s * (m / 1024) * 2 ** -14 : e === 31 ? (m ? NaN : s * Infinity) : s * (1 + m / 1024) * 2 ** (e - 15);
+  }
+  return out;
+}
+
 const getJSON = async p => {
   const r = await fetch(p);
   if (!r.ok) throw Error(p + ' ' + r.status);
@@ -157,9 +166,13 @@ async function synth(o) {
   const seq = o.live && o.batching !== 'whole' ? plan(o.text, o.batching) : split(o.live ? o.text.replace(/\s+/g, ' ') : o.text);
   const noise = gaussian(o.seed), runs = [];
   if (!styles.has(o.voice)) {
-    const data = await getJSON('voice_styles/' + o.voice + '.json'), st = {};
-    for (const n of ['style_ttl', 'style_dp']) st[n] = F(Float32Array.from(data[n].data.flat(Infinity)), data[n].dims);
-    styles.set(o.voice, st);
+    const res = await fetch('voice_styles/' + o.voice + '.bin');
+    if (!res.ok) throw Error('voice_styles/' + o.voice + '.bin ' + res.status);
+    const f32 = f16ToF32(new Uint16Array(await res.arrayBuffer()));
+    styles.set(o.voice, {
+      style_ttl: F(f32.subarray(0, 12800), [1, 50, 256]),
+      style_dp: F(f32.subarray(12800, 12928), [1, 8, 16])
+    });
   }
   const { style_ttl, style_dp } = styles.get(o.voice);
   let bufferMs = 0;
