@@ -1,4 +1,5 @@
 import { plan, take } from './plan26.mjs';
+import { normalizeVi } from './vi_norm.mjs';
 import { identity, profile, begin, stage, finish } from './trace22.mjs';
 import * as ort from './vendor/ort.webgpu.min.mjs';
 
@@ -116,6 +117,7 @@ async function init(mode, auto) {
 }
 
 function normalized(s, l) {
+  if (l === 'vi') s = normalizeVi(s);
   s = s.normalize('NFKD')
     .replace(/[\u{1f600}-\u{1f64f}\u{1f300}-\u{1f5ff}\u{1f680}-\u{1f6ff}\u{1f700}-\u{1faff}☀-⛿✀-➿\u{1f1e6}-\u{1f1ff}]/gu, '')
     .replace(/[–‑—]/g, '-').replace(/[“”]/g, '"').replace(/[‘’´\x60]/g, "'")
