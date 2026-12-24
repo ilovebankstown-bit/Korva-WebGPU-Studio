@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "graph": "fast",
+    "threads": 4,
+    "auto": true,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 32,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "gpu"
+  },
+  "characters": 59,
+  "elapsedMs": 12258.329999998212,
+  "audioSeconds": 4.110430839002268,
+  "realTime": 0.3354077889682207,
+  "gain": 1,
+  "fallback": "",
+  "mode": "gpu",
+  "adapter": "",
+  "threads": 4,
+  "initMs": 0,
+  "synthMs": 12255.02500000596,
+  "runs": [
+    {
+      "sec": 4.200448513031006,
+      "peak": 0.8242012858390808,
+      "samples": 181270,
+      "frontendMs": 224.17499999701977,
+      "flowHostMs": 11915.290000006557,
+      "vocoderAndWaitMs": 115.37000000476837
+    }
+  ],
+  "pcmSHA256": "e72219578c5b3842316b6e5b81a0c4c8d61467efc749bfc600b7f365a3f3b385"
+}

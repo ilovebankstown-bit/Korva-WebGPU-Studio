@@ -1,0 +1,21 @@
+# Large FP32 ONNX binaries in v1.0–v2.5 (exceed GitHub 100 MB limit)
+**/onnx/*.onnx
+**/onnx/*.part
+
+# Compact v2.6 models (<50 MB each) ARE tracked in Git
+!Korva-2.6/onnx/*.onnx
+
+# Local quantization experiment scratch folders
+Korva-2.5-fp16/
+Korva-2.5-mix/
+Korva-2.5-opt/
+Korva-2.5-q4/
+
+# Audio test exports & Python bytecode cache
+*.wav
+**/__pycache__/
+*.py[cod]
+
+# OS clutter
+.DS_Store
+Thumbs.db

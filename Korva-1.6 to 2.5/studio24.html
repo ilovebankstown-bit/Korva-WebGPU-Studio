@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korva · Adaptive FP32</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#173b36;font:16px system-ui,sans-serif}main{max-width:1000px;padding:32px 24px;margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #cdd7cd;padding-bottom:22px}header strong{font-size:23px;letter-spacing:-1px;display:flex;gap:10px;align-items:center}i{display:inline-block;height:30px;width:30px;background:repeating-linear-gradient(90deg,#00856d 0 4px,transparent 4px 7px);clip-path:polygon(0 36%,20% 36%,20% 14%,43% 14%,43% 0,60% 0,60% 18%,80% 18%,80% 33%,100% 33%,100% 68%,80% 68%,80% 85%,60% 85%,60% 100%,43% 100%,43% 81%,20% 81%,20% 64%,0 64%)}
+small,footer,label,summary{font-size:13px;font-weight:500;color:#536860}h1{font:normal clamp(40px,6vw,62px)/1.1 Georgia,serif;letter-spacing:-2px;margin:36px 0 25px}
+section{background:#fffefa;border-radius:20px;border:1px solid #dde2d8;overflow:hidden;box-shadow:0 8px 30px #172c2310}article{padding:24px}.pill{font:12px monospace;letter-spacing:1px}
+textarea{width:100%;min-height:160px;background:none;color:#193933;font:23px/1.55 Georgia,serif;resize:vertical;border:0;padding:10px 0}
+select,input,button,a{font:inherit;color:inherit}select,input{background:#f4f6f1;border:1px solid #d9e0d8;border-radius:9px;padding:10px;width:100%;font-size:15px;color:#183933;margin-top:6px}.grid{display:grid;grid-template-columns:1.15fr 1fr 1.35fr;gap:14px;margin:14px 0 16px;border-top:1px solid #dde2d8;padding-top:18px}
+button,a.action{display:inline-block;border:0;background:#006e5b;color:white;font-weight:600;padding:13px 20px;border-radius:30px;cursor:pointer;text-decoration:none;font-size:15px}
+button:disabled{opacity:.55;cursor:wait}button.alt{color:inherit;background:#e5ece5}summary{cursor:pointer}#status{max-width:100%;overflow-wrap:anywhere;flex:1}aside{background:#123a34;color:#e5f9ed;padding:23px 26px}aside small{color:#c0ded0}canvas{width:100%;height:90px;display:block;margin:12px 0}audio{width:100%;height:42px}a.action{background:#caf4b9;color:#123a34}footer{margin:20px 0}pre{font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere} [hidden]{display:none!important}@media(max-width:640px){main{padding:15px}.grid{grid-template-columns:1fr}article{padding:17px}textarea{font-size:20px}.controls{flex-wrap:wrap}#status{flex-basis:100%}}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid #ced8ca}tr.winner{background:#d7f2cf}#raw{display:inline-block;margin-top:12px}#raw[hidden]{display:none}</style>
+<main>
+<header><strong><i></i> Korva <small>Adaptive FP32</small></strong><span class="pill">LOCAL AUDIO &nbsp; / &nbsp; 44.1 kHz</span></header>
+<h1>Korva Studio 2.4</h1>
+<section><article>
+<div class="row"><label for="text">Your script</label><small id="count"></small></div>
+<textarea id="text" spellcheck="false" maxlength="5000">Xin chào, hôm nay trời đẹp quá. Chúc bạn một ngày thật vui!</textarea>
+<div class="grid">
+<input type="hidden" id="path" value="reference"><input type="hidden" id="graph" value="fusion17">
+<input type="hidden" id="limit" value="32">
+<label>WASM threads<select id="threads"><option value="0">Automatic</option><option>6</option><option>8</option><option>4</option><option selected>2</option><option>1</option></select></label>
+<label>Voice<select id="voice"></select></label>
+<label>Language<select id="lang"><option value="vi">Vietnamese</option><option value="en">English</option></select></label>
+<label>Quality<select id="steps"><option value="32">Studio · 32 steps</option><option value="16">Balanced · 16 steps</option><option value="10">Quick · 10 steps</option><option value="9">Quick · 9 steps</option><option value="8">Preview · 8 steps</option><option value="7" selected>Sprint · 7 steps</option><option value="6">Draft · 6 steps</option></select></label>
+</div>
+<details><summary>Engine, speed and seed</summary><div class="grid">
+<label>Engine<select id="mode"><option value="auto">Auto · GPU first</option><option value="gpu">WebGPU + WASM</option><option value="cpu">CPU · WASM</option></select></label>
+<label>Speed ×<input type="number" id="speed" min=".5" max="2" step=".05" value="1.05"></label>
+<label>Noise seed<input type="number" id="seed" min="0" max="4294967295" value="198"></label>
+</div><small>First use loads the models locally. Keep this tab open for faster repeat requests.</small></details>
+<br><div class="row controls"><small role="status" id="status">Ready to render</small><button class="alt" id="stop" hidden>Stop</button><button id="go">Generate voice &nbsp; →</button></div>
+<hr><h3>Continuous narration</h3>
+<p>Adaptive keeps short passages together. For longer passages it starts small, then groups sentences as the playback buffer grows.</p>
+<label>Narration mode<select id="batching"><option value="adaptive">Adaptive</option><option value="whole">Whole · up to 300 characters</option><option value="split">Split · one sentence at a time</option></select></label>
+<label>Start playback<select id="depth"><option value="1">After one clip</option><option value="2">After two clips</option></select></label>
+<p><button id="twice">Read twice</button> <button id="listen">Read aloud</button> <button id="demo" class="alt">Load test passage</button> <button id="release" class="alt">Release engine</button></p>
+<small id="liveinfo"></small></article>
+<details open><summary>WebGPU · Fusion 32 · sentence batching</summary>
+<p>Use a short passage of two or more sentences. Keep this tab visible during six alternating pairs on one warmed worker. Compare total synthesis time and time to first PCM.</p>
+<button id="pair">Compare whole vs split</button> <button id="trace" class="alt">Profile shaders</button>
+<p><small id="device">Two WASM threads. Auto uses WebGPU. Select CPU for a WASM comparison.</small></p>
+<progress id="meter" hidden max="14" value="0" style="width:100%;accent-color:#17624e"></progress>
+<div style="overflow:auto"><table id="results"><thead><tr><th>Test</th><th>Median</th><th>First PCM</th><th>Speed</th><th>≥3×</th></tr></thead><tbody></tbody></table></div>
+<div style="overflow:auto" id="kernels"></div><p id="outcome" role="status"></p><div id="trend"></div><div id="clips"></div>
+<a id="raw" hidden download="korva-batch-2.4.json">Save comparison JSON</a>
+</details><aside id="result" hidden>
+<div class="row"><div><b id="who"></b><br><small id="meta"></small></div><a id="wav" class="action" download>Save WAV ↓</a></div>
+<canvas width="1600" height="160" id="scope"></canvas><audio controls id="player"></audio>
+</aside></section>
+<p><a href="lab22.html" target="_blank">Open separate WGSL projection lab ↗</a></p><footer><span><a href="verify.html">V1.0 accuracy check</a> · Independent port · <a href="https://github.com/dogenthq/KorvaTTS">KorvaTTS by dogenthq</a></span><a id="report" download="korva-run.json" hidden>Save run JSON</a></footer>
+<details id="diag" hidden><summary>Run details</summary><pre id="log"></pre></details></main>
+<script type="module" src="studio24.mjs"></script></html>

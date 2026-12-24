@@ -1,0 +1,126 @@
+{
+  "settings": {
+    "trace": true,
+    "graph": "static15",
+    "threads": 0,
+    "auto": false,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "gpu"
+  },
+  "characters": 59,
+  "elapsedMs": 2045.7099999934435,
+  "audioSeconds": 4.110430839002268,
+  "realTime": 2.0149220164719326,
+  "gain": 1,
+  "fallback": "",
+  "version": "1.5",
+  "adapterInfo": {
+    "vendor": null,
+    "architecture": null,
+    "description": null,
+    "device": null,
+    "isFallbackAdapter": false,
+    "subgroupMinSize": 64,
+    "subgroupMaxSize": 64,
+    "maxInvocations": 1024,
+    "timestampsSupported": true
+  },
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "trace": {
+    "phases": {
+      "condition": {
+        "submit": 5,
+        "copyBufferToBuffer": 2,
+        "writeBuffer": 25,
+        "dispatchWorkgroups": 25
+      },
+      "step1": {
+        "submit": 29,
+        "copyBufferToBuffer": 17,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "step2": {
+        "submit": 27,
+        "copyBufferToBuffer": 16,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "step3": {
+        "submit": 27,
+        "copyBufferToBuffer": 16,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "step4": {
+        "submit": 27,
+        "copyBufferToBuffer": 16,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "step5": {
+        "submit": 27,
+        "copyBufferToBuffer": 16,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "step6": {
+        "submit": 27,
+        "copyBufferToBuffer": 16,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "step7": {
+        "submit": 27,
+        "copyBufferToBuffer": 16,
+        "writeBuffer": 1097,
+        "dispatchWorkgroups": 1097
+      },
+      "vocoder": {
+        "writeBuffer": 107,
+        "dispatchWorkgroups": 107,
+        "copyBufferToBuffer": 2,
+        "submit": 1,
+        "mapAsync": 1,
+        "mapBufferBytes": 749568,
+        "mapAsyncHostMs": 93.29499998688698
+      }
+    },
+    "unavailable": [],
+    "gpuPassTimes": {
+      "count": 6156,
+      "skipped": 0,
+      "ms": {
+        "condition": 2.29376,
+        "step1": 83.755008,
+        "step2": 81.65785600000012,
+        "step3": 69.20601600000025,
+        "step4": 96.33791999999983,
+        "step5": 76.02176000000004,
+        "step6": 86.17983999999998,
+        "step7": 79.16748800000008,
+        "vocoder": 31.326208
+      }
+    }
+  },
+  "mode": "gpu",
+  "adapter": "",
+  "threads": 2,
+  "initMs": 0,
+  "synthMs": 2039.9950000047684,
+  "runs": [
+    {
+      "sec": 4.200448513031006,
+      "peak": 0.808539628982544,
+      "samples": 181270,
+      "frontendMs": 56.17000000178814,
+      "flowHostMs": 1883.2849999964237,
+      "vocoderAndWaitMs": 100.44499999284744
+    }
+  ],
+  "pcmSHA256": "a4564d807ca26800179fa226ae00540fde66b71821f9a51fd515482d66e0f276"
+}

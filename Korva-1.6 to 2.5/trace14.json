@@ -1,0 +1,124 @@
+{
+  "settings": {
+    "trace": true,
+    "graph": "fast",
+    "threads": 0,
+    "auto": false,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "gpu"
+  },
+  "characters": 9,
+  "elapsedMs": 88649.47499999986,
+  "audioSeconds": 0.866031746031746,
+  "realTime": 0.01022497661277887,
+  "gain": 1,
+  "fallback": "",
+  "version": "1.4",
+  "adapterInfo": {
+    "vendor": "google",
+    "architecture": "swiftshader",
+    "description": null,
+    "device": null,
+    "isFallbackAdapter": true,
+    "subgroupMinSize": 4,
+    "subgroupMaxSize": 4,
+    "maxInvocations": 256,
+    "timestampsSupported": true
+  },
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "trace": {
+    "phases": {
+      "condition": {
+        "copyBufferToBuffer": 2,
+        "submit": 4,
+        "writeBuffer": 25,
+        "dispatchWorkgroups": 25
+      },
+      "step1": {
+        "submit": 88,
+        "copyBufferToBuffer": 19,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 0.22999999998137355
+      },
+      "step2": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 9884.589999999851
+      },
+      "step3": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 11441.195000000065
+      },
+      "step4": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 9861.979999999981
+      },
+      "step5": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 10102.094999999972
+      },
+      "step6": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 10304.080000000075
+      },
+      "step7": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 10256.024999999907
+      },
+      "vocoder": {
+        "writeBuffer": 107,
+        "dispatchWorkgroups": 107,
+        "submit": 7,
+        "copyBufferToBuffer": 2,
+        "mapAsync": 1,
+        "mapAsyncHostMs": 13112
+      }
+    },
+    "unavailable": []
+  },
+  "mode": "gpu",
+  "adapter": "swiftshader",
+  "threads": 4,
+  "initMs": 3919.2650000001304,
+  "synthMs": 84697.67500000005,
+  "runs": [
+    {
+      "sec": 1.3760417699813843,
+      "peak": 0.4972156584262848,
+      "samples": 38192,
+      "frontendMs": 1467.2000000001863,
+      "flowHostMs": 66930.59499999997,
+      "vocoderAndWaitMs": 16285.520000000019
+    }
+  ],
+  "pcmSHA256": "3527f78f6d8b0e66790e9a62455c5c630fb4d49d62cbb0679689a488d63efeab"
+}

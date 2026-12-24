@@ -1,0 +1,816 @@
+[
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 9510.42500000028,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.20212190959266887,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 5201.260000000242,
+    "synthMs": 4284.700000000186,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 115.2050000000745,
+        "flowHostMs": 4061.25,
+        "vocoderAndWaitMs": 92.56499999994412
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": -1,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 8489.995000000112,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.21660351280797008,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 4458.040000000037,
+    "synthMs": 3998.2349999998696,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 109.18000000016764,
+        "flowHostMs": 3714.9550000000745,
+        "vocoderAndWaitMs": 160.4550000000745
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": -1,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3587.9849999998696,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.24157159323507305,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3584.989999999758,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 14.879999999888241,
+        "flowHostMs": 3490.1699999999255,
+        "vocoderAndWaitMs": 79.64500000001863
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 0,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3313.1099999998696,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.261631525754872,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3310.1200000001118,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 19.65000000037253,
+        "flowHostMs": 3216.1999999997206,
+        "vocoderAndWaitMs": 74.10999999986961
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 0,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 6680.700000000186,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.6157026421513283,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 6676,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 35.5050000003539,
+        "flowHostMs": 6428.104999999981,
+        "vocoderAndWaitMs": 212.214999999851
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 0,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 7822.219999999739,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.5267625426511008,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 7803.194999999832,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 42.77499999990687,
+        "flowHostMs": 7540.274999999907,
+        "vocoderAndWaitMs": 219.63500000024214
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 0,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3432.795000000391,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.25273644175071514,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3426.619999999646,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 28.759999999776483,
+        "flowHostMs": 3320.8300000000745,
+        "vocoderAndWaitMs": 76.76000000024214
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 1,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 4163.864999999758,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.20821324149971115,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 4159.3499999996275,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 40.44499999983236,
+        "flowHostMs": 3946.75,
+        "vocoderAndWaitMs": 171.99500000011176
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 1,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 7461.589999999851,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.5514399780255026,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 7453.995000000112,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 38.37000000011176,
+        "flowHostMs": 7084.449999999721,
+        "vocoderAndWaitMs": 331
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 1,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 6561.245000000112,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.6268953917346108,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 6556.804999999702,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 91.125,
+        "flowHostMs": 6237.030000000261,
+        "vocoderAndWaitMs": 228.21999999973923
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 1,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3757.8249999997206,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.23084792078735114,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3751.524999999907,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 17.859999999869615,
+        "flowHostMs": 3650.4900000002235,
+        "vocoderAndWaitMs": 83.02499999990687
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 2,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3474.685000000056,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.24955601578880635,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3470.2900000000373,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 33.330000000074506,
+        "flowHostMs": 3356.9799999999814,
+        "vocoderAndWaitMs": 79.87000000011176
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 2,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 7365.854999999981,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.5595243369620073,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 7346.2949999999255,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 59.364999999757856,
+        "flowHostMs": 7066.270000000019,
+        "vocoderAndWaitMs": 220.535000000149
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 2,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 7280.1349999997765,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.5652283281724338,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 7272.159999999683,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 50.28499999968335,
+        "flowHostMs": 6996.064999999944,
+        "vocoderAndWaitMs": 225.60000000009313
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 2,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3191.7949999999255,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.2716855797127159,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3187.625,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 22.430000000167638,
+        "flowHostMs": 3090.685000000056,
+        "vocoderAndWaitMs": 74.39499999955297
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 3,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3828.494999999646,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.22669178142365806,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3820.3050000001676,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 15.740000000223517,
+        "flowHostMs": 3712.114999999758,
+        "vocoderAndWaitMs": 92.35000000009313
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 3,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 7292.034999999683,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.5641786624193864,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 7285.689999999944,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 42.18999999994412,
+        "flowHostMs": 7000.445000000298,
+        "vocoderAndWaitMs": 242.95999999996275
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 3,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 7009.285000000149,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.5868481049366124,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 7004.25,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 58.93999999994412,
+        "flowHostMs": 6689.635000000242,
+        "vocoderAndWaitMs": 255.56999999983236
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 3,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 4115.119999999646,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.21088238527769307,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 4106.704999999609,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 29.770000000018626,
+        "flowHostMs": 3998.1599999996834,
+        "vocoderAndWaitMs": 78.68000000016764
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 4,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 9,
+    "elapsedMs": 3500.68499999959,
+    "audioSeconds": 0.866031746031746,
+    "realTime": 0.24763893680196658,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 3497.1550000002608,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.47567397356033325,
+        "samples": 38192,
+        "frontendMs": 17.68500000005588,
+        "flowHostMs": 3405.929999999702,
+        "vocoderAndWaitMs": 73.44500000029802
+      }
+    ],
+    "pcmSHA256": "bf311f97e41770c00daadd3096c4ea59e26b8486e0568ccee1677be37625e33d",
+    "trial": 4,
+    "long": false,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "fast",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 6423.660000000149,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.6402295923289838,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 6420.245000000112,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 58.70999999996275,
+        "flowHostMs": 6158.459999999963,
+        "vocoderAndWaitMs": 202.97999999998137
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 4,
+    "long": true,
+    "browser": "158.0.8127.0"
+  },
+  {
+    "settings": {
+      "graph": "control",
+      "threads": 4,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 32,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 59,
+    "elapsedMs": 6627.85999999987,
+    "audioSeconds": 4.110430839002268,
+    "realTime": 0.6205126375064751,
+    "gain": 1,
+    "fallback": "",
+    "mode": "cpu",
+    "threads": 4,
+    "initMs": 0,
+    "synthMs": 6624.25,
+    "runs": [
+      {
+        "sec": 4.200448513031006,
+        "peak": 0.8242002129554749,
+        "samples": 181270,
+        "frontendMs": 42.10000000009313,
+        "flowHostMs": 6376.274999999907,
+        "vocoderAndWaitMs": 205.78499999968335
+      }
+    ],
+    "pcmSHA256": "ee26b8bd3027aa4d947caf74db6c87d6365f481621d26879eb5875497857576d",
+    "trial": 4,
+    "long": true,
+    "browser": "158.0.8127.0"
+  }
+]

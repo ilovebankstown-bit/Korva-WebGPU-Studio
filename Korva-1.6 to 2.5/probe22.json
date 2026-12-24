@@ -1,0 +1,289 @@
+[
+  {
+    "version": "2.2",
+    "path": "reference",
+    "limit": 32,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": {
+      "phases": {
+        "condition": {
+          "createCommandEncoder": 3,
+          "createCommandEncoderSyncMs": 0.2249999998603016,
+          "copyBufferToBuffer": 2,
+          "copyBufferToBufferSyncMs": 0.01500000013038516,
+          "finish": 3,
+          "finishSyncMs": 0.010000000009313226,
+          "submit": 3,
+          "submitSyncMs": 0.13499999977648258,
+          "writeBuffer": 25,
+          "writeBufferSyncMs": 0.05500000016763806,
+          "setPipeline": 25,
+          "setPipelineSyncMs": 0.01500000013038516,
+          "setBindGroup": 25,
+          "setBindGroupSyncMs": 0.025000000139698386,
+          "dispatchWorkgroups": 25,
+          "dispatchWorkgroupsSyncMs": 0.009999999776482582,
+          "end": 1,
+          "endSyncMs": 0.004999999888241291
+        },
+        "step1": {
+          "createCommandEncoder": 52,
+          "createCommandEncoderSyncMs": 0.19500000006519258,
+          "finish": 52,
+          "finishSyncMs": 0.08999999985098839,
+          "submit": 52,
+          "submitSyncMs": 3.0900000010151416,
+          "copyBufferToBuffer": 17,
+          "copyBufferToBufferSyncMs": 0.034999999683350325,
+          "writeBuffer": 1156,
+          "writeBufferSyncMs": 1.46499999682419,
+          "setPipeline": 1156,
+          "setPipelineSyncMs": 0.6399999994318932,
+          "setBindGroup": 1156,
+          "setBindGroupSyncMs": 0.5449999999254942,
+          "dispatchWorkgroups": 1156,
+          "dispatchWorkgroupsSyncMs": 0.5000000002328306,
+          "end": 1021,
+          "endSyncMs": 0.43499999889172614
+        },
+        "step2": {
+          "createCommandEncoder": 55,
+          "createCommandEncoderSyncMs": 0.15500000049360096,
+          "finish": 55,
+          "finishSyncMs": 0.1250000004656613,
+          "submit": 55,
+          "submitSyncMs": 1.1950000000651926,
+          "copyBufferToBuffer": 16,
+          "copyBufferToBufferSyncMs": 0.024999999906867743,
+          "writeBuffer": 1156,
+          "writeBufferSyncMs": 1.1649999984074384,
+          "setPipeline": 1156,
+          "setPipelineSyncMs": 0.5149999985005707,
+          "setBindGroup": 1156,
+          "setBindGroupSyncMs": 0.5850000011269003,
+          "dispatchWorkgroups": 1156,
+          "dispatchWorkgroupsSyncMs": 0.5049999977927655,
+          "end": 1103,
+          "endSyncMs": 0.37499999930150807
+        },
+        "vocoder": {
+          "createCommandEncoder": 4,
+          "createCommandEncoderSyncMs": 0.004999999888241291,
+          "writeBuffer": 107,
+          "writeBufferSyncMs": 0.3049999997019768,
+          "setPipeline": 107,
+          "setPipelineSyncMs": 0.08500000042840838,
+          "setBindGroup": 107,
+          "setBindGroupSyncMs": 0.04499999922700226,
+          "dispatchWorkgroups": 107,
+          "dispatchWorkgroupsSyncMs": 0.04500000015832484,
+          "end": 59,
+          "endSyncMs": 0.004999999888241291,
+          "finish": 4,
+          "finishSyncMs": 0.02000000001862645,
+          "submit": 4,
+          "submitSyncMs": 0.23999999999068677,
+          "copyBufferToBuffer": 2,
+          "copyBufferToBufferSyncMs": 0,
+          "mapAsync": 1,
+          "mapBufferBytes": 245760,
+          "mapAsyncSyncMs": 0.019999999785795808,
+          "mapAsyncHostMs": 9387.59999999986
+        }
+      },
+      "unavailable": [],
+      "gpuPassTimes": {
+        "count": 2184,
+        "skipped": 0,
+        "ms": {
+          "condition": 115.297425,
+          "step1": 5503.849990999999,
+          "step2": 4584.991997000006,
+          "vocoder": 3915.1244890000007
+        },
+        "issue": null,
+        "kernels": {}
+      }
+    },
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 4,
+    "initMs": 4893.745000000112,
+    "synthMs": 16298.514999999898,
+    "runs": [
+      {
+        "passMs": [
+          1874.8000000000466,
+          61.01000000000931
+        ],
+        "fenceMs": null,
+        "sec": 1.3760417699813843,
+        "peak": 0.8665778636932373,
+        "samples": 39074,
+        "frontendMs": 1016.5600000000559,
+        "flowHostMs": 1935.9950000001118,
+        "vocoderAndWaitMs": 13331.659999999916
+      }
+    ],
+    "graph": "plain",
+    "samples": 39074,
+    "hash": "4234bc6defd00de013742b08e090a549f3b56c792466591d87e5afc1a9026c3a"
+  },
+  {
+    "version": "2.2",
+    "path": "reference",
+    "limit": 32,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": {
+      "phases": {
+        "condition": {
+          "createCommandEncoder": 3,
+          "createCommandEncoderSyncMs": 0.11000000010244548,
+          "copyBufferToBuffer": 2,
+          "copyBufferToBufferSyncMs": 0.004999999888241291,
+          "finish": 3,
+          "finishSyncMs": 0.009999999776482582,
+          "submit": 3,
+          "submitSyncMs": 0.20000000018626451,
+          "writeBuffer": 25,
+          "writeBufferSyncMs": 0.04500000039115548,
+          "setPipeline": 25,
+          "setPipelineSyncMs": 0.024999999906867743,
+          "setBindGroup": 25,
+          "setBindGroupSyncMs": 0.025000000139698386,
+          "dispatchWorkgroups": 25,
+          "dispatchWorkgroupsSyncMs": 0.01000000024214387,
+          "end": 1,
+          "endSyncMs": 0.005000000121071935
+        },
+        "step1": {
+          "createCommandEncoder": 52,
+          "createCommandEncoderSyncMs": 0.15000000060535967,
+          "finish": 52,
+          "finishSyncMs": 0.1299999998882413,
+          "submit": 52,
+          "submitSyncMs": 1.5300000000279397,
+          "copyBufferToBuffer": 17,
+          "copyBufferToBufferSyncMs": 0.03000000026077032,
+          "writeBuffer": 1156,
+          "writeBufferSyncMs": 1.6850000000558794,
+          "setPipeline": 1156,
+          "setPipelineSyncMs": 0.6799999999348074,
+          "setBindGroup": 1156,
+          "setBindGroupSyncMs": 1.7800000000279397,
+          "dispatchWorkgroups": 1156,
+          "dispatchWorkgroupsSyncMs": 1.0649999992456287,
+          "end": 1021,
+          "endSyncMs": 0.35999999684281647
+        },
+        "step2": {
+          "createCommandEncoder": 55,
+          "createCommandEncoderSyncMs": 0.10000000055879354,
+          "finish": 55,
+          "finishSyncMs": 0.054999999701976776,
+          "submit": 55,
+          "submitSyncMs": 0.8850000002421439,
+          "copyBufferToBuffer": 16,
+          "copyBufferToBufferSyncMs": 0,
+          "writeBuffer": 1156,
+          "writeBufferSyncMs": 0.885000002803281,
+          "setPipeline": 1156,
+          "setPipelineSyncMs": 0.34999999729916453,
+          "setBindGroup": 1156,
+          "setBindGroupSyncMs": 0.28999999864026904,
+          "dispatchWorkgroups": 1156,
+          "dispatchWorkgroupsSyncMs": 0.25500000081956387,
+          "end": 1103,
+          "endSyncMs": 0.43000000109896064
+        },
+        "flowFence": {
+          "onSubmittedWorkDone": 1,
+          "onSubmittedWorkDoneSyncMs": 0.014999999897554517,
+          "onSubmittedWorkDoneHostMs": 7400.744999999879
+        },
+        "vocoder": {
+          "createCommandEncoder": 4,
+          "createCommandEncoderSyncMs": 0.060000000055879354,
+          "writeBuffer": 107,
+          "writeBufferSyncMs": 0.7949999989941716,
+          "setPipeline": 107,
+          "setPipelineSyncMs": 0.22500000009313226,
+          "setBindGroup": 107,
+          "setBindGroupSyncMs": 0.08500000042840838,
+          "dispatchWorkgroups": 107,
+          "dispatchWorkgroupsSyncMs": 0.07499999925494194,
+          "end": 59,
+          "endSyncMs": 0.15500000026077032,
+          "finish": 4,
+          "finishSyncMs": 0.01000000024214387,
+          "submit": 4,
+          "submitSyncMs": 0.4400000001769513,
+          "copyBufferToBuffer": 2,
+          "copyBufferToBufferSyncMs": 0,
+          "mapAsync": 1,
+          "mapBufferBytes": 245760,
+          "mapAsyncSyncMs": 0.025000000139698386,
+          "mapAsyncHostMs": 3213.320000000065
+        }
+      },
+      "unavailable": [],
+      "gpuPassTimes": {
+        "count": 2184,
+        "skipped": 0,
+        "ms": {
+          "condition": 97.922493,
+          "step1": 4111.298729999999,
+          "step2": 3877.0910670000026,
+          "vocoder": 4274.302129
+        },
+        "issue": null,
+        "kernels": {}
+      }
+    },
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 4,
+    "initMs": 2805.5400000000373,
+    "synthMs": 16753.47999999998,
+    "runs": [
+      {
+        "passMs": [
+          1911.4199999999255,
+          28.459999999962747
+        ],
+        "fenceMs": 7400.925000000047,
+        "sec": 1.3760417699813843,
+        "peak": 0.8665778636932373,
+        "samples": 39074,
+        "frontendMs": 908.9000000001397,
+        "flowHostMs": 1940.094999999972,
+        "vocoderAndWaitMs": 6499.895000000019
+      }
+    ],
+    "graph": "fence",
+    "samples": 39074,
+    "hash": "4234bc6defd00de013742b08e090a549f3b56c792466591d87e5afc1a9026c3a"
+  }
+]

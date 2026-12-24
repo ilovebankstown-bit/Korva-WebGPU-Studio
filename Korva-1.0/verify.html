@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korva · Accuracy check</title>
+<style>body{margin:8vh auto;padding:20px;max-width:740px;background:#f6f5ee;color:#173b36;font:17px/1.6 system-ui}button,a{color:#173b36;font:inherit}button{background:#bceaac;padding:8px 18px;border:0;border-radius:14px;cursor:pointer}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}</style>
+<a href="./">← Studio</a><h1>Check audio accuracy</h1>
+<p>Compare “Xin chào.” with a stored 32-step WASM reference using Bảo Kim, speed 1.05 and seed 198. Each test runs twice to separate startup from repeat synthesis. Leave this tab visible.</p>
+<button id="gpu">Test WebGPU</button> <button id="cpu">Test CPU</button> <button id="cancel" hidden>Stop</button>
+<p id="state"></p><a id="save" hidden download="korva-check.json">Save results</a><pre id="data"></pre>
+<script type="module">
+const el=id=>document.getElementById(id);
+let w,url;
+function end(msg){
+ w?.terminate();w=null;el('state').textContent=msg;
+ el('cancel').hidden=true;el('gpu').disabled=el('cpu').disabled=false;
+}
+el('cancel').onclick=()=>end('Stopped');
+for(const mode of ['gpu','cpu'])el(mode).onclick=async()=>{
+ const results=[],o={mode,voice:'bao_kim',lang:'vi',speed:1.05,steps:32,seed:198,text:'Xin chào.'};
+ el('gpu').disabled=el('cpu').disabled=true;el('cancel').hidden=false;
+ el('data').textContent='';el('save').hidden=true;
+ const worker=w=new Worker('engine.mjs',{type:'module'});
+ try{
+ const ref=new Float32Array(await (await fetch('reference.f32')).arrayBuffer());
+ if(worker!==w)return;
+ if(ref.length!==38192)throw Error('Reference file is incomplete');
+ let metrics;
+ w.onerror=e=>end(e.message);
+ w.onmessage=({data:d})=>{
+ if(worker!==w)return;
+ if(d.error)return end(d.error);
+ if(d.msg)el('state').textContent='Run '+(1+results.length)+' of 2 · '+d.msg;
+ if(d.pcm){
+ const x=d.pcm;
+ metrics={samples:x.length,sameLength:x.length===ref.length};
+ if(metrics.sameLength){
+ let sum=0,max=0;
+ for(let i=0;i<x.length;i++){const err=x[i]-ref[i];sum+=err*err;max=Math.max(max,Math.abs(err))}
+ Object.assign(metrics,{rmsError:Math.sqrt(sum/x.length),maxAbsError:max});
+ }
+ }
+ if(d.done){
+ results.push({...d.stats,...metrics,hiddenAtFinish:document.hidden});
+ el('data').textContent=JSON.stringify({settings:o,browser:navigator.userAgent,results},null,2);
+ if(results.length===1)return w.postMessage(o);
+ if(url)URL.revokeObjectURL(url);
+ el('save').href=url=URL.createObjectURL(new Blob([el('data').textContent],{type:'application/json'}));
+ el('save').hidden=false;end('Finished · lower error means closer waveform agreement. Listen in Studio to judge sound quality.');
+ }
+ };
+ w.postMessage(o);
+ }catch(e){if(worker===w)end(e.message)}
+};
+</script></html>

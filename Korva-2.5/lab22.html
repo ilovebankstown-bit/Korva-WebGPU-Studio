@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korva · GPU projection lab</title>
+<style>body{max-width:800px;margin:7vh auto;padding:1rem;background:#f6f5ee;color:#173b36;font:17px system-ui}button,a{color:white;background:#17624e;border:0;border-radius:12px;padding:12px;font:inherit}pre{white-space:pre-wrap;line-height:1.7}</style>
+<h1>FP32 projection lab</h1><p>Compare two matrix kernels on synthetic 64-row inputs. The final projection also tests combining bias, transpose, channel scaling and residual addition. Run separately from synthesis.</p>
+<button id="run">Test WGSL</button> <a id="save" hidden download="Korva-WGSL-2.2.json">Save JSON</a><pre id="log"></pre><script type="module" src="lab22.mjs"></script>

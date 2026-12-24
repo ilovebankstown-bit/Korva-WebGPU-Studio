@@ -1,0 +1,277 @@
+{
+  "pageId": "789a11db-725d-4e69-9094-2f5bc7dc048b",
+  "reused": true,
+  "samePCM": true,
+  "runs": [
+    {
+      "settings": {
+        "trace": false,
+        "live": true,
+        "path": "reference",
+        "limit": 32,
+        "graph": "fusion17",
+        "threads": 2,
+        "auto": true,
+        "lang": "vi",
+        "voice": "bao_kim",
+        "steps": 7,
+        "speed": 1.05,
+        "seed": 198,
+        "mode": "gpu"
+      },
+      "characters": 59,
+      "elapsedMs": 8411.544999986887,
+      "audioSeconds": 4.274625850340136,
+      "realTime": 0.8930802370366475,
+      "gain": 1,
+      "fallback": "",
+      "version": "2.3.1",
+      "instanceId": "e2b0b0c2-ee40-4f09-b5eb-63c77674fabb",
+      "requestIndex": 1,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3592.854999989271,
+      "synthMs": 4786.384999990463,
+      "runs": [
+        {
+          "passMs": [
+            419.38000002503395,
+            303.97500002384186,
+            282.9249999821186,
+            297.1350000202656,
+            295.49000000953674,
+            274.294999986887,
+            275.78999999165535
+          ],
+          "fenceMs": null,
+          "sec": 2.5251529216766357,
+          "peak": 0.6076672077178955,
+          "samples": 108272,
+          "frontendMs": 87.56999999284744,
+          "flowHostMs": 2149.2100000083447,
+          "vocoderAndWaitMs": 166.1850000023842
+        },
+        {
+          "passMs": [
+            433.18000000715256,
+            328.8700000047684,
+            276.21000000834465,
+            281.50999999046326,
+            299.16499999165535,
+            304.1599999964237,
+            292.00500002503395
+          ],
+          "fenceMs": null,
+          "sec": 1.969484567642212,
+          "peak": 0.792565107345581,
+          "samples": 80239,
+          "frontendMs": 31.805000007152557,
+          "flowHostMs": 2215.3049999773502,
+          "vocoderAndWaitMs": 108.11500000953674
+        }
+      ],
+      "playback": {
+        "depth": 1,
+        "clips": [
+          {
+            "index": 0,
+            "readyMs": 6053.810000002384,
+            "durationMs": 2455.147392290249,
+            "leadMs": null,
+            "gapMs": 0,
+            "at": 6.065
+          },
+          {
+            "index": 1,
+            "readyMs": 8408.504999995232,
+            "durationMs": 1819.4784580498865,
+            "leadMs": 120.1473922902494,
+            "gapMs": 0,
+            "at": 8.52014739229025
+          }
+        ],
+        "contextRate": 48000,
+        "totalGapMs": 0,
+        "completed": true
+      },
+      "pcmSHA256": "9825d2e1d2f10596ca6ed27e100bf90467dc4afffbe516db04d03999399e84d9",
+      "pageId": "789a11db-725d-4e69-9094-2f5bc7dc048b",
+      "events": [
+        {
+          "event": "page opened",
+          "atMs": 173,
+          "navigation": "navigate",
+          "discarded": false
+        },
+        {
+          "event": "spawn",
+          "atMs": 14483,
+          "key": "gpu/fusion17/32/2/false/true/reference"
+        },
+        {
+          "event": "completed",
+          "atMs": 24822,
+          "instanceId": "e2b0b0c2-ee40-4f09-b5eb-63c77674fabb",
+          "requestIndex": 1,
+          "initMs": 3592.854999989271
+        }
+      ]
+    },
+    {
+      "settings": {
+        "trace": false,
+        "live": true,
+        "path": "reference",
+        "limit": 32,
+        "graph": "fusion17",
+        "threads": 2,
+        "auto": true,
+        "lang": "vi",
+        "voice": "bao_kim",
+        "steps": 7,
+        "speed": 1.05,
+        "seed": 198,
+        "mode": "gpu"
+      },
+      "characters": 59,
+      "elapsedMs": 4106.735000014305,
+      "audioSeconds": 4.274625850340136,
+      "realTime": 1.0437321391005143,
+      "gain": 1,
+      "fallback": "",
+      "version": "2.3.1",
+      "instanceId": "e2b0b0c2-ee40-4f09-b5eb-63c77674fabb",
+      "requestIndex": 2,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4095.520000010729,
+      "runs": [
+        {
+          "passMs": [
+            326.85000002384186,
+            315.3400000035763,
+            429.5049999952316,
+            265.71000000834465,
+            241.9699999988079,
+            241.875,
+            251.13499999046326
+          ],
+          "fenceMs": null,
+          "sec": 2.5251529216766357,
+          "peak": 0.6076672077178955,
+          "samples": 108272,
+          "frontendMs": 37.75999999046326,
+          "flowHostMs": 2072.6150000095367,
+          "vocoderAndWaitMs": 104
+        },
+        {
+          "passMs": [
+            274.4200000166893,
+            250.75,
+            257.0349999964237,
+            235.9050000011921,
+            248.51000002026558,
+            244.625,
+            232.79499998688698
+          ],
+          "fenceMs": null,
+          "sec": 1.969484567642212,
+          "peak": 0.792565107345581,
+          "samples": 80239,
+          "frontendMs": 28.955000013113022,
+          "flowHostMs": 1744.1949999928474,
+          "vocoderAndWaitMs": 107.86500000953674
+        }
+      ],
+      "playback": {
+        "depth": 1,
+        "clips": [
+          {
+            "index": 0,
+            "readyMs": 2223.4450000226498,
+            "durationMs": 2455.147392290249,
+            "leadMs": null,
+            "gapMs": 0,
+            "at": 2.2463333333333333
+          },
+          {
+            "index": 1,
+            "readyMs": 4104.140000015497,
+            "durationMs": 1819.4784580498865,
+            "leadMs": 600.147392290249,
+            "gapMs": 0,
+            "at": 4.701480725623583
+          }
+        ],
+        "contextRate": 48000,
+        "totalGapMs": 0,
+        "completed": true
+      },
+      "pcmSHA256": "9825d2e1d2f10596ca6ed27e100bf90467dc4afffbe516db04d03999399e84d9",
+      "pageId": "789a11db-725d-4e69-9094-2f5bc7dc048b",
+      "events": [
+        {
+          "event": "page opened",
+          "atMs": 173,
+          "navigation": "navigate",
+          "discarded": false
+        },
+        {
+          "event": "spawn",
+          "atMs": 14483,
+          "key": "gpu/fusion17/32/2/false/true/reference"
+        },
+        {
+          "event": "completed",
+          "atMs": 24822,
+          "instanceId": "e2b0b0c2-ee40-4f09-b5eb-63c77674fabb",
+          "requestIndex": 1,
+          "initMs": 3592.854999989271
+        },
+        {
+          "event": "reuse",
+          "atMs": 24829,
+          "key": "gpu/fusion17/32/2/false/true/reference"
+        },
+        {
+          "event": "completed",
+          "atMs": 31351,
+          "instanceId": "e2b0b0c2-ee40-4f09-b5eb-63c77674fabb",
+          "requestIndex": 2,
+          "initMs": 0
+        }
+      ]
+    }
+  ]
+}

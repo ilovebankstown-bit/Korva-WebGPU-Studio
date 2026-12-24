@@ -1,0 +1,42 @@
+[
+  {
+    "voice": "bao_kim",
+    "lang": "vi",
+    "samples": 38192,
+    "rms": 6.031147506395609e-07,
+    "max": 7.294118404388428e-06,
+    "snr": 106.12363885675364
+  },
+  {
+    "voice": "gia_bao",
+    "lang": "en",
+    "samples": 159915,
+    "rms": 0,
+    "max": 0,
+    "snr": "identical"
+  },
+  {
+    "voice": "khanh_vy",
+    "lang": "vi",
+    "samples": 65632,
+    "rms": 2.0016101823220444e-06,
+    "max": 4.6759843826293945e-05,
+    "snr": 95.70884643989253
+  },
+  {
+    "voice": "khanh_vy",
+    "lang": "vi",
+    "samples": 43899,
+    "rms": 2.8265190834487647e-06,
+    "max": 8.071959018707275e-05,
+    "snr": 90.60534695456532
+  },
+  {
+    "voice": "bao_kim",
+    "lang": "vi",
+    "samples": 181270,
+    "rms": 0,
+    "max": 0,
+    "snr": "identical"
+  }
+]

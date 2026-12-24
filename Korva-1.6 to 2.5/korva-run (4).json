@@ -1,0 +1,147 @@
+{
+  "settings": {
+    "trace": true,
+    "graph": "fast",
+    "threads": 0,
+    "auto": false,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "gpu"
+  },
+  "characters": 59,
+  "elapsedMs": 6595.355000004172,
+  "audioSeconds": 4.110430839002268,
+  "realTime": 1.5755024843172039,
+  "gain": 1,
+  "fallback": "",
+  "version": "1.5",
+  "adapterInfo": {
+    "vendor": null,
+    "architecture": null,
+    "description": null,
+    "device": null,
+    "isFallbackAdapter": false,
+    "subgroupMinSize": 64,
+    "subgroupMaxSize": 64,
+    "maxInvocations": 1024,
+    "timestampsSupported": true
+  },
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "trace": {
+    "phases": {
+      "condition": {
+        "copyBufferToBuffer": 2,
+        "submit": 4,
+        "writeBuffer": 25,
+        "dispatchWorkgroups": 25
+      },
+      "step1": {
+        "submit": 88,
+        "copyBufferToBuffer": 19,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 0.26999999582767487
+      },
+      "step2": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 39.55500000715256
+      },
+      "step3": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 26.509999990463257
+      },
+      "step4": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 11.430000007152557
+      },
+      "step5": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 11.929999992251396
+      },
+      "step6": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 11.030000001192093
+      },
+      "step7": {
+        "submit": 91,
+        "copyBufferToBuffer": 18,
+        "writeBuffer": 1136,
+        "dispatchWorkgroups": 1136,
+        "mapAsync": 1,
+        "mapBufferBytes": 64,
+        "mapAsyncHostMs": 14.424999997019768
+      },
+      "vocoder": {
+        "writeBuffer": 107,
+        "dispatchWorkgroups": 107,
+        "submit": 7,
+        "copyBufferToBuffer": 2,
+        "mapAsync": 1,
+        "mapBufferBytes": 749568,
+        "mapAsyncHostMs": 29.935000002384186
+      }
+    },
+    "unavailable": [],
+    "gpuPassTimes": {
+      "count": 6691,
+      "skipped": 0,
+      "ms": {
+        "condition": 2.228224,
+        "step1": 110.69030399999978,
+        "step2": 104.5954559999998,
+        "step3": 86.31091199999987,
+        "step4": 75.56300800000011,
+        "step5": 80.28160000000004,
+        "step6": 76.54604800000014,
+        "step7": 74.64550400000016,
+        "vocoder": 25.296895999999997
+      }
+    }
+  },
+  "mode": "gpu",
+  "adapter": "",
+  "threads": 2,
+  "initMs": 3947.6950000077486,
+  "synthMs": 2608.9650000035763,
+  "runs": [
+    {
+      "sec": 4.200448513031006,
+      "peak": 0.8085370063781738,
+      "samples": 181270,
+      "frontendMs": 161.31999999284744,
+      "flowHostMs": 2179.7999999970198,
+      "vocoderAndWaitMs": 236.9450000077486
+    }
+  ],
+  "pcmSHA256": "a1fe798af77fa6ad071ff0f4b12310654c76583f61357c4a807cd663a437eeec"
+}

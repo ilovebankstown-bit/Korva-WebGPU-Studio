@@ -1,0 +1,38 @@
+{
+  "settings": {
+    "trace": false,
+    "graph": "fast",
+    "threads": 0,
+    "auto": true,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "cpu"
+  },
+  "characters": 9,
+  "elapsedMs": 5110.75,
+  "audioSeconds": 0.866031746031746,
+  "realTime": 1.0493729390838729,
+  "gain": 1,
+  "fallback": "Software GPU detected",
+  "version": "1.4",
+  "adapterInfo": null,
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "mode": "cpu",
+  "threads": 4,
+  "initMs": 4218.304999999935,
+  "synthMs": 825.2849999999162,
+  "runs": [
+    {
+      "sec": 1.3760417699813843,
+      "peak": 0.49722951650619507,
+      "samples": 38192,
+      "frontendMs": 32.330000000074506,
+      "flowHostMs": 705.9149999998044,
+      "vocoderAndWaitMs": 83.03000000002794
+    }
+  ],
+  "pcmSHA256": "fbe66ea9145a9d2d2d7b9aa66a5af44a785ed768ea5fdb4298d8120baaa01b48"
+}

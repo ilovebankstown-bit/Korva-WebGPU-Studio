@@ -1,0 +1,281 @@
+{
+  "version": "1.7",
+  "settings": {
+    "mode": "cpu",
+    "threads": 4,
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "voice": "bao_kim",
+    "lang": "vi"
+  },
+  "characters": 59,
+  "order": [
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128"
+    }
+  ],
+  "rows": [
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": null,
+      "version": "1.6",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 3351.4899999999907,
+      "synthMs": 1660.4700000000303,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 133.81500000000233,
+          "flowHostMs": 1356.6149999999907,
+          "vocoderAndWaitMs": 156.34500000003027
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.7",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 2778.140000000014,
+      "synthMs": 1785.5449999999837,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 51.90000000002328,
+          "flowHostMs": 1485.5449999999837,
+          "vocoderAndWaitMs": 241.19500000000698
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 128",
+      "version": "1.6",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 1723.0599999999977,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 74.72000000003027,
+          "flowHostMs": 1403.054999999993,
+          "vocoderAndWaitMs": 244.84499999997206
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 128",
+      "version": "1.7",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 1297.6549999999697,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 45.399999999965075,
+          "flowHostMs": 1036.2050000000163,
+          "vocoderAndWaitMs": 215.84999999997672
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 128",
+      "version": "1.7",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 1332.7399999999907,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 29.770000000018626,
+          "flowHostMs": 1093.789999999979,
+          "vocoderAndWaitMs": 209.03000000002794
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 128",
+      "version": "1.6",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 1348.5750000000116,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 42.59500000003027,
+          "flowHostMs": 1145.4899999999907,
+          "vocoderAndWaitMs": 160.32000000000698
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 128",
+      "version": "1.6",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 1362.6450000000186,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 33.20000000001164,
+          "flowHostMs": 1152.530000000028,
+          "vocoderAndWaitMs": 176.75
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 128",
+      "version": "1.7",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 1181.570000000007,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808538556098938,
+          "samples": 181270,
+          "frontendMs": 27.85999999998603,
+          "flowHostMs": 952.3400000000256,
+          "vocoderAndWaitMs": 201.2399999999907
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    }
+  ],
+  "scores": [
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "reason": "Reference",
+      "ms": 1362.6450000000186
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "ms": 1297.6549999999697,
+      "referenceMs": 1362.6450000000186,
+      "gain": 0.04769400687636771,
+      "paired": 0.13288494068521817,
+      "pass": false,
+      "reason": "Below 5%"
+    }
+  ],
+  "selected": {
+    "graph": "static15",
+    "limit": 128,
+    "name": "Batch 128"
+  },
+  "hidden": false,
+  "finished": true
+}

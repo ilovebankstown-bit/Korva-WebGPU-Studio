@@ -1,0 +1,1939 @@
+{
+  "version": "2.5",
+  "settings": {
+    "live": true,
+    "auto": false,
+    "mode": "cpu",
+    "steps": 7,
+    "threads": 2,
+    "seed": 198,
+    "speed": 1.05,
+    "voice": "bao_kim",
+    "lang": "vi"
+  },
+  "rows": [
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 1,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 3641.234999999404,
+      "synthMs": 1702.7249999996275,
+      "runs": [
+        {
+          "characters": 30,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            203.01499999966472,
+            195.3300000000745,
+            209.65500000026077,
+            181.00499999988824,
+            201.76999999955297,
+            169.2299999995157,
+            175.48000000044703
+          ],
+          "fenceMs": null,
+          "sec": 2.3489224910736084,
+          "peak": 0.7812491655349731,
+          "samples": 97854,
+          "frontendMs": 126.26500000059605,
+          "flowHostMs": 1336.0849999999627,
+          "vocoderAndWaitMs": 226.16499999910593
+        }
+      ],
+      "characters": 30,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 5358.674999999814,
+      "responseMs": 5359.639999999665,
+      "durationMs": 2218.91156462585,
+      "speed": 1.3031532188852197,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 5358.674999999814,
+          "samples": 97854,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 2,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2652.0600000005215,
+      "runs": [
+        {
+          "characters": 60,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            313.54999999981374,
+            371.070000000298,
+            297.77500000037253,
+            301.79000000003725,
+            349.35500000044703,
+            300.93500000052154,
+            288.125
+          ],
+          "fenceMs": null,
+          "sec": 4.20017147064209,
+          "peak": 0.7282423973083496,
+          "samples": 182140,
+          "frontendMs": 48.42500000074506,
+          "flowHostMs": 2223.0400000000373,
+          "vocoderAndWaitMs": 380.42499999981374
+        }
+      ],
+      "characters": 60,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 2652.4950000001118,
+      "responseMs": 2652.5400000000373,
+      "durationMs": 4130.158730158731,
+      "speed": 1.557339852853223,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 2652.4950000001118,
+          "samples": 182140,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 3,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3564.19000000041,
+      "runs": [
+        {
+          "characters": 90,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            424.15499999932945,
+            433.42499999981374,
+            374.71999999973923,
+            398.6699999999255,
+            414.84499999973923,
+            461.1800000006333,
+            416.37000000011176
+          ],
+          "fenceMs": null,
+          "sec": 6.3283538818359375,
+          "peak": 0.7287471890449524,
+          "samples": 271583,
+          "frontendMs": 65.06499999947846,
+          "flowHostMs": 2923.81500000041,
+          "vocoderAndWaitMs": 574.9150000000373
+        }
+      ],
+      "characters": 90,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 3564.679999999702,
+      "responseMs": 3564.7299999995157,
+      "durationMs": 6158.344671201814,
+      "speed": 1.7278384909898479,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 3564.679999999702,
+          "samples": 271583,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 4,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4934.405000000261,
+      "runs": [
+        {
+          "characters": 120,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            563.7050000000745,
+            596.0649999994785,
+            660.6949999993667,
+            614.730000000447,
+            573.4199999999255,
+            553.8800000008196,
+            576.5550000006333
+          ],
+          "fenceMs": null,
+          "sec": 9.073458671569824,
+          "peak": 0.7394723296165466,
+          "samples": 397052,
+          "frontendMs": 114.26499999966472,
+          "flowHostMs": 4139.515000000596,
+          "vocoderAndWaitMs": 680.4000000003725
+        }
+      ],
+      "characters": 120,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 4934.6850000005215,
+      "responseMs": 4934.950000000186,
+      "durationMs": 9003.44671201814,
+      "speed": 1.8246266190184357,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 4934.6850000005215,
+          "samples": 397052,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 5,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 6012.984999999404,
+      "runs": [
+        {
+          "characters": 160,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            691.730000000447,
+            725.464999999851,
+            690.5950000006706,
+            844.3150000004098,
+            664.7450000001118,
+            662.2350000003353,
+            706.5149999996647
+          ],
+          "fenceMs": null,
+          "sec": 11.391447067260742,
+          "peak": 0.7281479239463806,
+          "samples": 496629,
+          "frontendMs": 129.6499999994412,
+          "flowHostMs": 4986.004999999888,
+          "vocoderAndWaitMs": 896.9950000001118
+        }
+      ],
+      "characters": 160,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 6014.61999999918,
+      "responseMs": 6014.664999999106,
+      "durationMs": 11261.42857142857,
+      "speed": 1.8728515989029886,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 6014.61999999918,
+          "samples": 496629,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 6,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 6915.104999999516,
+      "runs": [
+        {
+          "characters": 200,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            804.0849999999627,
+            733.4000000003725,
+            803.1650000000373,
+            780.2849999992177,
+            841.5949999997392,
+            779.8150000004098,
+            862.105000000447
+          ],
+          "fenceMs": null,
+          "sec": 13.090176582336426,
+          "peak": 0.8189680576324463,
+          "samples": 572425,
+          "frontendMs": 193.46999999973923,
+          "flowHostMs": 5605.950000000186,
+          "vocoderAndWaitMs": 1115.570000000298
+        }
+      ],
+      "characters": 200,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 6915.554999999702,
+      "responseMs": 6915.610000000335,
+      "durationMs": 12980.15873015873,
+      "speed": 1.877073266444926,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 6915.554999999702,
+          "samples": 572425,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 7,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 8500.78000000026,
+      "runs": [
+        {
+          "characters": 240,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            921.9500000001863,
+            936.234999999404,
+            1002.6550000002608,
+            985.4199999999255,
+            1088.7099999999627,
+            1111.2199999997392,
+            1012.355000000447
+          ],
+          "fenceMs": null,
+          "sec": 14.795246124267578,
+          "peak": 0.8552168607711792,
+          "samples": 646737,
+          "frontendMs": 242.50499999988824,
+          "flowHostMs": 7058.995000000112,
+          "vocoderAndWaitMs": 1199.0300000002608
+        }
+      ],
+      "characters": 240,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 8501.354999999516,
+      "responseMs": 8501.400000000373,
+      "durationMs": 14665.238095238095,
+      "speed": 1.725163819700974,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 8501.354999999516,
+          "samples": 646737,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 8,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 8841.455000000075,
+      "runs": [
+        {
+          "characters": 300,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            975.9500000001863,
+            983.6399999996647,
+            970.5999999996275,
+            971.339999999851,
+            1129.4050000002608,
+            1007.0849999999627,
+            993.7099999999627
+          ],
+          "fenceMs": null,
+          "sec": 15.92955493927002,
+          "peak": 0.7791237235069275,
+          "samples": 698524,
+          "frontendMs": 397.7599999997765,
+          "flowHostMs": 7032.180000000633,
+          "vocoderAndWaitMs": 1411.3849999997765
+        }
+      ],
+      "characters": 300,
+      "batching": "whole",
+      "round": 0,
+      "firstMs": 8841.775000000373,
+      "responseMs": 8841.81500000041,
+      "durationMs": 15839.546485260771,
+      "speed": 1.7915090316311781,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 8841.775000000373,
+          "samples": 698524,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 9,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 6439.219999999739,
+      "runs": [
+        {
+          "characters": 160,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            718.2000000001863,
+            770.1450000004843,
+            690.5099999997765,
+            773.6749999998137,
+            773.4900000002235,
+            804.8999999994412,
+            825.1900000004098
+          ],
+          "fenceMs": null,
+          "sec": 11.391447067260742,
+          "peak": 0.7281479239463806,
+          "samples": 496629,
+          "frontendMs": 126.64499999955297,
+          "flowHostMs": 5356.730000000447,
+          "vocoderAndWaitMs": 955.75
+        }
+      ],
+      "characters": 160,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 6439.584999999963,
+      "responseMs": 6439.644999999553,
+      "durationMs": 11261.42857142857,
+      "speed": 1.7488808538035705,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 6439.584999999963,
+          "samples": 496629,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 10,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 5175.379999999888,
+      "runs": [
+        {
+          "characters": 120,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            665.8549999995157,
+            657.4249999998137,
+            640.9050000002608,
+            590.3499999996275,
+            609.1700000008568,
+            548.355000000447,
+            570.2400000002235
+          ],
+          "fenceMs": null,
+          "sec": 9.073458671569824,
+          "peak": 0.7394723296165466,
+          "samples": 397052,
+          "frontendMs": 109.16000000014901,
+          "flowHostMs": 4283.020000000484,
+          "vocoderAndWaitMs": 783.0949999997392
+        }
+      ],
+      "characters": 120,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 5176.285000000149,
+      "responseMs": 5176.4000000003725,
+      "durationMs": 9003.44671201814,
+      "speed": 1.739668722300263,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 5176.285000000149,
+          "samples": 397052,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 11,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 7373.195000000298,
+      "runs": [
+        {
+          "characters": 200,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            784.910000000149,
+            805.144999999553,
+            843.5800000000745,
+            927,
+            914.6150000002235,
+            898.125,
+            807.25
+          ],
+          "fenceMs": null,
+          "sec": 13.090176582336426,
+          "peak": 0.8189680576324463,
+          "samples": 572425,
+          "frontendMs": 200.1049999995157,
+          "flowHostMs": 5981.710000000894,
+          "vocoderAndWaitMs": 1191.2799999993294
+        }
+      ],
+      "characters": 200,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 7373.535000000149,
+      "responseMs": 7373.5800000000745,
+      "durationMs": 12980.15873015873,
+      "speed": 1.7604523859952443,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 7373.535000000149,
+          "samples": 572425,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 12,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3623.6899999994785,
+      "runs": [
+        {
+          "characters": 90,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            451.37000000011176,
+            459.83499999996275,
+            445.82500000018626,
+            441.3549999995157,
+            382.054999999702,
+            378.8150000004098,
+            419.3199999993667
+          ],
+          "fenceMs": null,
+          "sec": 6.3283538818359375,
+          "peak": 0.7287471890449524,
+          "samples": 271583,
+          "frontendMs": 106.56000000052154,
+          "flowHostMs": 2979.0999999996275,
+          "vocoderAndWaitMs": 537.9199999999255
+        }
+      ],
+      "characters": 90,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 3623.945000000298,
+      "responseMs": 3624.054999999702,
+      "durationMs": 6158.344671201814,
+      "speed": 1.6994678549221098,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 3623.945000000298,
+          "samples": 271583,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 13,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 9346.090000000782,
+      "runs": [
+        {
+          "characters": 300,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            1032.2800000002608,
+            1127.7450000001118,
+            1186.4400000004098,
+            1120.8349999999627,
+            1163.0300000002608,
+            1034.3899999996647,
+            1052.8849999997765
+          ],
+          "fenceMs": null,
+          "sec": 15.92955493927002,
+          "peak": 0.7791237235069275,
+          "samples": 698524,
+          "frontendMs": 286.9400000004098,
+          "flowHostMs": 7718.354999999516,
+          "vocoderAndWaitMs": 1340.6800000006333
+        }
+      ],
+      "characters": 300,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 9346.290000000037,
+      "responseMs": 9346.334999999963,
+      "durationMs": 15839.546485260771,
+      "speed": 1.6947778680987926,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 9346.290000000037,
+          "samples": 698524,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 14,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 8302.480000000447,
+      "runs": [
+        {
+          "characters": 240,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            919.2250000005588,
+            1084.894999999553,
+            1036.4650000007823,
+            954.9150000000373,
+            1008.2350000003353,
+            1013.6350000007078,
+            899.894999999553
+          ],
+          "fenceMs": null,
+          "sec": 14.795246124267578,
+          "peak": 0.8552168607711792,
+          "samples": 646737,
+          "frontendMs": 233.875,
+          "flowHostMs": 6918.160000000149,
+          "vocoderAndWaitMs": 1150.0499999998137
+        }
+      ],
+      "characters": 240,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 8303.55999999959,
+      "responseMs": 8303.814999999478,
+      "durationMs": 14665.238095238095,
+      "speed": 1.766368373695246,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 8303.55999999959,
+          "samples": 646737,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 15,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1134.6699999999255,
+      "runs": [
+        {
+          "characters": 30,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            146.6599999992177,
+            151.81499999947846,
+            147.02500000037253,
+            132.37000000011176,
+            125.70000000018626,
+            130.660000000149,
+            122.46499999985099
+          ],
+          "fenceMs": null,
+          "sec": 2.3489224910736084,
+          "peak": 0.7812491655349731,
+          "samples": 97854,
+          "frontendMs": 21.915000000037253,
+          "flowHostMs": 957.1299999998882,
+          "vocoderAndWaitMs": 155.54000000003725
+        }
+      ],
+      "characters": 30,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 1134.8899999996647,
+      "responseMs": 1134.929999999702,
+      "durationMs": 2218.91156462585,
+      "speed": 1.9555567386341366,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 1134.8899999996647,
+          "samples": 97854,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 16,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2159.5049999998882,
+      "runs": [
+        {
+          "characters": 60,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            244.9099999992177,
+            261.3950000004843,
+            215.18499999959022,
+            244.18999999947846,
+            244.1499999994412,
+            266.26999999955297,
+            258.2599999997765
+          ],
+          "fenceMs": null,
+          "sec": 4.20017147064209,
+          "peak": 0.7282423973083496,
+          "samples": 182140,
+          "frontendMs": 38.47999999951571,
+          "flowHostMs": 1734.75,
+          "vocoderAndWaitMs": 386.16500000003725
+        }
+      ],
+      "characters": 60,
+      "batching": "whole",
+      "round": 1,
+      "firstMs": 2159.894999999553,
+      "responseMs": 2159.9850000003353,
+      "durationMs": 4130.158730158731,
+      "speed": 1.9125488156586552,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 2159.894999999553,
+          "samples": 182140,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 17,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2189.9550000000745,
+      "runs": [
+        {
+          "characters": 60,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            237.14499999955297,
+            227.2749999994412,
+            274.26999999955297,
+            300.84500000067055,
+            239.00499999988824,
+            244.964999999851,
+            258.54000000003725
+          ],
+          "fenceMs": null,
+          "sec": 4.20017147064209,
+          "peak": 0.7282423973083496,
+          "samples": 182140,
+          "frontendMs": 49.45999999996275,
+          "flowHostMs": 1784.2949999999255,
+          "vocoderAndWaitMs": 356.1150000002235
+        }
+      ],
+      "characters": 60,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 2190.1699999999255,
+      "responseMs": 2190.2099999999627,
+      "durationMs": 4130.158730158731,
+      "speed": 1.8859559809030735,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 2190.1699999999255,
+          "samples": 182140,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 18,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1192.1699999999255,
+      "runs": [
+        {
+          "characters": 30,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            132.32499999925494,
+            129.9799999995157,
+            128.54999999981374,
+            137.09499999973923,
+            147.28000000026077,
+            158.8050000006333,
+            152.51999999955297
+          ],
+          "fenceMs": null,
+          "sec": 2.3489224910736084,
+          "peak": 0.7812491655349731,
+          "samples": 97854,
+          "frontendMs": 22.62000000011176,
+          "flowHostMs": 987.6949999993667,
+          "vocoderAndWaitMs": 181.7250000005588
+        }
+      ],
+      "characters": 30,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 1192.339999999851,
+      "responseMs": 1192.4150000000373,
+      "durationMs": 2218.91156462585,
+      "speed": 1.8612375455060846,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 1192.339999999851,
+          "samples": 97854,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 19,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 7137.7050000000745,
+      "runs": [
+        {
+          "characters": 240,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            893.0550000006333,
+            897.6399999996647,
+            773.4000000003725,
+            886.5599999995902,
+            856.5900000007823,
+            819.2999999998137,
+            811.089999999851
+          ],
+          "fenceMs": null,
+          "sec": 14.795246124267578,
+          "peak": 0.8552168607711792,
+          "samples": 646737,
+          "frontendMs": 186.22499999962747,
+          "flowHostMs": 5938.195000000298,
+          "vocoderAndWaitMs": 1013.0999999996275
+        }
+      ],
+      "characters": 240,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 7138.4199999999255,
+      "responseMs": 7138.5,
+      "durationMs": 14665.238095238095,
+      "speed": 2.054615327368943,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 7138.4199999999255,
+          "samples": 646737,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 20,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 8225.06500000041,
+      "runs": [
+        {
+          "characters": 300,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            1028.5650000004098,
+            1020.2649999996647,
+            985.445000000298,
+            905.0449999999255,
+            978.8699999991804,
+            886.804999999702,
+            994.140000000596
+          ],
+          "fenceMs": null,
+          "sec": 15.92955493927002,
+          "peak": 0.7791237235069275,
+          "samples": 698524,
+          "frontendMs": 286.73000000044703,
+          "flowHostMs": 6799.9550000000745,
+          "vocoderAndWaitMs": 1138.2549999998882
+        }
+      ],
+      "characters": 300,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 8225.549999999814,
+      "responseMs": 8225.584999999963,
+      "durationMs": 15839.546485260771,
+      "speed": 1.9257655088756116,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 8225.549999999814,
+          "samples": 698524,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 21,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3109.300000000745,
+      "runs": [
+        {
+          "characters": 90,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            327.89499999955297,
+            405.87000000011176,
+            348.695000000298,
+            362.92499999981374,
+            311.0149999996647,
+            361.79000000003725,
+            392.804999999702
+          ],
+          "fenceMs": null,
+          "sec": 6.3283538818359375,
+          "peak": 0.7287471890449524,
+          "samples": 271583,
+          "frontendMs": 55.950000000186265,
+          "flowHostMs": 2511.9699999997392,
+          "vocoderAndWaitMs": 540.7949999999255
+        }
+      ],
+      "characters": 90,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 3125.2949999999255,
+      "responseMs": 3125.625,
+      "durationMs": 6158.344671201814,
+      "speed": 1.9806209343583245,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 3125.2949999999255,
+          "samples": 271583,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 22,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 6195.089999999851,
+      "runs": [
+        {
+          "characters": 200,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            784.6549999993294,
+            739.160000000149,
+            822.2799999993294,
+            712.910000000149,
+            702.9899999992922,
+            663.4799999995157,
+            696.410000000149
+          ],
+          "fenceMs": null,
+          "sec": 13.090176582336426,
+          "peak": 0.8189680576324463,
+          "samples": 572425,
+          "frontendMs": 175.0800000000745,
+          "flowHostMs": 5123.245000000112,
+          "vocoderAndWaitMs": 896.6399999996647
+        }
+      ],
+      "characters": 200,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 6196.270000000484,
+      "responseMs": 6196.520000000484,
+      "durationMs": 12980.15873015873,
+      "speed": 2.0952332783154146,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 6196.270000000484,
+          "samples": 572425,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 23,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4189.754999999888,
+      "runs": [
+        {
+          "characters": 120,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            465.839999999851,
+            484.47499999962747,
+            468.0149999996647,
+            539.9349999995902,
+            484.90500000026077,
+            494.7749999994412,
+            499.2050000000745
+          ],
+          "fenceMs": null,
+          "sec": 9.073458671569824,
+          "peak": 0.7394723296165466,
+          "samples": 397052,
+          "frontendMs": 89.27000000048429,
+          "flowHostMs": 3437.5999999996275,
+          "vocoderAndWaitMs": 662.7200000006706
+        }
+      ],
+      "characters": 120,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 4190.299999999814,
+      "responseMs": 4190.370000000112,
+      "durationMs": 9003.44671201814,
+      "speed": 2.1489196174999208,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 4190.299999999814,
+          "samples": 397052,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 24,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 5271.780000000261,
+      "runs": [
+        {
+          "characters": 160,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            610.3849999997765,
+            632.0499999998137,
+            675.195000000298,
+            591.570000000298,
+            573.2199999997392,
+            588.570000000298,
+            622.9599999999627
+          ],
+          "fenceMs": null,
+          "sec": 11.391447067260742,
+          "peak": 0.7281479239463806,
+          "samples": 496629,
+          "frontendMs": 123.23000000044703,
+          "flowHostMs": 4294.785000000149,
+          "vocoderAndWaitMs": 853.6650000000373
+        }
+      ],
+      "characters": 160,
+      "batching": "whole",
+      "round": 2,
+      "firstMs": 5272.074999999255,
+      "responseMs": 5272.125,
+      "durationMs": 11261.42857142857,
+      "speed": 2.13617195168008,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 5272.074999999255,
+          "samples": 496629,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 25,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 8256.365000000224,
+      "runs": [
+        {
+          "characters": 300,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            908.1000000005588,
+            841.0049999998882,
+            874.4900000002235,
+            935.3250000001863,
+            1106.4950000001118,
+            956.9399999994785,
+            1092.2199999997392
+          ],
+          "fenceMs": null,
+          "sec": 15.92955493927002,
+          "peak": 0.7791237235069275,
+          "samples": 698524,
+          "frontendMs": 264.9449999993667,
+          "flowHostMs": 6715.504999999888,
+          "vocoderAndWaitMs": 1275.7949999999255
+        }
+      ],
+      "characters": 300,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 8256.549999999814,
+      "responseMs": 8256.589999999851,
+      "durationMs": 15839.546485260771,
+      "speed": 1.9184649037754922,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 8256.549999999814,
+          "samples": 698524,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 26,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 7156.5600000005215,
+      "runs": [
+        {
+          "characters": 240,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            849.0949999997392,
+            811.7949999999255,
+            848.4799999995157,
+            805.839999999851,
+            793.2350000003353,
+            798.9599999999627,
+            865.1150000002235
+          ],
+          "fenceMs": null,
+          "sec": 14.795246124267578,
+          "peak": 0.8552168607711792,
+          "samples": 646737,
+          "frontendMs": 220.72499999962747,
+          "flowHostMs": 5773.070000000298,
+          "vocoderAndWaitMs": 1162.625
+        }
+      ],
+      "characters": 240,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 7156.80999999959,
+      "responseMs": 7156.854999999516,
+      "durationMs": 14665.238095238095,
+      "speed": 2.049202143940249,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 7156.80999999959,
+          "samples": 646737,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 27,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1123.5400000000373,
+      "runs": [
+        {
+          "characters": 30,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            128.70000000018626,
+            130.125,
+            133.42499999981374,
+            126.51500000059605,
+            125.79999999981374,
+            146.84499999973923,
+            130.464999999851
+          ],
+          "fenceMs": null,
+          "sec": 2.3489224910736084,
+          "peak": 0.7812491655349731,
+          "samples": 97854,
+          "frontendMs": 26.049999999813735,
+          "flowHostMs": 922.304999999702,
+          "vocoderAndWaitMs": 175.07500000018626
+        }
+      ],
+      "characters": 30,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 1123.8150000004098,
+      "responseMs": 1123.855000000447,
+      "durationMs": 2218.91156462585,
+      "speed": 1.9749288540023289,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 1123.8150000004098,
+          "samples": 97854,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 28,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2114.4500000001863,
+      "runs": [
+        {
+          "characters": 60,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            231.875,
+            304.6349999997765,
+            257.17499999981374,
+            226.84999999962747,
+            236.48500000033528,
+            233.62000000011176,
+            246.27500000037253
+          ],
+          "fenceMs": null,
+          "sec": 4.20017147064209,
+          "peak": 0.7282423973083496,
+          "samples": 182140,
+          "frontendMs": 39.110000000335276,
+          "flowHostMs": 1738.9150000000373,
+          "vocoderAndWaitMs": 336.3300000000745
+        }
+      ],
+      "characters": 60,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 2114.695000000298,
+      "responseMs": 2114.730000000447,
+      "durationMs": 4130.158730158731,
+      "speed": 1.9533016766338134,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 2114.695000000298,
+          "samples": 182140,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 29,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 5501.975000000559,
+      "runs": [
+        {
+          "characters": 160,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            634.195000000298,
+            596.0849999999627,
+            585.7199999997392,
+            652.9950000001118,
+            703.7100000008941,
+            638.6899999994785,
+            627.7350000003353
+          ],
+          "fenceMs": null,
+          "sec": 11.391447067260742,
+          "peak": 0.7281479239463806,
+          "samples": 496629,
+          "frontendMs": 120.55499999970198,
+          "flowHostMs": 4439.745000000112,
+          "vocoderAndWaitMs": 941.5800000000745
+        }
+      ],
+      "characters": 160,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 5502.555000000633,
+      "responseMs": 5502.605000000447,
+      "durationMs": 11261.42857142857,
+      "speed": 2.046797481164023,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 5502.555000000633,
+          "samples": 496629,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 30,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4467.0449999999255,
+      "runs": [
+        {
+          "characters": 120,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            553.785000000149,
+            539.2749999994412,
+            543.2050000000745,
+            523.589999999851,
+            517.589999999851,
+            536.644999999553,
+            482.07500000018626
+          ],
+          "fenceMs": null,
+          "sec": 9.073458671569824,
+          "peak": 0.7394723296165466,
+          "samples": 397052,
+          "frontendMs": 84.24500000011176,
+          "flowHostMs": 3696.6699999999255,
+          "vocoderAndWaitMs": 686.035000000149
+        }
+      ],
+      "characters": 120,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 4467.6500000003725,
+      "responseMs": 4467.714999999851,
+      "durationMs": 9003.44671201814,
+      "speed": 2.015526306992271,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 4467.6500000003725,
+          "samples": 397052,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 31,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 6345.799999999814,
+      "runs": [
+        {
+          "characters": 200,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            689.3500000005588,
+            780.2299999995157,
+            706.3250000001863,
+            679.5900000007823,
+            791.2350000003353,
+            752.7250000005588,
+            779.6650000000373
+          ],
+          "fenceMs": null,
+          "sec": 13.090176582336426,
+          "peak": 0.8189680576324463,
+          "samples": 572425,
+          "frontendMs": 154.84500000067055,
+          "flowHostMs": 5180.139999999665,
+          "vocoderAndWaitMs": 1010.7099999999627
+        }
+      ],
+      "characters": 200,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 6346.069999999367,
+      "responseMs": 6346.104999999516,
+      "durationMs": 12980.15873015873,
+      "speed": 2.045472395940482,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 6346.069999999367,
+          "samples": 572425,
+          "sr": 44100
+        }
+      ]
+    },
+    {
+      "version": "2.5",
+      "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+      "requestIndex": 32,
+      "path": "reference",
+      "limit": 32,
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2954.1200000001118,
+      "runs": [
+        {
+          "characters": 90,
+          "bufferMs": 0,
+          "cost": {
+            "fixed": 1400,
+            "perChar": 12
+          },
+          "passMs": [
+            346.15499999932945,
+            378.5100000007078,
+            350.6150000002235,
+            351.4550000000745,
+            334.05000000074506,
+            321.98499999940395,
+            330.5249999994412
+          ],
+          "fenceMs": null,
+          "sec": 6.3283538818359375,
+          "peak": 0.7287471890449524,
+          "samples": 271583,
+          "frontendMs": 61.869999999180436,
+          "flowHostMs": 2413.875,
+          "vocoderAndWaitMs": 478.2700000004843
+        }
+      ],
+      "characters": 90,
+      "batching": "whole",
+      "round": 3,
+      "firstMs": 2954.355000000447,
+      "responseMs": 2954.43499999959,
+      "durationMs": 6158.344671201814,
+      "speed": 2.0846630032637745,
+      "rms": 0,
+      "maxAbs": 0,
+      "ok": true,
+      "clips": [
+        {
+          "readyMs": 2954.355000000447,
+          "samples": 271583,
+          "sr": 44100
+        }
+      ]
+    }
+  ],
+  "scores": [
+    {
+      "characters": 30,
+      "ms": 1134.6699999999255,
+      "durationMs": 2218.91156462585,
+      "firstMs": 1134.8899999996647,
+      "speed": 1.9555567386341366,
+      "peak": 0.7812491655349731,
+      "marginMs": 1083.9815646261482,
+      "hits": 0
+    },
+    {
+      "characters": 60,
+      "ms": 2159.5049999998882,
+      "durationMs": 4130.158730158731,
+      "firstMs": 2159.894999999553,
+      "speed": 1.9125488156586552,
+      "peak": 0.7282423973083496,
+      "marginMs": 1970.1737301583953,
+      "hits": 0
+    },
+    {
+      "characters": 90,
+      "ms": 3109.300000000745,
+      "durationMs": 6158.344671201814,
+      "firstMs": 3125.2949999999255,
+      "speed": 1.9806209343583245,
+      "peak": 0.7287471890449524,
+      "marginMs": 3032.719671201814,
+      "hits": 0
+    },
+    {
+      "characters": 120,
+      "ms": 4467.0449999999255,
+      "durationMs": 9003.44671201814,
+      "firstMs": 4467.6500000003725,
+      "speed": 2.015526306992271,
+      "peak": 0.7394723296165466,
+      "marginMs": 4535.731712018289,
+      "hits": 0
+    },
+    {
+      "characters": 160,
+      "ms": 5501.975000000559,
+      "durationMs": 11261.42857142857,
+      "firstMs": 5502.555000000633,
+      "speed": 2.046797481164023,
+      "peak": 0.7281479239463806,
+      "marginMs": 5758.823571428124,
+      "hits": 0
+    },
+    {
+      "characters": 200,
+      "ms": 6345.799999999814,
+      "durationMs": 12980.15873015873,
+      "firstMs": 6346.069999999367,
+      "speed": 2.045472395940482,
+      "peak": 0.8189680576324463,
+      "marginMs": 6634.053730159214,
+      "hits": 0
+    },
+    {
+      "characters": 240,
+      "ms": 7156.5600000005215,
+      "durationMs": 14665.238095238095,
+      "firstMs": 7156.80999999959,
+      "speed": 2.049202143940249,
+      "peak": 0.8552168607711792,
+      "marginMs": 7508.38309523858,
+      "hits": 0
+    },
+    {
+      "characters": 300,
+      "ms": 8256.365000000224,
+      "durationMs": 15839.546485260771,
+      "firstMs": 8256.549999999814,
+      "speed": 1.9184649037754922,
+      "peak": 0.7791237235069275,
+      "marginMs": 7582.95648526092,
+      "hits": 0
+    }
+  ],
+  "finished": true,
+  "hidden": false,
+  "order": [
+    [
+      30,
+      60,
+      90,
+      120,
+      160,
+      200,
+      240,
+      300
+    ],
+    [
+      160,
+      120,
+      200,
+      90,
+      300,
+      240,
+      30,
+      60
+    ],
+    [
+      60,
+      30,
+      240,
+      300,
+      90,
+      200,
+      120,
+      160
+    ],
+    [
+      300,
+      240,
+      30,
+      60,
+      160,
+      120,
+      200,
+      90
+    ]
+  ],
+  "instanceId": "261eb339-0582-4c23-bfe5-80cc141465c2",
+  "model": {
+    "fixed": 770.2985963455822,
+    "perChar": 26.640692691030786
+  }
+}

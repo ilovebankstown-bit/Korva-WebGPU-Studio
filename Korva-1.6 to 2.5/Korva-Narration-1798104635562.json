@@ -1,0 +1,295 @@
+{
+  "settings": {
+    "trace": false,
+    "live": true,
+    "batching": "adaptive",
+    "path": "reference",
+    "limit": 32,
+    "graph": "fusion17",
+    "threads": 2,
+    "auto": false,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "gpu",
+    "model": {
+      "fixed": 1116.5565510951972,
+      "perChar": 12.720602159400121
+    }
+  },
+  "characters": 555,
+  "elapsedMs": 6573.979999989271,
+  "audioSeconds": 36.79267573696145,
+  "realTime": 5.61535490795849,
+  "gain": 1,
+  "fallback": "",
+  "version": "2.5",
+  "instanceId": "9247a758-f421-4765-977c-5ac9293718f2",
+  "requestIndex": 34,
+  "path": "reference",
+  "limit": 32,
+  "adapterInfo": {
+    "vendor": null,
+    "architecture": null,
+    "description": null,
+    "device": null,
+    "isFallbackAdapter": false,
+    "subgroupMinSize": 64,
+    "subgroupMaxSize": 64,
+    "maxInvocations": 1024,
+    "timestampsSupported": true
+  },
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "mode": "gpu",
+  "adapter": "",
+  "threads": 2,
+  "initMs": 0,
+  "synthMs": 6552.155000001192,
+  "runs": [
+    {
+      "characters": 60,
+      "bufferMs": 0,
+      "cost": {
+        "fixed": 1116.5565510951972,
+        "perChar": 12.720602159400121
+      },
+      "passMs": [
+        186.9549999833107,
+        133.58500000834465,
+        140.0750000178814,
+        135.52000001072884,
+        142.51499998569489,
+        133.09999999403954,
+        134.92500001192093
+      ],
+      "fenceMs": null,
+      "sec": 4.20017147064209,
+      "peak": 0.7282432317733765,
+      "samples": 182140,
+      "frontendMs": 75.77000001072884,
+      "flowHostMs": 1006.8400000035763,
+      "vocoderAndWaitMs": 113.50499999523163
+    },
+    {
+      "characters": 90,
+      "bufferMs": 4155.15873015873,
+      "cost": {
+        "fixed": 1015.037792258074,
+        "perChar": 11.564028637336726
+      },
+      "passMs": [
+        189.09999999403954,
+        164.58500000834465,
+        155.72999998927116,
+        155.9849999845028,
+        149.51499998569489,
+        155.4399999976158,
+        161.40999999642372
+      ],
+      "fenceMs": null,
+      "sec": 6.3283538818359375,
+      "peak": 0.7832089066505432,
+      "samples": 271583,
+      "frontendMs": 71.66499999165535,
+      "flowHostMs": 1132.0150000154972,
+      "vocoderAndWaitMs": 128.04499998688698
+    },
+    {
+      "characters": 226,
+      "bufferMs": 8974.836734693878,
+      "cost": {
+        "fixed": 925.6634085987267,
+        "perChar": 10.545812429069443
+      },
+      "passMs": [
+        227.39999997615814,
+        226.68000000715256,
+        236.49500000476837,
+        238.44999998807907,
+        224.82499998807907,
+        288.55500000715256,
+        239.14500001072884
+      ],
+      "fenceMs": null,
+      "sec": 14.50054931640625,
+      "peak": 0.9878813028335571,
+      "samples": 635505,
+      "frontendMs": 239.28999999165535,
+      "flowHostMs": 1681.7450000047684,
+      "vocoderAndWaitMs": 217.10499998927116
+    },
+    {
+      "characters": 176,
+      "bufferMs": 21236.04761904762,
+      "cost": {
+        "fixed": 843.7810112838489,
+        "perChar": 9.61295022958763
+      },
+      "passMs": [
+        309.3250000178814,
+        284.02999997138977,
+        217.08000001311302,
+        189.6050000190735,
+        194.5750000178814,
+        189.6899999976158,
+        201.75
+      ],
+      "fenceMs": null,
+      "sec": 12.243631362915039,
+      "peak": 0.8271986842155457,
+      "samples": 533329,
+      "frontendMs": 164.28999999165535,
+      "flowHostMs": 1586.219999998808,
+      "vocoderAndWaitMs": 117.21500000357628
+    }
+  ],
+  "playback": {
+    "depth": 1,
+    "clips": [
+      {
+        "peak": 0.7282432317733765,
+        "gain": 1,
+        "index": 0,
+        "readyMs": 1207.2599999904633,
+        "durationMs": 4130.158730158731,
+        "leadMs": null,
+        "gapMs": 0,
+        "at": 1.2169999999999999
+      },
+      {
+        "peak": 0.7832089066505432,
+        "gain": 1,
+        "index": 1,
+        "readyMs": 2542.1349999904633,
+        "durationMs": 6158.344671201814,
+        "leadMs": 2816.4920634920636,
+        "gapMs": 0,
+        "at": 5.34715873015873
+      },
+      {
+        "peak": 0.9878813028335571,
+        "gain": 1,
+        "index": 2,
+        "readyMs": 4692.534999996424,
+        "durationMs": 14410.544217687075,
+        "leadMs": 6825.503401360545,
+        "gapMs": 0,
+        "at": 11.505503401360544
+      },
+      {
+        "peak": 0.8271986842155457,
+        "gain": 1,
+        "index": 3,
+        "readyMs": 6566.340000003576,
+        "durationMs": 12093.628117913833,
+        "leadMs": 19364.04761904762,
+        "gapMs": 0,
+        "at": 25.916047619047617
+      }
+    ],
+    "contextRate": 48000,
+    "totalGapMs": 0,
+    "completed": true
+  },
+  "pcmSHA256": "49b6733fe385a86b76676be81953b4dcf987546610d479367f3c9601bcc6bb01",
+  "pageId": "36d9fa77-7472-42ba-8096-8e16c4f6e223",
+  "events": [
+    {
+      "event": "page opened",
+      "atMs": 143,
+      "navigation": "navigate",
+      "discarded": false
+    },
+    {
+      "event": "hidden",
+      "atMs": 23082
+    },
+    {
+      "event": "visible",
+      "atMs": 23120
+    },
+    {
+      "event": "hidden",
+      "atMs": 24410
+    },
+    {
+      "event": "visible",
+      "atMs": 24420
+    },
+    {
+      "event": "spawn",
+      "atMs": 36845,
+      "key": "gpu/fusion17/32/2/false/true/reference"
+    },
+    {
+      "event": "completed",
+      "atMs": 46905,
+      "instanceId": "7553b834-3b3d-4db3-9f1c-2f6f00e74ffc",
+      "requestIndex": 1,
+      "initMs": 3499.949999988079
+    },
+    {
+      "event": "reuse",
+      "atMs": 49847,
+      "key": "gpu/fusion17/32/2/false/true/reference"
+    },
+    {
+      "event": "completed",
+      "atMs": 89402,
+      "instanceId": "7553b834-3b3d-4db3-9f1c-2f6f00e74ffc",
+      "requestIndex": 2,
+      "initMs": 0
+    },
+    {
+      "event": "worker released",
+      "atMs": 99971,
+      "reason": "batch test"
+    },
+    {
+      "event": "batch test handoff",
+      "atMs": 202798
+    },
+    {
+      "event": "hidden",
+      "atMs": 361507
+    },
+    {
+      "event": "visible",
+      "atMs": 586922
+    },
+    {
+      "event": "reuse",
+      "atMs": 600108,
+      "key": "gpu/fusion17/32/2/false/false/reference"
+    },
+    {
+      "event": "completed",
+      "atMs": 638882,
+      "instanceId": "9247a758-f421-4765-977c-5ac9293718f2",
+      "requestIndex": 33,
+      "initMs": 0
+    },
+    {
+      "event": "hidden",
+      "atMs": 665295
+    },
+    {
+      "event": "visible",
+      "atMs": 672437
+    },
+    {
+      "event": "reuse",
+      "atMs": 728879,
+      "key": "gpu/fusion17/32/2/false/false/reference"
+    },
+    {
+      "event": "completed",
+      "atMs": 766896,
+      "instanceId": "9247a758-f421-4765-977c-5ac9293718f2",
+      "requestIndex": 34,
+      "initMs": 0
+    }
+  ]
+}

@@ -1,0 +1,2349 @@
+{
+  "version": "1.8",
+  "settings": {
+    "mode": "gpu",
+    "threads": 2,
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "voice": "bao_kim",
+    "lang": "vi"
+  },
+  "characters": 59,
+  "order": [
+    {
+      "graph": "fusion17",
+      "limit": 256,
+      "name": "Fusion 256"
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128"
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32"
+    },
+    {
+      "graph": "fusion17",
+      "limit": 96,
+      "name": "Fusion 96"
+    }
+  ],
+  "rows": [
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4068.6350000202656,
+      "synthMs": 1986.0399999916553,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 147.21499997377396,
+          "flowHostMs": 1540.4850000143051,
+          "vocoderAndWaitMs": 262.4350000023842
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 256,
+      "name": "Fusion 256",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4569.289999991655,
+      "synthMs": 2954.550000011921,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 107.68000000715256,
+          "flowHostMs": 2309.270000010729,
+          "vocoderAndWaitMs": 502.09999999403954
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 256",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2578.8799999952316,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 58.73499998450279,
+          "flowHostMs": 2276.094999998808,
+          "vocoderAndWaitMs": 243.9399999976158
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 256,
+      "name": "Fusion 256",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 256",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3200.4149999916553,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 94.97499999403954,
+          "flowHostMs": 2904.905000001192,
+          "vocoderAndWaitMs": 200.33500000834465
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 256,
+      "name": "Fusion 256",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 256",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2805.5549999773502,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 85.93000000715256,
+          "flowHostMs": 2505.2450000047684,
+          "vocoderAndWaitMs": 214.22499999403954
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 256",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2976.544999986887,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 49.5,
+          "flowHostMs": 2792.1749999821186,
+          "vocoderAndWaitMs": 134.75999999046326
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 256",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2907.4000000059605,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.30500000715256,
+          "flowHostMs": 2704.935000002384,
+          "vocoderAndWaitMs": 141.03999999165535
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 256,
+      "name": "Fusion 256",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 256",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2610.955000013113,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 52.1700000166893,
+          "flowHostMs": 2382.979999989271,
+          "vocoderAndWaitMs": 175.68000000715256
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4405.5999999940395,
+      "synthMs": 2448.844999998808,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 89.30000001192093,
+          "flowHostMs": 1740.5550000071526,
+          "vocoderAndWaitMs": 607.3149999976158
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 128",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2941.1599999964237,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 67.49500000476837,
+          "flowHostMs": 2641.734999984503,
+          "vocoderAndWaitMs": 231.76000002026558
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 128",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3297.8650000095367,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 90.85500001907349,
+          "flowHostMs": 3048.0549999773502,
+          "vocoderAndWaitMs": 155.91500002145767
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 128",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3285.9300000071526,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 64.2199999988079,
+          "flowHostMs": 3071.685000002384,
+          "vocoderAndWaitMs": 149.94999998807907
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 128",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2750.8350000083447,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 68.18999999761581,
+          "flowHostMs": 2567.4899999797344,
+          "vocoderAndWaitMs": 115.0300000011921
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 128",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2684.7849999964237,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 54.53000000119209,
+          "flowHostMs": 2474.0550000071526,
+          "vocoderAndWaitMs": 156.11000001430511
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 128",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3079.1449999809265,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 55.28499999642372,
+          "flowHostMs": 2896.3799999952316,
+          "vocoderAndWaitMs": 127.43000000715256
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3563.235000014305,
+      "synthMs": 1048.2250000238419,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 67.74500000476837,
+          "flowHostMs": 766.8299999833107,
+          "vocoderAndWaitMs": 186.11500000953674
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2986.859999984503,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 55.76000002026558,
+          "flowHostMs": 2827.594999998808,
+          "vocoderAndWaitMs": 103.41999998688698
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1683.5850000083447,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 50.13499999046326,
+          "flowHostMs": 1509.969999998808,
+          "vocoderAndWaitMs": 123.375
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1988.5700000226498,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 58.84000000357628,
+          "flowHostMs": 1821.3999999761581,
+          "vocoderAndWaitMs": 108.16500002145767
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2955.830000013113,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 51.814999997615814,
+          "flowHostMs": 2793.5850000083447,
+          "vocoderAndWaitMs": 110.37000000476837
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2849.0100000202656,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 56.29499998688698,
+          "flowHostMs": 2663.3700000047684,
+          "vocoderAndWaitMs": 129.30500000715256
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1830.375,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 44.18000000715256,
+          "flowHostMs": 1696.6500000059605,
+          "vocoderAndWaitMs": 89.44999998807907
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 96,
+      "name": "Fusion 96",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3701.5349999964237,
+      "synthMs": 1151.0600000023842,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 60.04000002145767,
+          "flowHostMs": 769.1749999821186,
+          "vocoderAndWaitMs": 290.75
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 96,
+      "name": "Fusion 96",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 96",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1902.9549999833107,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 50.61499997973442,
+          "flowHostMs": 1703.75,
+          "vocoderAndWaitMs": 148.52500000596046
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Fusion 96",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2752.3650000095367,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 46.12000000476837,
+          "flowHostMs": 2595.770000010729,
+          "vocoderAndWaitMs": 110.43999999761581
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 96",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2962.2249999940395,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 49.75999999046326,
+          "flowHostMs": 2795.5700000226498,
+          "vocoderAndWaitMs": 116.85999998450279
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 96,
+      "name": "Fusion 96",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Fusion 96",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2101.5999999940395,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 58.50999999046326,
+          "flowHostMs": 1857.1649999916553,
+          "vocoderAndWaitMs": 185.81999999284744
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 96,
+      "name": "Fusion 96",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 96",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2300.580000013113,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 64.2800000011921,
+          "flowHostMs": 2086.2100000083447,
+          "vocoderAndWaitMs": 150.00499999523163
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Fusion 96",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2351.764999985695,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 48.395000010728836,
+          "flowHostMs": 2181.6149999797344,
+          "vocoderAndWaitMs": 121.71000000834465
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "confirm",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3017.5349999964237,
+      "synthMs": 1347.5049999952316,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.33500000834465,
+          "flowHostMs": 1011.0849999785423,
+          "vocoderAndWaitMs": 245.68000000715256
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "confirm",
+      "round": 1,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2036.0900000035763,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 58.16499999165535,
+          "flowHostMs": 1822.1500000059605,
+          "vocoderAndWaitMs": 155.6550000011921
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "confirm",
+      "round": 1,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2499.7900000214577,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 56.04999998211861,
+          "flowHostMs": 2331.955000013113,
+          "vocoderAndWaitMs": 111.72499999403954
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "confirm",
+      "round": 2,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2350.860000014305,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 44.79499998688698,
+          "flowHostMs": 2145.8250000178814,
+          "vocoderAndWaitMs": 160.19499999284744
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "confirm",
+      "round": 2,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2205.1950000226498,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 52.06999999284744,
+          "flowHostMs": 2024.6899999976158,
+          "vocoderAndWaitMs": 128.2650000154972
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "confirm",
+      "round": 3,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2076.699999988079,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 47.060000002384186,
+          "flowHostMs": 1921.8599999845028,
+          "vocoderAndWaitMs": 107.68999999761581
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "stage": "confirm",
+      "round": 3,
+      "opponent": "Fusion 32",
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2621.6749999821186,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 66.56999999284744,
+          "flowHostMs": 2413.4500000178814,
+          "vocoderAndWaitMs": 141.61999997496605
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation warmup",
+      "round": 0,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3373.685000002384,
+      "synthMs": 1887.375,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 86.51500001549721,
+          "flowHostMs": 1503.3549999892712,
+          "vocoderAndWaitMs": 269.38499999046326
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 1,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1648.955000013113,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 62.900000005960464,
+          "flowHostMs": 1444.3600000143051,
+          "vocoderAndWaitMs": 141.5799999833107
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 2,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1687.030000001192,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.83499997854233,
+          "flowHostMs": 1474.8150000274181,
+          "vocoderAndWaitMs": 150.2199999988079
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 3,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1755.655000001192,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 78.77500000596046,
+          "flowHostMs": 1516.0649999976158,
+          "vocoderAndWaitMs": 160.71000000834465
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 4,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1662.9950000047684,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 80.73499998450279,
+          "flowHostMs": 1419.3350000083447,
+          "vocoderAndWaitMs": 162.8149999976158
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 5,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1608.3499999940395,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.21999999880791,
+          "flowHostMs": 1388,
+          "vocoderAndWaitMs": 159.07000002264977
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 6,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1564.8349999785423,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 58.59000000357628,
+          "flowHostMs": 1376,
+          "vocoderAndWaitMs": 130.16499999165535
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 7,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1073.0149999856949,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 73.7199999988079,
+          "flowHostMs": 878.7199999988079,
+          "vocoderAndWaitMs": 120.49499997496605
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 8,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1167.469999998808,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 57.644999980926514,
+          "flowHostMs": 975.5250000059605,
+          "vocoderAndWaitMs": 134.25499999523163
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 9,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1121.7349999845028,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.6700000166893,
+          "flowHostMs": 930.369999974966,
+          "vocoderAndWaitMs": 129.625
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "validation",
+      "round": 10,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1081.580000013113,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 63.25999999046326,
+          "flowHostMs": 893.4950000047684,
+          "vocoderAndWaitMs": 124.74500000476837
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "profile warmup",
+      "round": 0,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "trace": {
+        "phases": {
+          "condition": {
+            "copyBufferToBuffer": 2,
+            "submit": 3,
+            "writeBuffer": 25,
+            "dispatchWorkgroups": 25
+          },
+          "step1": {
+            "submit": 52,
+            "copyBufferToBuffer": 17,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step2": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step3": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step4": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step5": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step6": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step7": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "vocoder": {
+            "writeBuffer": 107,
+            "dispatchWorkgroups": 107,
+            "submit": 4,
+            "copyBufferToBuffer": 2,
+            "mapAsync": 1,
+            "mapBufferBytes": 749568,
+            "mapAsyncHostMs": 43.34000000357628
+          }
+        },
+        "unavailable": [],
+        "gpuPassTimes": {
+          "count": 7704,
+          "skipped": 0,
+          "ms": {
+            "condition": 4.390912,
+            "step1": 112.26316799999945,
+            "step2": 130.74431999999936,
+            "step3": 119.27551999999953,
+            "step4": 119.20998399999942,
+            "step5": 128.18841599999928,
+            "step6": 115.67103999999956,
+            "step7": 120.5207039999995,
+            "vocoder": 117.63712000000001
+          }
+        }
+      },
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4890.164999991655,
+      "synthMs": 2484.1800000071526,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 82.09999999403954,
+          "flowHostMs": 2150.729999989271,
+          "vocoderAndWaitMs": 210.88499999046326
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "profile",
+      "round": 1,
+      "opponent": null,
+      "version": "1.8",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "trace": {
+        "phases": {
+          "condition": {
+            "submit": 5,
+            "copyBufferToBuffer": 2,
+            "writeBuffer": 25,
+            "dispatchWorkgroups": 25
+          },
+          "step1": {
+            "submit": 57,
+            "copyBufferToBuffer": 17,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step2": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step3": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step4": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step5": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step6": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "step7": {
+            "submit": 55,
+            "copyBufferToBuffer": 16,
+            "writeBuffer": 1156,
+            "dispatchWorkgroups": 1156
+          },
+          "vocoder": {
+            "writeBuffer": 107,
+            "dispatchWorkgroups": 107,
+            "submit": 4,
+            "copyBufferToBuffer": 2,
+            "mapAsync": 1,
+            "mapBufferBytes": 749568,
+            "mapAsyncHostMs": 140.04000002145767
+          }
+        },
+        "unavailable": [],
+        "gpuPassTimes": {
+          "count": 7810,
+          "skipped": 0,
+          "ms": {
+            "condition": 3.014655999999999,
+            "step1": 132.90700799999928,
+            "step2": 133.16915199999937,
+            "step3": 137.88774399999954,
+            "step4": 134.08665599999935,
+            "step5": 120.32409599999947,
+            "step6": 118.22694399999935,
+            "step7": 117.4405119999994,
+            "vocoder": 99.54918400000003
+          }
+        }
+      },
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1330.1099999845028,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 66.97499999403954,
+          "flowHostMs": 1107.5349999964237,
+          "vocoderAndWaitMs": 155.4350000023842
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    }
+  ],
+  "scores": [
+    {
+      "graph": "fusion17",
+      "limit": 64,
+      "name": "Fusion 64",
+      "reason": "Reference",
+      "ms": 2959.0275000035763
+    },
+    {
+      "graph": "fusion17",
+      "limit": 256,
+      "name": "Fusion 256",
+      "ms": 2805.5549999773502,
+      "referenceMs": 2907.4000000059605,
+      "gain": 0.035029579702965385,
+      "paired": 0.05744579706011166,
+      "pass": false,
+      "reason": "Slow outlier"
+    },
+    {
+      "graph": "fusion17",
+      "limit": 128,
+      "name": "Fusion 128",
+      "ms": 2750.8350000083447,
+      "referenceMs": 3285.9300000071526,
+      "gain": 0.162844308916393,
+      "paired": 0.12807451418719984,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "fusion17",
+      "limit": 32,
+      "name": "Fusion 32",
+      "ms": 1830.375,
+      "referenceMs": 2955.830000013113,
+      "gain": 0.38075768904440377,
+      "paired": 0.35753998757920114,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "fusion17",
+      "limit": 96,
+      "name": "Fusion 96",
+      "ms": 2101.5999999940395,
+      "referenceMs": 2752.3650000095367,
+      "gain": 0.23643848109289367,
+      "paired": 0.2905332984502297,
+      "pass": true,
+      "reason": "Qualified"
+    }
+  ],
+  "selected": {
+    "graph": "fusion17",
+    "limit": 32,
+    "name": "Fusion 32",
+    "ms": 1830.375,
+    "referenceMs": 2955.830000013113,
+    "gain": 0.38075768904440377,
+    "paired": 0.35753998757920114,
+    "pass": true,
+    "reason": "Qualified"
+  },
+  "hidden": false,
+  "finished": true,
+  "confirmation": {
+    "graph": "fusion17",
+    "limit": 32,
+    "name": "Fusion 32",
+    "ms": 2076.699999988079,
+    "referenceMs": 2499.7900000214577,
+    "gain": 0.16925021703012932,
+    "paired": 0.1854955816344177,
+    "pass": true,
+    "reason": "Qualified"
+  },
+  "validation": {
+    "times": [
+      1648.955000013113,
+      1687.030000001192,
+      1755.655000001192,
+      1662.9950000047684,
+      1608.3499999940395,
+      1564.8349999785423,
+      1073.0149999856949,
+      1167.469999998808,
+      1121.7349999845028,
+      1081.580000013113
+    ],
+    "hits": 4,
+    "p90": 1687.030000001192,
+    "median": 1586.592499986291,
+    "max": 1755.655000001192,
+    "targetMet": false
+  }
+}

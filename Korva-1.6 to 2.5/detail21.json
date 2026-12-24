@@ -1,0 +1,510 @@
+[
+  {
+    "version": "2.1",
+    "path": "fold",
+    "limit": 32,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": {
+      "phases": {
+        "condition": {
+          "copyBufferToBuffer": 2,
+          "submit": 3,
+          "writeBuffer": 25,
+          "dispatchWorkgroups": 25
+        },
+        "step1": {
+          "submit": 50,
+          "copyBufferToBuffer": 17,
+          "writeBuffer": 1105,
+          "dispatchWorkgroups": 1105
+        },
+        "step2": {
+          "submit": 53,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1105,
+          "dispatchWorkgroups": 1105
+        },
+        "vocoder": {
+          "writeBuffer": 107,
+          "dispatchWorkgroups": 107,
+          "submit": 4,
+          "copyBufferToBuffer": 2,
+          "mapAsync": 1,
+          "mapBufferBytes": 245760,
+          "mapAsyncHostMs": 18263.669999999925
+        }
+      },
+      "unavailable": [],
+      "gpuPassTimes": {
+        "count": 2136,
+        "skipped": 0,
+        "ms": {
+          "condition": 151.313054,
+          "step1": 7945.408007000009,
+          "vocoder": 7084.221388999998
+        },
+        "issue": null,
+        "kernels": {
+          " Transpose #480694a3": {
+            "count": 201,
+            "ms": 801.1227579999999
+          },
+          " Reciprocal #e8380244": {
+            "count": 1,
+            "ms": 0.024636
+          },
+          " Transpose #b8233f5e": {
+            "count": 2,
+            "ms": 0.048723
+          },
+          " Div #45d6670e": {
+            "count": 1,
+            "ms": 0.022103
+          },
+          " Mul #55d2e31e": {
+            "count": 1,
+            "ms": 0.019449
+          },
+          " Mul #8d5bd1a2": {
+            "count": 1,
+            "ms": 0.023054
+          },
+          " Sin #b38cdd7": {
+            "count": 10,
+            "ms": 0.34920100000000004
+          },
+          " Cos #8052cbec": {
+            "count": 10,
+            "ms": 0.391653
+          },
+          " Concat #8999d9f9": {
+            "count": 1,
+            "ms": 0.045758
+          },
+          " Gemm #37254464": {
+            "count": 6,
+            "ms": 14.872530000000001
+          },
+          " Softplus #a613d7b1": {
+            "count": 1,
+            "ms": 0.038517
+          },
+          " Tanh #9d1c503e": {
+            "count": 1,
+            "ms": 0.022323
+          },
+          " Mul #62855719": {
+            "count": 1,
+            "ms": 0.021232
+          },
+          " MatMul #bc7d9606": {
+            "count": 144,
+            "ms": 6844.139557000001
+          },
+          " Pad #db03d839": {
+            "count": 51,
+            "ms": 54.53337499999999
+          },
+          " GroupedConv #44eeb88f": {
+            "count": 51,
+            "ms": 24.937273
+          },
+          " LayerNorm #b0d29741": {
+            "count": 67,
+            "ms": 98.89022699999997
+          },
+          " BiasGelu #809ee5a": {
+            "count": 51,
+            "ms": 60.64973299999998
+          },
+          " Add #fd2b0a77": {
+            "count": 51,
+            "ms": 46.88493399999999
+          },
+          " Add #91b3b1aa": {
+            "count": 85,
+            "ms": 38.19806300000002
+          },
+          " Add #86e7fabf": {
+            "count": 1,
+            "ms": 0.090204
+          },
+          " Transpose #de8f3554": {
+            "count": 39,
+            "ms": 19.400579000000008
+          },
+          " Slice #7e5c08e5": {
+            "count": 30,
+            "ms": 1.894846
+          },
+          " ReduceSum #c92a091e": {
+            "count": 3,
+            "ms": 1.454888
+          },
+          " Div #ab67911f": {
+            "count": 9,
+            "ms": 0.6190430000000001
+          },
+          " Mul #dd3ec8cb": {
+            "count": 11,
+            "ms": 0.482999
+          },
+          " Mul #5a006b41": {
+            "count": 60,
+            "ms": 4.193611
+          },
+          " Sub #22ddc2f0": {
+            "count": 16,
+            "ms": 7.151804
+          },
+          " Concat #a1538684": {
+            "count": 15,
+            "ms": 2.062255
+          },
+          " Transpose #b4f866b8": {
+            "count": 8,
+            "ms": 1.155992
+          },
+          " Add #8af7d358": {
+            "count": 39,
+            "ms": 21.720619999999997
+          },
+          " MatMul #a5ceb9e2": {
+            "count": 32,
+            "ms": 80.81323799999998
+          },
+          " Div #52c77fb8": {
+            "count": 16,
+            "ms": 0.7262239999999999
+          },
+          " Softmax #7c6c5738": {
+            "count": 8,
+            "ms": 28.521731
+          },
+          " Transpose #7c8a7f4c": {
+            "count": 16,
+            "ms": 1.2710430000000001
+          },
+          " Mul #17dc12e0": {
+            "count": 44,
+            "ms": 22.236028
+          },
+          " Softmax #a67de9f1": {
+            "count": 8,
+            "ms": 8.479054
+          },
+          " Add #6636b03f": {
+            "count": 6,
+            "ms": 0.716339
+          },
+          " Expand #e2b19af0": {
+            "count": 1,
+            "ms": 0.08039
+          },
+          " Equal #b40340e1": {
+            "count": 1,
+            "ms": 0.021201
+          },
+          " Where #1415744c": {
+            "count": 4,
+            "ms": 1.045563
+          },
+          " Mul #6f731e7c": {
+            "count": 1,
+            "ms": 0.05327
+          }
+        }
+      }
+    },
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 2,
+    "initMs": 6545.550000000047,
+    "synthMs": 26347.99500000011,
+    "runs": [
+      {
+        "passMs": [
+          2849.160000000149,
+          46.06500000017695
+        ],
+        "prepareMs": 0,
+        "reused": false,
+        "poolBytes": 0,
+        "sec": 1.3760417699813843,
+        "peak": 0.8665754199028015,
+        "samples": 39074,
+        "frontendMs": 1148.2250000000931,
+        "flowHostMs": 2895.3899999998976,
+        "vocoderAndWaitMs": 22284.060000000056
+      }
+    ],
+    "graph": "fold",
+    "samples": 39074,
+    "hash": "67c7b8472ffd83fa45f5f7f5af2d33cc8702b1ecf902dca07b3c72ecc88fac80"
+  },
+  {
+    "version": "2.1",
+    "path": "reference",
+    "limit": 32,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": {
+      "phases": {
+        "condition": {
+          "copyBufferToBuffer": 2,
+          "submit": 3,
+          "writeBuffer": 25,
+          "dispatchWorkgroups": 25
+        },
+        "step1": {
+          "submit": 52,
+          "copyBufferToBuffer": 17,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step2": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "vocoder": {
+          "writeBuffer": 107,
+          "dispatchWorkgroups": 107,
+          "submit": 4,
+          "copyBufferToBuffer": 2,
+          "mapAsync": 1,
+          "mapBufferBytes": 245760,
+          "mapAsyncHostMs": 17621.804999999935
+        }
+      },
+      "unavailable": [],
+      "gpuPassTimes": {
+        "count": 2237,
+        "skipped": 0,
+        "ms": {
+          "condition": 112.304134,
+          "step1": 9060.833802999998,
+          "vocoder": 7501.557875000001
+        },
+        "issue": null,
+        "kernels": {
+          " Transpose #480694a3": {
+            "count": 201,
+            "ms": 839.8422950000003
+          },
+          " Reciprocal #e8380244": {
+            "count": 1,
+            "ms": 0.046649
+          },
+          " Transpose #b8233f5e": {
+            "count": 2,
+            "ms": 0.061231999999999995
+          },
+          " Div #45d6670e": {
+            "count": 1,
+            "ms": 0.030545
+          },
+          " Mul #55d2e31e": {
+            "count": 1,
+            "ms": 0.033149
+          },
+          " Mul #8d5bd1a2": {
+            "count": 1,
+            "ms": 0.033129
+          },
+          " Sin #b38cdd7": {
+            "count": 10,
+            "ms": 0.640911
+          },
+          " Cos #8052cbec": {
+            "count": 10,
+            "ms": 0.5492929999999999
+          },
+          " Concat #8999d9f9": {
+            "count": 1,
+            "ms": 0.081431
+          },
+          " Gemm #37254464": {
+            "count": 6,
+            "ms": 12.048735
+          },
+          " Softplus #a613d7b1": {
+            "count": 1,
+            "ms": 0.05334
+          },
+          " Tanh #9d1c503e": {
+            "count": 1,
+            "ms": 0.034261
+          },
+          " Mul #62855719": {
+            "count": 1,
+            "ms": 0.058547
+          },
+          " MatMul #bc7d9606": {
+            "count": 144,
+            "ms": 6334.4068659999975
+          },
+          " Pad #db03d839": {
+            "count": 51,
+            "ms": 42.08651999999999
+          },
+          " GroupedConv #44eeb88f": {
+            "count": 51,
+            "ms": 20.689557999999995
+          },
+          " LayerNorm #b0d29741": {
+            "count": 67,
+            "ms": 75.711988
+          },
+          " BiasGelu #809ee5a": {
+            "count": 51,
+            "ms": 54.399446
+          },
+          " Add #c660dc63": {
+            "count": 51,
+            "ms": 14.885339999999994
+          },
+          " Mul #17dc12e0": {
+            "count": 95,
+            "ms": 30.67808000000001
+          },
+          " Add #91b3b1aa": {
+            "count": 85,
+            "ms": 19.202968999999992
+          },
+          " Add #86e7fabf": {
+            "count": 1,
+            "ms": 0.068902
+          },
+          " Transpose #de8f3554": {
+            "count": 39,
+            "ms": 4.228098999999999
+          },
+          " Slice #7e5c08e5": {
+            "count": 30,
+            "ms": 2.952452
+          },
+          " ReduceSum #c92a091e": {
+            "count": 3,
+            "ms": 1.94796
+          },
+          " Div #ab67911f": {
+            "count": 9,
+            "ms": 2.591244
+          },
+          " Mul #dd3ec8cb": {
+            "count": 11,
+            "ms": 0.602745
+          },
+          " Mul #5a006b41": {
+            "count": 60,
+            "ms": 13.739269000000004
+          },
+          " Sub #22ddc2f0": {
+            "count": 16,
+            "ms": 3.9998280000000004
+          },
+          " Concat #a1538684": {
+            "count": 15,
+            "ms": 5.745381999999999
+          },
+          " Transpose #b4f866b8": {
+            "count": 8,
+            "ms": 0.823483
+          },
+          " Add #8af7d358": {
+            "count": 39,
+            "ms": 14.846473999999995
+          },
+          " MatMul #a5ceb9e2": {
+            "count": 32,
+            "ms": 100.88390199999999
+          },
+          " Div #52c77fb8": {
+            "count": 16,
+            "ms": 1.056178
+          },
+          " Softmax #7c6c5738": {
+            "count": 8,
+            "ms": 28.600806000000006
+          },
+          " Transpose #7c8a7f4c": {
+            "count": 16,
+            "ms": 1.39682
+          },
+          " Softmax #a67de9f1": {
+            "count": 8,
+            "ms": 8.717825000000001
+          },
+          " Add #6636b03f": {
+            "count": 6,
+            "ms": 0.555634
+          },
+          " Expand #e2b19af0": {
+            "count": 1,
+            "ms": 0.06719
+          },
+          " Equal #b40340e1": {
+            "count": 1,
+            "ms": 0.014672
+          },
+          " Where #1415744c": {
+            "count": 4,
+            "ms": 0.35208500000000004
+          },
+          " Mul #6f731e7c": {
+            "count": 1,
+            "ms": 0.051997
+          }
+        }
+      }
+    },
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 2,
+    "initMs": 3891.649999999907,
+    "synthMs": 27589.769999999786,
+    "runs": [
+      {
+        "passMs": [
+          3386.9550000000745,
+          109.11000000010245
+        ],
+        "prepareMs": 0.005000000121071935,
+        "reused": false,
+        "poolBytes": 0,
+        "sec": 1.3760417699813843,
+        "peak": 0.8665778636932373,
+        "samples": 39074,
+        "frontendMs": 1506.184999999823,
+        "flowHostMs": 3496.600000000093,
+        "vocoderAndWaitMs": 22578.560000000056
+      }
+    ],
+    "graph": "reference",
+    "samples": 39074,
+    "hash": "4234bc6defd00de013742b08e090a549f3b56c792466591d87e5afc1a9026c3a"
+  }
+]

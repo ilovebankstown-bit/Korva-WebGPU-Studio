@@ -1,0 +1,252 @@
+[
+  {
+    "version": "2.0",
+    "path": "bound",
+    "limit": 32,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": {
+      "phases": {
+        "condition": {
+          "copyBufferToBuffer": 2,
+          "submit": 3,
+          "writeBuffer": 31,
+          "dispatchWorkgroups": 25
+        },
+        "step1": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "step2": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "step3": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "step4": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "step5": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "step6": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "step7": {
+          "writeBuffer": 1157,
+          "dispatchWorkgroups": 1156,
+          "submit": 43,
+          "copyBufferToBuffer": 10
+        },
+        "vocoder": {
+          "writeBuffer": 107,
+          "dispatchWorkgroups": 107,
+          "submit": 4,
+          "copyBufferToBuffer": 2,
+          "mapAsync": 1,
+          "mapBufferBytes": 245760,
+          "mapAsyncHostMs": 41781.84500000009
+        }
+      },
+      "unavailable": [],
+      "gpuPassTimes": {
+        "count": 7694,
+        "skipped": 0,
+        "ms": {
+          "condition": 213.938068,
+          "step1": 9440.65242500001,
+          "step2": 7537.887262999993,
+          "step3": 7477.979900000001,
+          "step4": 6765.421838000003,
+          "step5": 4065.977902999998,
+          "step6": 4038.8818710000032,
+          "step7": 3884.143586,
+          "vocoder": 4214.501188000001
+        },
+        "issue": null
+      }
+    },
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 2,
+    "initMs": 5842.395000000019,
+    "synthMs": 51203.82999999996,
+    "runs": [
+      {
+        "passMs": [
+          3188.795000000042,
+          49.35499999998137,
+          50.29999999993015,
+          46.09499999997206,
+          57.11999999999534,
+          30.84000000008382,
+          57.08500000007916
+        ],
+        "prepareMs": 0.5899999999674037,
+        "reused": false,
+        "poolBytes": 93888,
+        "sec": 1.3760417699813843,
+        "peak": 0.4972156882286072,
+        "samples": 38192,
+        "frontendMs": 1429.7700000000186,
+        "flowHostMs": 3480.8349999999627,
+        "vocoderAndWaitMs": 46242
+      }
+    ],
+    "graph": "bound",
+    "samples": 38192,
+    "hash": "fb0eaad30c2e329c36ee1ca1540bb7010b9284a7cf7e513cae4717174b96eb63"
+  },
+  {
+    "version": "2.0",
+    "path": "reference",
+    "limit": 32,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": {
+      "phases": {
+        "condition": {
+          "copyBufferToBuffer": 2,
+          "submit": 3,
+          "writeBuffer": 25,
+          "dispatchWorkgroups": 25
+        },
+        "step1": {
+          "submit": 52,
+          "copyBufferToBuffer": 17,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step2": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step3": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step4": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step5": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step6": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "step7": {
+          "submit": 55,
+          "copyBufferToBuffer": 16,
+          "writeBuffer": 1156,
+          "dispatchWorkgroups": 1156
+        },
+        "vocoder": {
+          "writeBuffer": 107,
+          "dispatchWorkgroups": 107,
+          "submit": 4,
+          "copyBufferToBuffer": 2,
+          "mapAsync": 1,
+          "mapBufferBytes": 245760,
+          "mapAsyncHostMs": 28880.375
+        }
+      },
+      "unavailable": [],
+      "gpuPassTimes": {
+        "count": 7699,
+        "skipped": 0,
+        "ms": {
+          "condition": 100.631816,
+          "step1": 4488.745783000002,
+          "step2": 4041.0272359999994,
+          "step3": 4054.599299000002,
+          "step4": 4094.8801950000025,
+          "step5": 3881.062763999996,
+          "step6": 4005.7150219999994,
+          "step7": 3991.655360999996,
+          "vocoder": 3939.2648130000002
+        },
+        "issue": null
+      }
+    },
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 2,
+    "initMs": 3897.069999999949,
+    "synthMs": 36018.34499999997,
+    "runs": [
+      {
+        "passMs": [
+          2195.4349999999395,
+          34.74499999999534,
+          18.660000000032596,
+          18.949999999953434,
+          36.919999999925494,
+          66.81499999994412,
+          42.82500000006985
+        ],
+        "prepareMs": 0.09999999997671694,
+        "reused": false,
+        "poolBytes": 0,
+        "sec": 1.3760417699813843,
+        "peak": 0.4972156882286072,
+        "samples": 38192,
+        "frontendMs": 1720.1300000000047,
+        "flowHostMs": 2415.164999999921,
+        "vocoderAndWaitMs": 31872.869999999995
+      }
+    ],
+    "graph": "reference",
+    "samples": 38192,
+    "hash": "fb0eaad30c2e329c36ee1ca1540bb7010b9284a7cf7e513cae4717174b96eb63"
+  }
+]

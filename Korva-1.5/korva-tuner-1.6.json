@@ -1,0 +1,2754 @@
+{
+  "version": "1.6",
+  "settings": {
+    "mode": "gpu",
+    "threads": 0,
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "voice": "bao_kim",
+    "lang": "vi"
+  },
+  "characters": 59,
+  "order": [
+    {
+      "graph": "static15",
+      "limit": 32,
+      "name": "Batch 32"
+    },
+    {
+      "graph": "fast",
+      "limit": 32,
+      "name": "Sprint 32"
+    },
+    {
+      "graph": "static15",
+      "limit": 16,
+      "name": "Batch 16"
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64"
+    },
+    {
+      "graph": "static15",
+      "limit": 64,
+      "name": "Batch 64"
+    },
+    {
+      "graph": "fast",
+      "limit": 128,
+      "name": "Sprint 128"
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128"
+    }
+  ],
+  "rows": [
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": null,
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 10351.844999998808,
+      "synthMs": 1776.675000011921,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 238.40000000596046,
+          "flowHostMs": 1283.9399999976158,
+          "vocoderAndWaitMs": 202.4350000023842
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 32,
+      "name": "Batch 32",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4949.810000002384,
+      "synthMs": 4366.409999996424,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 106.49000000953674,
+          "flowHostMs": 3900.6700000166893,
+          "vocoderAndWaitMs": 310.92999997735023
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3073.160000026226,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 67.625,
+          "flowHostMs": 2870.3050000071526,
+          "vocoderAndWaitMs": 135.08500000834465
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 32,
+      "name": "Batch 32",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3322.4650000035763,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 133.56999999284744,
+          "flowHostMs": 3033.125,
+          "vocoderAndWaitMs": 155.625
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 32,
+      "name": "Batch 32",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2964.0750000178814,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 71.67999997735023,
+          "flowHostMs": 2762.630000025034,
+          "vocoderAndWaitMs": 129.54499998688698
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3140.7150000035763,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 65.38500002026558,
+          "flowHostMs": 2954.0699999928474,
+          "vocoderAndWaitMs": 121.11500000953674
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2767.955000013113,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 61.62000000476837,
+          "flowHostMs": 2588.844999998808,
+          "vocoderAndWaitMs": 117.38500002026558
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 32,
+      "name": "Batch 32",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2478.189999997616,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.144999980926514,
+          "flowHostMs": 2276.625,
+          "vocoderAndWaitMs": 140.30500000715256
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 32,
+      "name": "Sprint 32",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4606.014999985695,
+      "synthMs": 2334.344999998808,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 78.75999999046326,
+          "flowHostMs": 2023.6599999964237,
+          "vocoderAndWaitMs": 196.34000000357628
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 32,
+      "name": "Sprint 32",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Sprint 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2280.4200000166893,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 68.4699999988079,
+          "flowHostMs": 2038.8849999904633,
+          "vocoderAndWaitMs": 172.96500000357628
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Sprint 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3003.130000025034,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 102.99500000476837,
+          "flowHostMs": 2760.189999997616,
+          "vocoderAndWaitMs": 139.7049999833107
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Sprint 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3038.764999985695,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 68.22999998927116,
+          "flowHostMs": 2855.8400000035763,
+          "vocoderAndWaitMs": 114.60499998927116
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 32,
+      "name": "Sprint 32",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Sprint 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2266.1749999821186,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 69.64000001549721,
+          "flowHostMs": 2036.1299999952316,
+          "vocoderAndWaitMs": 160.18000000715256
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 32,
+      "name": "Sprint 32",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Sprint 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2650.030000001192,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 62.229999989271164,
+          "flowHostMs": 2446.405000001192,
+          "vocoderAndWaitMs": 141.16500002145767
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Sprint 32",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2606.814999997616,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 56.51500001549721,
+          "flowHostMs": 2455.814999997616,
+          "vocoderAndWaitMs": 94.4249999821186
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 16,
+      "name": "Batch 16",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3619.280000001192,
+      "synthMs": 1433.7549999952316,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 67.89999997615814,
+          "flowHostMs": 1184.405000001192,
+          "vocoderAndWaitMs": 148.87999999523163
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 16",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2242.9249999821186,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 58.01500001549721,
+          "flowHostMs": 2086.609999984503,
+          "vocoderAndWaitMs": 98.24000000953674
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 16,
+      "name": "Batch 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 16",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1660.1449999809265,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 66.19500002264977,
+          "flowHostMs": 1458.9399999976158,
+          "vocoderAndWaitMs": 134.8949999809265
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 16,
+      "name": "Batch 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 16",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1715.1599999964237,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 68.60999998450279,
+          "flowHostMs": 1524.6599999964237,
+          "vocoderAndWaitMs": 121.75
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 16",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2418.645000010729,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 64.57000002264977,
+          "flowHostMs": 2244.1449999809265,
+          "vocoderAndWaitMs": 109.88500002026558
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 16",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2455.294999986887,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 52.525000005960464,
+          "flowHostMs": 2299.2549999952316,
+          "vocoderAndWaitMs": 103.47500002384186
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 16,
+      "name": "Batch 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 16",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1563.425000011921,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 63.31999999284744,
+          "flowHostMs": 1372.0900000035763,
+          "vocoderAndWaitMs": 127.84999999403954
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 5343.309999972582,
+      "synthMs": 1764.8650000095367,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 69.93499997258186,
+          "flowHostMs": 1432.9450000226498,
+          "vocoderAndWaitMs": 227.4350000023842
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1948.8299999833107,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 55.90500000119209,
+          "flowHostMs": 1737.375,
+          "vocoderAndWaitMs": 155.45500001311302
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3581.979999989271,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 61.730000019073486,
+          "flowHostMs": 3385.764999985695,
+          "vocoderAndWaitMs": 134.37999999523163
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3845.1349999904633,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 57.125,
+          "flowHostMs": 3661.3849999904633,
+          "vocoderAndWaitMs": 126.55000001192093
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1933.425000011921,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 64.7800000011921,
+          "flowHostMs": 1752.2250000238419,
+          "vocoderAndWaitMs": 116.28499999642372
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1783.219999998808,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 61.44499999284744,
+          "flowHostMs": 1613.6150000095367,
+          "vocoderAndWaitMs": 108.02000001072884
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3520.434999972582,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 54.270000010728836,
+          "flowHostMs": 3352.044999986887,
+          "vocoderAndWaitMs": 114.06000000238419
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 64,
+      "name": "Batch 64",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4420.7699999809265,
+      "synthMs": 1609.2150000035763,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 88.11500000953674,
+          "flowHostMs": 1270.75,
+          "vocoderAndWaitMs": 210.74500000476837
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3931.235000014305,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 62.769999980926514,
+          "flowHostMs": 3725.405000001192,
+          "vocoderAndWaitMs": 142.96500000357628
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 64,
+      "name": "Batch 64",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1749.125,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 64.47499999403954,
+          "flowHostMs": 1564.4800000190735,
+          "vocoderAndWaitMs": 120.04499998688698
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 64,
+      "name": "Batch 64",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1880.8599999845028,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.770000010728836,
+          "flowHostMs": 1718.7450000047684,
+          "vocoderAndWaitMs": 100.2199999988079
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3656.25,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 61.375,
+          "flowHostMs": 3456.2849999964237,
+          "vocoderAndWaitMs": 138.52499997615814
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3091.1500000059605,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 52.66500002145767,
+          "flowHostMs": 2873.8049999773502,
+          "vocoderAndWaitMs": 164.625
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 64,
+      "name": "Batch 64",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 1879.2549999952316,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 55.560000002384186,
+          "flowHostMs": 1720.7249999940395,
+          "vocoderAndWaitMs": 102.85000002384186
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 128,
+      "name": "Sprint 128",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3848.3050000071526,
+      "synthMs": 2125.5,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 73.82000002264977,
+          "flowHostMs": 1668.9449999928474,
+          "vocoderAndWaitMs": 347.60499998927116
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 128,
+      "name": "Sprint 128",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Sprint 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2647.800000011921,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 73.99500000476837,
+          "flowHostMs": 2433.354999989271,
+          "vocoderAndWaitMs": 140.33500000834465
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Sprint 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4277.549999982119,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 54.99000000953674,
+          "flowHostMs": 4082.979999989271,
+          "vocoderAndWaitMs": 139.4350000023842
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Sprint 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4160.674999982119,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 59.764999985694885,
+          "flowHostMs": 3944.875,
+          "vocoderAndWaitMs": 155.98500001430511
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 128,
+      "name": "Sprint 128",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Sprint 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3109.8400000035763,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 72.72999998927116,
+          "flowHostMs": 2881.9600000083447,
+          "vocoderAndWaitMs": 154.97999998927116
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 128,
+      "name": "Sprint 128",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Sprint 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2836.625,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 62.44499999284744,
+          "flowHostMs": 2630.9650000035763,
+          "vocoderAndWaitMs": 143.0600000023842
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Sprint 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 4624.979999989271,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 64.86000001430511,
+          "flowHostMs": 4401.139999985695,
+          "vocoderAndWaitMs": 158.9200000166893
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "screen",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4114.420000016689,
+      "synthMs": 2446.4000000059605,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 87.28999999165535,
+          "flowHostMs": 2004.2400000095367,
+          "vocoderAndWaitMs": 309.78999999165535
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3501.520000010729,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 62.25,
+          "flowHostMs": 3301.330000013113,
+          "vocoderAndWaitMs": 137.8599999845028
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "screen",
+      "round": 1,
+      "opponent": "Batch 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2820.550000011921,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 63.53999999165535,
+          "flowHostMs": 2640.1500000059605,
+          "vocoderAndWaitMs": 116.74500000476837
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2770.410000026226,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 61.63499999046326,
+          "flowHostMs": 2582.7899999916553,
+          "vocoderAndWaitMs": 125.85500001907349
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 2,
+      "opponent": "Batch 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3017.7750000059605,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 60.73499998450279,
+          "flowHostMs": 2811.2000000178814,
+          "vocoderAndWaitMs": 145.79499998688698
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3312.8649999797344,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 51.855000019073486,
+          "flowHostMs": 3123.814999997616,
+          "vocoderAndWaitMs": 137.13499999046326
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "stage": "screen",
+      "round": 3,
+      "opponent": "Batch 128",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2733.689999997616,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.808539628982544,
+          "samples": 181270,
+          "frontendMs": 60.139999985694885,
+          "flowHostMs": 2524,
+          "vocoderAndWaitMs": 149.375
+        }
+      ],
+      "ok": true,
+      "rms": 0.000002704792434037252,
+      "maxAbs": 0.0000872686505317688,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "warmup",
+      "round": 0,
+      "opponent": "confirm",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 3795.2549999952316,
+      "synthMs": 1397.719999998808,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 60.14000001549721,
+          "flowHostMs": 1134.0699999928474,
+          "vocoderAndWaitMs": 167.87000000476837
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "confirm",
+      "round": 1,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 3909.6500000059605,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 60.45999997854233,
+          "flowHostMs": 3689.065000027418,
+          "vocoderAndWaitMs": 160.01499998569489
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "confirm",
+      "round": 1,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2066.5850000083447,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 54.96500000357628,
+          "flowHostMs": 1908.280000001192,
+          "vocoderAndWaitMs": 103.15000000596046
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "confirm",
+      "round": 2,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2408.1799999773502,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 77.53999999165535,
+          "flowHostMs": 2241.280000001192,
+          "vocoderAndWaitMs": 89.13500002026558
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "confirm",
+      "round": 2,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2785.310000002384,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 62.43000000715256,
+          "flowHostMs": 2592.300000011921,
+          "vocoderAndWaitMs": 130.52499997615814
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "stage": "confirm",
+      "round": 3,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2925.7900000214577,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 63.90500000119209,
+          "flowHostMs": 2723.9600000083447,
+          "vocoderAndWaitMs": 137.86999997496605
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "confirm",
+      "round": 3,
+      "opponent": "Sprint 64",
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2380.9000000059605,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 63.974999994039536,
+          "flowHostMs": 2217.594999998808,
+          "vocoderAndWaitMs": 99.19500002264977
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "profile warmup",
+      "round": 0,
+      "opponent": null,
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "trace": {
+        "phases": {
+          "condition": {
+            "copyBufferToBuffer": 2,
+            "submit": 3,
+            "writeBuffer": 25,
+            "dispatchWorkgroups": 25
+          },
+          "step1": {
+            "submit": 36,
+            "copyBufferToBuffer": 19,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 4.299999982118607
+          },
+          "step2": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 65.11999997496605
+          },
+          "step3": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 45.50999999046326
+          },
+          "step4": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 50.47500002384186
+          },
+          "step5": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 82.00500002503395
+          },
+          "step6": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 52.12000000476837
+          },
+          "step7": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 40.6700000166893
+          },
+          "vocoder": {
+            "writeBuffer": 107,
+            "dispatchWorkgroups": 107,
+            "submit": 2,
+            "copyBufferToBuffer": 2,
+            "mapAsync": 1,
+            "mapBufferBytes": 749568,
+            "mapAsyncHostMs": 74.9200000166893
+          }
+        },
+        "unavailable": [],
+        "gpuPassTimes": {
+          "count": 6571,
+          "skipped": 0,
+          "ms": {
+            "condition": 1.048576,
+            "step1": 78.77427200000015,
+            "step2": 75.03872000000014,
+            "step3": 76.54604800000017,
+            "step4": 73.46585600000022,
+            "step5": 76.5460480000002,
+            "step6": 85.983232,
+            "step7": 73.79353600000013,
+            "vocoder": 31.98156800000001
+          }
+        }
+      },
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 4075.5450000166893,
+      "synthMs": 3275.984999984503,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 61.40999999642372,
+          "flowHostMs": 2921.3799999952316,
+          "vocoderAndWaitMs": 261.7649999856949
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified",
+      "stage": "profile",
+      "round": 1,
+      "opponent": null,
+      "version": "1.6",
+      "adapterInfo": {
+        "vendor": null,
+        "architecture": null,
+        "description": null,
+        "device": null,
+        "isFallbackAdapter": false,
+        "subgroupMinSize": 64,
+        "subgroupMaxSize": 64,
+        "maxInvocations": 1024,
+        "timestampsSupported": true
+      },
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "trace": {
+        "phases": {
+          "condition": {
+            "submit": 5,
+            "copyBufferToBuffer": 2,
+            "writeBuffer": 25,
+            "dispatchWorkgroups": 25
+          },
+          "step1": {
+            "submit": 41,
+            "copyBufferToBuffer": 19,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 60.49500000476837
+          },
+          "step2": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 29.724999994039536
+          },
+          "step3": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 36.28999999165535
+          },
+          "step4": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 25.805000007152557
+          },
+          "step5": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 28.830000013113022
+          },
+          "step6": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 30.405000001192093
+          },
+          "step7": {
+            "submit": 39,
+            "copyBufferToBuffer": 18,
+            "writeBuffer": 1136,
+            "dispatchWorkgroups": 1136,
+            "mapAsync": 1,
+            "mapBufferBytes": 64,
+            "mapAsyncHostMs": 29.169999986886978
+          },
+          "vocoder": {
+            "writeBuffer": 107,
+            "dispatchWorkgroups": 107,
+            "submit": 2,
+            "copyBufferToBuffer": 2,
+            "mapAsync": 1,
+            "mapBufferBytes": 749568,
+            "mapAsyncHostMs": 166.1099999845028
+          }
+        },
+        "unavailable": [],
+        "gpuPassTimes": {
+          "count": 6710,
+          "skipped": 0,
+          "ms": {
+            "condition": 0.9175040000000001,
+            "step1": 84.47590399999999,
+            "step2": 82.70643200000012,
+            "step3": 75.10425600000015,
+            "step4": 71.10656000000019,
+            "step5": 79.691776,
+            "step6": 74.18675200000018,
+            "step7": 71.36870400000016,
+            "vocoder": 27.459584000000007
+          }
+        }
+      },
+      "mode": "gpu",
+      "adapter": "",
+      "threads": 2,
+      "initMs": 0,
+      "synthMs": 2045.0149999856949,
+      "runs": [
+        {
+          "sec": 4.200448513031006,
+          "peak": 0.8085370063781738,
+          "samples": 181270,
+          "frontendMs": 60.974999994039536,
+          "flowHostMs": 1803.2750000059605,
+          "vocoderAndWaitMs": 180.64500001072884
+        }
+      ],
+      "ok": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "samples": 181270
+    }
+  ],
+  "scores": [
+    {
+      "graph": "fast",
+      "limit": 16,
+      "name": "Sprint 16",
+      "reason": "Reference",
+      "ms": 3140.7150000035763
+    },
+    {
+      "graph": "static15",
+      "limit": 32,
+      "name": "Batch 32",
+      "ms": 2964.0750000178814,
+      "referenceMs": 3073.160000026226,
+      "gain": 0.035496036655238816,
+      "paired": 0.05624197037473755,
+      "pass": false,
+      "reason": "Below 5%"
+    },
+    {
+      "graph": "fast",
+      "limit": 32,
+      "name": "Sprint 32",
+      "ms": 2280.4200000166893,
+      "referenceMs": 3003.130000025034,
+      "gain": 0.24065225281700098,
+      "paired": 0.24065225281700098,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "static15",
+      "limit": 16,
+      "name": "Batch 16",
+      "ms": 1660.1449999809265,
+      "referenceMs": 2418.645000010729,
+      "gain": 0.3136053451525287,
+      "paired": 0.2908591380757344,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "fast",
+      "limit": 64,
+      "name": "Sprint 64",
+      "ms": 1933.425000011921,
+      "referenceMs": 3581.979999989271,
+      "gain": 0.46023567970292634,
+      "paired": 0.49346600632799753,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "static15",
+      "limit": 64,
+      "name": "Batch 64",
+      "ms": 1879.2549999952316,
+      "referenceMs": 3656.25,
+      "gain": 0.4860157264970306,
+      "paired": 0.4855767521409907,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "fast",
+      "limit": 128,
+      "name": "Sprint 128",
+      "ms": 2836.625,
+      "referenceMs": 4277.549999982119,
+      "gain": 0.33685754695752057,
+      "paired": 0.3810008065310775,
+      "pass": true,
+      "reason": "Qualified"
+    },
+    {
+      "graph": "static15",
+      "limit": 128,
+      "name": "Batch 128",
+      "ms": 2770.410000026226,
+      "referenceMs": 3312.8649999797344,
+      "gain": 0.1637419574769351,
+      "paired": 0.17482601916638973,
+      "pass": true,
+      "reason": "Qualified"
+    }
+  ],
+  "selected": {
+    "graph": "fast",
+    "limit": 64,
+    "name": "Sprint 64",
+    "ms": 1933.425000011921,
+    "referenceMs": 3581.979999989271,
+    "gain": 0.46023567970292634,
+    "paired": 0.49346600632799753,
+    "pass": true,
+    "reason": "Qualified"
+  },
+  "hidden": false,
+  "finished": true,
+  "confirmation": {
+    "graph": "fast",
+    "limit": 64,
+    "name": "Sprint 64",
+    "ms": 2380.9000000059605,
+    "referenceMs": 2925.7900000214577,
+    "gain": 0.18623687961593316,
+    "paired": 0.18623687961593316,
+    "pass": true,
+    "reason": "Qualified"
+  }
+}

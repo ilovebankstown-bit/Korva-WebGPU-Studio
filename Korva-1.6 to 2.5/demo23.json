@@ -1,0 +1,246 @@
+[
+  {
+    "settings": {
+      "trace": false,
+      "live": true,
+      "path": "reference",
+      "limit": 32,
+      "graph": "fusion17",
+      "threads": 2,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 7,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 23,
+    "elapsedMs": 1604.1350000002421,
+    "audioSeconds": 2.242607709750567,
+    "realTime": 1.4125506004233146,
+    "gain": 1,
+    "fallback": "",
+    "version": "2.3",
+    "requestIndex": 2,
+    "path": "reference",
+    "limit": 32,
+    "adapterInfo": null,
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "mode": "cpu",
+    "threads": 2,
+    "initMs": 0,
+    "synthMs": 1587.630000000354,
+    "runs": [
+      {
+        "passMs": [
+          100.30999999959022,
+          91.74500000011176,
+          126.79000000003725,
+          82.37000000011176,
+          95.4250000002794,
+          85.40500000026077,
+          78.24500000011176
+        ],
+        "fenceMs": null,
+        "sec": 1.3760417699813843,
+        "peak": 0.4972294867038727,
+        "samples": 38192,
+        "frontendMs": 16.399999999906868,
+        "flowHostMs": 660.7600000002421,
+        "vocoderAndWaitMs": 103.64500000001863
+      },
+      {
+        "passMs": [
+          84.49500000011176,
+          109.56499999994412,
+          105.15499999979511,
+          92.09000000031665,
+          86.08999999985099,
+          104.5,
+          90.89000000013039
+        ],
+        "fenceMs": null,
+        "sec": 1.4865882396697998,
+        "peak": 0.8435846567153931,
+        "samples": 60707,
+        "frontendMs": 17.174999999813735,
+        "flowHostMs": 673.1899999999441,
+        "vocoderAndWaitMs": 116.02000000001863
+      }
+    ],
+    "playback": {
+      "depth": 1,
+      "clips": [
+        {
+          "index": 0,
+          "readyMs": 794.5449999999255,
+          "durationMs": 866.031746031746,
+          "leadMs": null,
+          "gapMs": 0,
+          "at": 0.8173809523809524
+        },
+        {
+          "index": 1,
+          "readyMs": 1601.0900000003166,
+          "durationMs": 1376.575963718821,
+          "leadMs": 81.23582766439918,
+          "gapMs": 0,
+          "at": 1.6834126984126985
+        }
+      ],
+      "contextRate": 44100,
+      "totalGapMs": 0,
+      "completed": true
+    },
+    "pcmSHA256": "6076eb93ddf0aeb7663b110821e3cfece5bcb3bfcd315bb100b72415335d2139"
+  },
+  {
+    "settings": {
+      "trace": false,
+      "live": true,
+      "path": "reference",
+      "limit": 32,
+      "graph": "fusion17",
+      "threads": 2,
+      "auto": false,
+      "lang": "vi",
+      "voice": "bao_kim",
+      "steps": 7,
+      "speed": 1.05,
+      "seed": 198,
+      "mode": "cpu"
+    },
+    "characters": 144,
+    "elapsedMs": 5315.935000000056,
+    "audioSeconds": 9.893378684807256,
+    "realTime": 1.864900049821895,
+    "gain": 0.4259866717444846,
+    "fallback": "",
+    "version": "2.3",
+    "requestIndex": 3,
+    "path": "reference",
+    "limit": 32,
+    "adapterInfo": null,
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "mode": "cpu",
+    "threads": 2,
+    "initMs": 0,
+    "synthMs": 5305.0449999999255,
+    "runs": [
+      {
+        "passMs": [
+          145.3450000002049,
+          146.02499999990687,
+          154.5,
+          167.25,
+          141.79000000003725,
+          134,
+          229.68000000016764
+        ],
+        "fenceMs": null,
+        "sec": 2.5251529216766357,
+        "peak": 0.6076658368110657,
+        "samples": 108272,
+        "frontendMs": 24.290000000037253,
+        "flowHostMs": 1118.9050000002608,
+        "vocoderAndWaitMs": 204.67999999970198
+      },
+      {
+        "passMs": [
+          128.66500000003725,
+          157.66500000003725,
+          135.70999999996275,
+          130.98999999975786,
+          128.96999999973923,
+          137.01500000013039,
+          130.3000000002794
+        ],
+        "fenceMs": null,
+        "sec": 2.336986541748047,
+        "peak": 0.7447680234909058,
+        "samples": 96446,
+        "frontendMs": 28.540000000037253,
+        "flowHostMs": 949.6299999998882,
+        "vocoderAndWaitMs": 207.62000000011176
+      },
+      {
+        "passMs": [
+          195.39500000001863,
+          173.5299999997951,
+          239.47999999998137,
+          186,
+          198.0950000002049,
+          166.37000000011176,
+          166.6699999999255
+        ],
+        "fenceMs": null,
+        "sec": 3.0835213661193848,
+        "peak": 0.6680811047554016,
+        "samples": 130250,
+        "frontendMs": 39.56999999983236,
+        "flowHostMs": 1326.6650000000373,
+        "vocoderAndWaitMs": 230.06499999994412
+      },
+      {
+        "passMs": [
+          131.14500000001863,
+          141.92999999970198,
+          145.11499999975786,
+          131.03000000026077,
+          135.19499999983236,
+          123.00499999988824,
+          175.3300000000745
+        ],
+        "fenceMs": null,
+        "sec": 2.297736644744873,
+        "peak": 2.3451437950134277,
+        "samples": 101330,
+        "frontendMs": 31.240000000223517,
+        "flowHostMs": 983.0749999997206,
+        "vocoderAndWaitMs": 160.22500000009313
+      }
+    ],
+    "playback": {
+      "depth": 2,
+      "clips": [
+        {
+          "index": 0,
+          "readyMs": 1351.2999999998137,
+          "durationMs": 2455.147392290249,
+          "leadMs": null,
+          "gapMs": 0,
+          "at": 2.5675850340136055
+        },
+        {
+          "index": 1,
+          "readyMs": 2536.225000000093,
+          "durationMs": 2186.984126984127,
+          "leadMs": 2480.147392290249,
+          "gapMs": 0,
+          "at": 5.022732426303855
+        },
+        {
+          "index": 2,
+          "readyMs": 4133.5099999997765,
+          "durationMs": 2953.514739229025,
+          "leadMs": 3067.857142857143,
+          "gapMs": 0,
+          "at": 7.209716553287982
+        },
+        {
+          "index": 3,
+          "readyMs": 5309.504999999888,
+          "durationMs": 2297.732426303855,
+          "leadMs": 4842.95918367347,
+          "gapMs": 0,
+          "at": 10.163231292517008
+        }
+      ],
+      "contextRate": 44100,
+      "totalGapMs": 0,
+      "completed": true
+    },
+    "pcmSHA256": "af312bbb875ca4145408221e89c705ae97bf95d40e06f55c3cdf1969f249b77f"
+  }
+]

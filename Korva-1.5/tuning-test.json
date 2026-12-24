@@ -1,0 +1,211 @@
+{
+  "settings": {
+    "voice": "khanh_vy",
+    "lang": "vi",
+    "steps": 7,
+    "seed": 198,
+    "speed": 1.05,
+    "threads": 0
+  },
+  "characters": 9,
+  "rows": [
+    {
+      "graph": "fast",
+      "trial": 0,
+      "warmup": true,
+      "rms": 0,
+      "maxAbs": 0,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 2560.8649999999907,
+      "synthMs": 762.4199999999255,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681513071060181,
+          "samples": 65632,
+          "frontendMs": 12.369999999878928,
+          "flowHostMs": 653.7450000001118,
+          "vocoderAndWaitMs": 92.62999999988824
+        }
+      ]
+    },
+    {
+      "graph": "point",
+      "trial": 0,
+      "warmup": true,
+      "rms": 0.0000020016101823220444,
+      "maxAbs": 0.000046759843826293945,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 3462.3300000000745,
+      "synthMs": 1098.0649999999441,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681515455245972,
+          "samples": 65632,
+          "frontendMs": 18.99500000011176,
+          "flowHostMs": 954.434999999823,
+          "vocoderAndWaitMs": 120.01000000000931
+        }
+      ]
+    },
+    {
+      "graph": "fast",
+      "trial": 1,
+      "warmup": false,
+      "rms": 0,
+      "maxAbs": 0,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 949.8599999998696,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681513071060181,
+          "samples": 65632,
+          "frontendMs": 30.290000000037253,
+          "flowHostMs": 835.4799999999814,
+          "vocoderAndWaitMs": 74.69999999995343
+        }
+      ]
+    },
+    {
+      "graph": "point",
+      "trial": 1,
+      "warmup": false,
+      "rms": 0.0000020016101823220444,
+      "maxAbs": 0.000046759843826293945,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 636.5600000000559,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681515455245972,
+          "samples": 65632,
+          "frontendMs": 20.554999999934807,
+          "flowHostMs": 533.0600000000559,
+          "vocoderAndWaitMs": 82.67499999981374
+        }
+      ]
+    },
+    {
+      "graph": "point",
+      "trial": 2,
+      "warmup": false,
+      "rms": 0.0000020016101823220444,
+      "maxAbs": 0.000046759843826293945,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 642.0149999998976,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681515455245972,
+          "samples": 65632,
+          "frontendMs": 11.925000000046566,
+          "flowHostMs": 558.1899999999441,
+          "vocoderAndWaitMs": 71.77000000001863
+        }
+      ]
+    },
+    {
+      "graph": "fast",
+      "trial": 2,
+      "warmup": false,
+      "rms": 0,
+      "maxAbs": 0,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 712.1899999999441,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681513071060181,
+          "samples": 65632,
+          "frontendMs": 25.100000000093132,
+          "flowHostMs": 621.4599999999627,
+          "vocoderAndWaitMs": 65.43500000005588
+        }
+      ]
+    },
+    {
+      "graph": "fast",
+      "trial": 3,
+      "warmup": false,
+      "rms": 0,
+      "maxAbs": 0,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 756.9399999999441,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681513071060181,
+          "samples": 65632,
+          "frontendMs": 11.670000000158325,
+          "flowHostMs": 665.5649999999441,
+          "vocoderAndWaitMs": 79.50499999988824
+        }
+      ]
+    },
+    {
+      "graph": "point",
+      "trial": 3,
+      "warmup": false,
+      "rms": 0.0000020016101823220444,
+      "maxAbs": 0.000046759843826293945,
+      "version": "1.4",
+      "adapterInfo": null,
+      "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+      "mode": "cpu",
+      "threads": 4,
+      "initMs": 0,
+      "synthMs": 583.3600000001024,
+      "runs": [
+        {
+          "sec": 1.4882709980010986,
+          "peak": 0.8681515455245972,
+          "samples": 65632,
+          "frontendMs": 26.979999999981374,
+          "flowHostMs": 482.339999999851,
+          "vocoderAndWaitMs": 73.91500000003725
+        }
+      ]
+    }
+  ],
+  "selected": "point",
+  "sprintMs": 756.9399999999441,
+  "matrixMs": 636.5600000000559,
+  "pairedReduction": 0.22931804370208275,
+  "parity": true,
+  "hidden": false
+}

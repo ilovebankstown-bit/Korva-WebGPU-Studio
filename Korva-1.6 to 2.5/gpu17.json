@@ -1,0 +1,72 @@
+[
+  {
+    "version": "1.7",
+    "limit": 128,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": null,
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 4,
+    "initMs": 4273.75,
+    "synthMs": 34743.78999999998,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.4972156882286072,
+        "samples": 38192,
+        "frontendMs": 881.1699999999837,
+        "flowHostMs": 2191.1749999999884,
+        "vocoderAndWaitMs": 31658.705000000016
+      }
+    ],
+    "graph": "fusion17",
+    "samples": 38192,
+    "hash": "fb0eaad30c2e329c36ee1ca1540bb7010b9284a7cf7e513cae4717174b96eb63"
+  },
+  {
+    "version": "1.7",
+    "limit": 128,
+    "adapterInfo": {
+      "vendor": "google",
+      "architecture": "swiftshader",
+      "description": null,
+      "device": null,
+      "isFallbackAdapter": true,
+      "subgroupMinSize": 4,
+      "subgroupMaxSize": 4,
+      "maxInvocations": 256,
+      "timestampsSupported": true
+    },
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+    "trace": null,
+    "mode": "gpu",
+    "adapter": "swiftshader",
+    "threads": 4,
+    "initMs": 2759.9349999999977,
+    "synthMs": 79938.66999999998,
+    "runs": [
+      {
+        "sec": 1.3760417699813843,
+        "peak": 0.49721619486808777,
+        "samples": 38192,
+        "frontendMs": 923.9349999999977,
+        "flowHostMs": 3321.085000000021,
+        "vocoderAndWaitMs": 75689.79999999999
+      }
+    ],
+    "graph": "static15",
+    "samples": 38192,
+    "hash": "ed702235737464ccff292c75189cfb9c7d766937e01cc8d6c294adaa53cedb9b"
+  }
+]

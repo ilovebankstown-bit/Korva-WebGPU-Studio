@@ -1,0 +1,203 @@
+{
+  "settings": {
+    "trace": false,
+    "live": true,
+    "batching": "adaptive",
+    "path": "reference",
+    "limit": 32,
+    "graph": "fusion17",
+    "threads": 2,
+    "auto": false,
+    "lang": "vi",
+    "voice": "bao_kim",
+    "steps": 7,
+    "speed": 1.05,
+    "seed": 198,
+    "mode": "cpu"
+  },
+  "characters": 555,
+  "elapsedMs": 23787.890000000596,
+  "audioSeconds": 35.85469387755102,
+  "realTime": 1.928884007074974,
+  "gain": 1,
+  "fallback": "",
+  "version": "2.5",
+  "instanceId": "58978194-5093-41b5-a93a-43990343a0ab",
+  "requestIndex": 1,
+  "path": "reference",
+  "limit": 32,
+  "adapterInfo": null,
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.0 Safari/537.36",
+  "mode": "cpu",
+  "threads": 2,
+  "initMs": 5142.964999999851,
+  "synthMs": 18588.30999999959,
+  "runs": [
+    {
+      "characters": 60,
+      "bufferMs": 0,
+      "cost": {
+        "fixed": 1400,
+        "perChar": 12
+      },
+      "passMs": [
+        364.20999999996275,
+        414.49500000011176,
+        332.79999999981374,
+        313.4750000005588,
+        268.5,
+        273.14000000059605,
+        274.9850000003353
+      ],
+      "fenceMs": null,
+      "sec": 4.20017147064209,
+      "peak": 0.7282423973083496,
+      "samples": 182140,
+      "frontendMs": 137.43999999947846,
+      "flowHostMs": 2242.225000000559,
+      "vocoderAndWaitMs": 319.0800000000745
+    },
+    {
+      "characters": 136,
+      "bufferMs": 4155.1587301587315,
+      "cost": {
+        "fixed": 1495.5689858490566,
+        "perChar": 12.819162735849057
+      },
+      "passMs": [
+        791.3849999997765,
+        644.5949999997392,
+        514.6749999998137,
+        574.5950000006706,
+        545.7299999995157,
+        509.82500000018626,
+        557.7900000000373
+      ],
+      "fenceMs": null,
+      "sec": 10.249953269958496,
+      "peak": 0.7328054308891296,
+      "samples": 449817,
+      "frontendMs": 200.03000000026077,
+      "flowHostMs": 4139.174999999814,
+      "vocoderAndWaitMs": 682.2200000006706
+    },
+    {
+      "characters": 266,
+      "bufferMs": 10199.931972789118,
+      "cost": {
+        "fixed": 1701.3376892549222,
+        "perChar": 14.582894479327903
+      },
+      "passMs": [
+        883.9150000000373,
+        996.2000000001863,
+        915.3950000004843,
+        1246.1299999998882,
+        811.7999999998137,
+        863.9449999993667,
+        832.2599999997765
+      ],
+      "fenceMs": null,
+      "sec": 15.416272163391113,
+      "peak": 0.9076703786849976,
+      "samples": 675006,
+      "frontendMs": 219.6699999999255,
+      "flowHostMs": 6550.1349999997765,
+      "vocoderAndWaitMs": 1044.4350000005215
+    },
+    {
+      "characters": 90,
+      "bufferMs": 17675.26077097506,
+      "cost": {
+        "fixed": 1871.6080687704573,
+        "perChar": 16.042354875175345
+      },
+      "passMs": [
+        347.6450000004843,
+        340.5249999994412,
+        335.67500000074506,
+        336.6049999995157,
+        454.8849999997765,
+        347.45999999996275,
+        334.37000000011176
+      ],
+      "fenceMs": null,
+      "sec": 6.3283538818359375,
+      "peak": 0.8350369930267334,
+      "samples": 274229,
+      "frontendMs": 73.04000000003725,
+      "flowHostMs": 2497.7450000001118,
+      "vocoderAndWaitMs": 446.2400000002235
+    }
+  ],
+  "playback": {
+    "depth": 1,
+    "clips": [
+      {
+        "peak": 0.7282423973083496,
+        "gain": 1,
+        "index": 0,
+        "readyMs": 7895.515000000596,
+        "durationMs": 4130.158730158731,
+        "leadMs": null,
+        "gapMs": 0,
+        "at": 7.916882086167801
+      },
+      {
+        "peak": 0.7328054308891296,
+        "gain": 1,
+        "index": 1,
+        "readyMs": 12923.485000000335,
+        "durationMs": 10199.931972789116,
+        "leadMs": -874.8639455782286,
+        "gapMs": 874.8639455782286,
+        "at": 12.921904761904761
+      },
+      {
+        "peak": 0.9076703786849976,
+        "gain": 1,
+        "index": 2,
+        "readyMs": 20746.47000000067,
+        "durationMs": 15306.258503401361,
+        "leadMs": 2369.002267573698,
+        "gapMs": 0,
+        "at": 23.12183673469388
+      },
+      {
+        "peak": 0.8350369930267334,
+        "gain": 1,
+        "index": 3,
+        "readyMs": 23768.290000000037,
+        "durationMs": 6218.344671201814,
+        "leadMs": 14656.666666666666,
+        "gapMs": 0,
+        "at": 38.42809523809524
+      }
+    ],
+    "contextRate": 44100,
+    "totalGapMs": 874.8639455782286,
+    "completed": true
+  },
+  "pcmSHA256": "8390e67ba61ebb40b1183b3cdb25ad3d0f0ce409ce7528a341d41167ad330b2b",
+  "pageId": "e0dc4f6d-0ddb-43c2-adc0-ee5cea01d108",
+  "events": [
+    {
+      "event": "page opened",
+      "atMs": 67,
+      "navigation": "navigate",
+      "discarded": false
+    },
+    {
+      "event": "spawn",
+      "atMs": 213,
+      "key": "cpu/fusion17/32/2/false/false/reference"
+    },
+    {
+      "event": "completed",
+      "atMs": 44867,
+      "instanceId": "58978194-5093-41b5-a93a-43990343a0ab",
+      "requestIndex": 1,
+      "initMs": 5142.964999999851
+    }
+  ]
+}
