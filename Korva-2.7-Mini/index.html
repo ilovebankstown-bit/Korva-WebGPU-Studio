@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korva Studio 2.7 Mini · WebGPU TTS</title>
+<link rel="icon" href="data:,">
+<script src="coi-serviceworker.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ee;color:#173b36;font:16px system-ui,-apple-system,sans-serif}
+main{max-width:960px;padding:28px 20px;margin:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #cdd7cd;padding-bottom:18px}
+header strong{font-size:22px;letter-spacing:-0.6px;display:flex;gap:10px;align-items:center}
+i{display:inline-block;height:28px;width:28px;background:repeating-linear-gradient(90deg,#00856d 0 4px,transparent 4px 7px);clip-path:polygon(0 36%,20% 36%,20% 14%,43% 14%,43% 0,60% 0,60% 18%,80% 18%,80% 33%,100% 33%,100% 68%,80% 68%,80% 85%,60% 85%,60% 100%,43% 100%,43% 81%,20% 81%,20% 64%,0 64%)}
+small,footer,label,summary{font-size:13px;font-weight:500;color:#536860}
+h1{font:normal clamp(34px,5vw,52px)/1.1 Georgia,serif;letter-spacing:-1.5px;margin:28px 0 20px}
+section{background:#fffefa;border-radius:20px;border:1px solid #dde2d8;overflow:hidden;box-shadow:0 8px 30px #172c2310}
+article{padding:24px}
+.pill{font:12px monospace;letter-spacing:.6px;background:#e8f1eb;color:#173b36;padding:4px 10px;border-radius:999px}
+textarea{width:100%;min-height:150px;background:none;color:#193933;font:21px/1.55 Georgia,serif;resize:vertical;border:0;padding:8px 0;outline:none}
+select,input,button,a{font:inherit;color:inherit}
+select,input{background:#f4f6f1;border:1px solid #d9e0d8;border-radius:10px;padding:10px;width:100%;font-size:15px;color:#183933;margin-top:6px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 16px;border-top:1px solid #dde2d8;padding-top:16px}
+button,a.action{display:inline-flex;align-items:center;gap:6px;border:0;background:#006e5b;color:#fff;font-weight:600;padding:12px 20px;border-radius:999px;cursor:pointer;text-decoration:none;font-size:15px}
+button:disabled{opacity:.55;cursor:wait}
+button.alt{color:#173b36;background:#e5ece5}
+summary{cursor:pointer;padding:12px 0;user-select:none}
+details{border-top:1px solid #e6ebe3;padding:0 24px 12px}
+details.inner{padding:8px 0 0;border-top:1px solid #e6ebe3;margin-top:12px}
+#status{max-width:100%;overflow-wrap:anywhere;flex:1}
+aside{background:#123a34;color:#e5f9ed;padding:22px 24px}
+aside small{color:#c0ded0}
+canvas{width:100%;height:84px;display:block;margin:12px 0}
+audio{width:100%;height:42px}
+a.action{background:#caf4b9;color:#123a34}
+footer{margin:20px 0}
+pre{font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;margin-top:10px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #ced8ca}
+[hidden]{display:none!important}
+@media(max-width:640px){main{padding:14px}.grid{grid-template-columns:1fr}article{padding:16px}textarea{font-size:19px}#status{flex-basis:100%}}
+</style>
+<main>
+  <header>
+    <strong><i></i> Korva Studio <small>2.7 Mini</small></strong>
+    <span class="pill">OFFLINE WEBGPU · 44.1 kHz · 11.5M STUDENT Q8 · 52 MB</span>
+  </header>
+
+  <h1>Local Browser Voice Studio</h1>
+
+  <section>
+    <article>
+      <div class="row">
+        <label for="text">Script</label>
+        <div class="row">
+          <button id="demo" class="alt" style="padding:6px 12px;font-size:13px">Load sample passage</button>
+          <small id="count"></small>
+        </div>
+      </div>
+      <textarea id="text" spellcheck="false" maxlength="5000">Xin chào, hôm nay trời đẹp quá. Chúc bạn một ngày thật vui!</textarea>
+
+      <div class="grid">
+        <label>Voice<select id="voice"></select></label>
+        <label>Language
+          <select id="lang">
+            <option value="vi">Vietnamese</option>
+            <option value="en">English</option>
+          </select>
+        </label>
+        <label>Quality
+          <select id="steps">
+            <option value="5">Studio · 5 steps</option>
+            <option value="4">Balanced · 4 steps</option>
+            <option value="3" selected>Fast · 3 steps</option>
+            <option value="2">Ultra-Fast · 2 steps</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row" style="margin-top:16px">
+        <small role="status" id="status">Ready · models cache automatically on first run</small>
+        <button class="alt" id="stop" hidden>Stop</button>
+        <button class="alt" id="go">Generate WAV</button>
+        <button id="listen">Read aloud &nbsp; ▶</button>
+      </div>
+      <div style="margin-top:8px"><small id="liveinfo"></small></div>
+
+      <details class="inner">
+        <summary>Engine, narration &amp; cache settings</summary>
+        <div class="grid">
+          <label>Engine
+            <select id="mode">
+              <option value="auto">Auto · WebGPU first</option>
+              <option value="gpu">WebGPU + WASM</option>
+              <option value="cpu">CPU · WASM</option>
+            </select>
+          </label>
+          <label>Speed ×<input type="number" id="speed" min=".5" max="2" step=".05" value="1.05"></label>
+          <label>Noise seed<input type="number" id="seed" min="0" max="4294967295" value="198"></label>
+          <label>WASM threads
+            <select id="threads">
+              <option value="0">Automatic</option>
+              <option>8</option><option>6</option><option>4</option>
+              <option selected>2</option><option>1</option>
+            </select>
+          </label>
+          <label>GPU dispatch batch
+            <select id="limit">
+              <option value="32" selected>32 (default)</option>
+              <option value="64">64</option>
+              <option value="128">128</option>
+            </select>
+          </label>
+          <label>Narration batching
+            <select id="batching">
+              <option value="adaptive">Adaptive (recommended)</option>
+              <option value="whole">Whole · up to 300 chars (Vietnamese 110)</option>
+              <option value="split">Split · sentence by sentence</option>
+            </select>
+          </label>
+          <label>Playback start
+            <select id="depth">
+              <option value="1">After 1 clip (low latency)</option>
+              <option value="2">After 2 clips (extra buffer)</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <small id="device">WebGPU · 11.5M Student Q8 (~52 MB, 4 models, parallel cache)</small>
+          <div class="row">
+            <button id="release" class="alt" style="padding:8px 14px;font-size:13px">Release engine</button>
+            <button id="clearCache" class="alt" style="padding:8px 14px;font-size:13px">Clear model cache</button>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <aside id="result" hidden>
+      <div class="row">
+        <div><b id="who"></b><br><small id="meta"></small></div>
+        <a id="wav" class="action" download>Save WAV ↓</a>
+      </div>
+      <canvas width="1600" height="160" id="scope"></canvas>
+      <audio controls id="player"></audio>
+    </aside>
+
+    <details>
+      <summary>Developer benchmarks &amp; calibration</summary>
+      <p><small>Calibrate adaptive batching across 8 Vietnamese passages (30–300 chars) or inspect GPU shaders.</small></p>
+      <div class="row" style="justify-content:flex-start">
+        <button id="pair" class="alt">Test 8 lengths</button>
+        <button id="twice" class="alt">Read twice</button>
+        <button id="trace" class="alt">Profile shaders</button>
+        <a id="raw" hidden download="korva-2.7-bench.json" style="margin-left:auto">Save benchmark JSON</a>
+      </div>
+      <progress id="meter" hidden max="32" value="0" style="width:100%;margin-top:10px;accent-color:#006e5b"></progress>
+      <div style="overflow:auto">
+        <table id="results">
+          <thead><tr><th>Chars</th><th>Median</th><th>First PCM</th><th>Speed</th><th>Peak</th><th>Margin</th><th>≥3×</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div style="overflow:auto" id="kernels"></div>
+      <p id="outcome" role="status"></p>
+    </details>
+  </section>
+
+  <footer>
+    <span>Korva Studio 2.7 Mini · Based on <a href="https://github.com/dogenthq/KorvaTTS" target="_blank" rel="noopener">KorvaTTS</a> (Apache 2.0)</span>
+    <a id="report" download="korva-2.7-mini-run.json" hidden>Save run JSON</a>
+  </footer>
+
+  <details id="diag" hidden style="border:0;padding:0">
+    <summary>Run JSON details</summary>
+    <pre id="log"></pre>
+  </details>
+</main>
+<script type="module" src="studio27.mjs"></script>
+</html>
