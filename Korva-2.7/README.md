@@ -7,6 +7,9 @@ Self-contained, offline-capable browser voice studio built on [KorvaTTS](https:/
 - **86.7 MB Total Package (−79.1% vs FP32):** All 5 `.onnx` models and `ort-wasm-simd-threaded.asyncify.wasm` (`27.42 MB → 6.78 MB`) are stored as `.gz` and decompressed natively in-browser via `DecompressionStream('gzip')` on first load.
 - **FP16 Binary Voice Styles (`voice_styles/*.bin`):** All 10 voices converted from JSON (`2.59 MB`) to little-endian FP16 binary (`252.5 KB`, **−90.5%**, `25.3 KB` per voice, lazy-loaded on demand).
 - **Parallel Cache API Preload (`korva-v2.7`):** Fetches all 6 binaries concurrently via `Promise.all` (`99 ms` total cached fetch, **6 / 6 cached**, zero `.gz` network requests on reload).
+- **Vietnamese Number & Symbol Normalizer (`vi_norm.mjs`):** Automatically converts raw digits, dates (`25/12/2026`), times (`08:30`), prices (`150.000đ`, `$19.99`), ranges (`95–98%`), temperatures (`28,5°C`), letter-attached digits (`5lần`), versions (`v2.7`), and phone numbers into natural spoken Vietnamese.
+- **Drop-In Word-Level Caption Timing API (`align.mjs`):** Zero-import single-file module (`alignWords(pcm, sr, text, 'vi')`) + opt-in worker `timings: true` flag returning `[{ word, startMs, endMs, charStart, charEnd }]` in `< 1 ms` via PCM silence-gap snapping and syllable weighting.
+- **Hybrid WebGPU + WASM Pipeline:** `condition`, `fusion17` (7 steps with GPU-resident latents), and `vocoder` run on WebGPU; lightweight `duration_predictor` + INT8 `text_encoder` (~50 ms) run on WASM.
 - **Configurable GPU Dispatch Batch (`32 / 64 / 128`):** Exposed in the Engine drawer (`32` default for `fusion17` Mix Q8/Asym-Q4, tunable per GPU).
 - **Retuned v2.7 adaptive cost prior** (`400 ms + 6.5 ms/char`) and clean Studio UI.
 - **Proven `fusion17` Mix Q8/Asym-Q4 + INT8 vocoder (86.67 MB total, every file < 46 MB, zero `shader-f16`):**

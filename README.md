@@ -6,7 +6,7 @@ Independent local browser port of [KorvaTTS](https://github.com/dogenthq/KorvaTT
 
 All versions from **1.0** through **2.7** are included:
 
-- **[Korva-2.7/](Korva-2.7/)** *(Latest — self-contained & ready to run)*: **86.7 MB total** (−79.1% vs FP32!) with gzipped quantized ONNX models + gzipped WASM runtime (all `< 46 MB`, decompressed natively via `DecompressionStream('gzip')` into Browser Cache API), **FP16 binary voice styles** (`252 KB` for all 10 voices), tunable GPU dispatch limit (`32 / 64 / 128`), zero `shader-f16` required, and static web hosting (`_headers` + `coi-serviceworker.js`).
+- **[Korva-2.7/](Korva-2.7/)** *(Latest — self-contained & ready to run)*: **86.7 MB total** (−79.1% vs FP32!) with gzipped quantized ONNX models + gzipped WASM runtime (all `< 46 MB`, decompressed natively via `DecompressionStream('gzip')` into Browser Cache API), **FP16 binary voice styles** (`252 KB` for all 10 voices), built-in **Vietnamese number/date/range normalizer** (`vi_norm.mjs`), **single-file drop-in word-timing API** (`align.mjs`), tunable GPU dispatch limit (`32 / 64 / 128`), zero `shader-f16` required, and static web hosting (`_headers` + `coi-serviceworker.js`).
 - **[Korva-2.6/](Korva-2.6/)**: First compact 118 MB Mix Q8/Asym-Q4 release with sequential Cache API and fixed `limit=32`.
 - **[Korva-1.0/](Korva-1.0/) through [Korva-2.5/](Korva-2.5/)**: Historical FP32 release folders and `*.patch` builders. *(Large `onnx/*.onnx` FP32 binaries are excluded from Git; place v1.0 base FP32 models in `<version>/onnx/` to run v1.0–v2.5 locally.)*
 
@@ -122,11 +122,14 @@ All versions from **1.0** through **2.7** are included:
   - **NVIDIA GTX 1050 Ti (Pascal):** `800.7 ms` (5.13× RT) FP32 → **`467.8 ms` (8.79× RT)** v2.6 (**1.71× faster**, cold init `7.85 s → 3.82 s`)
   - **AMD Radeon RX 580 (Polaris):** `1,763.0 ms` (2.33× RT) FP32 → **`871.3 ms` (4.72× RT)** v2.6 (**2.02× faster**, cold init `3.91 s → 2.36 s`)
 
-### v2.7 — 86.7 MB Gzipped Package, Parallel Cache & FP16 Voices ([Korva-2.7/README.md](Korva-2.7/README.md))
+### v2.7 — 86.7 MB Gzipped Package, Parallel Cache, FP16 Voices, Number Normalizer & Word Timings ([Korva-2.7/README.md](Korva-2.7/README.md))
 - Losslessly compresses all 5 `.onnx` models and `ort-wasm-simd-threaded.asyncify.wasm` (`27.42 MB → 6.78 MB`) with `gzip -9`, decompressed natively in-browser via `DecompressionStream('gzip')` and cached as decompressed bytes in **Browser Cache API (`korva-v2.7`, 6 / 6 cached, `99 ms` reload fetch, zero network requests)**.
 - Converts all 10 voice styles from `.json` (`2.59 MB`) to little-endian **FP16 `.bin`** (`252.5 KB`, **−90.5%**, `25.3 KB`/voice), bringing total folder size to **86.67 MB (−79.1% vs 414.5 MB FP32)**.
+- Adds built-in **Vietnamese number/date/time/currency/range normalizer** ([vi_norm.mjs](Korva-2.7/vi_norm.mjs)) so raw digits (`25/12/2026`, `150.000đ`, `95–98%`, `5lần`, `28,5°C`, `v2.7`, phones) read naturally instead of garbling.
+- Adds **single-file, zero-import word-level caption timing API** ([align.mjs](Korva-2.7/align.mjs) + opt-in worker `timings: true`) using PCM silence-gap snapping + syllable weighting (`< 1 ms`, works at 44.1 kHz / 48 kHz with any TTS engine).
+- Hybrid execution: `condition`, `fusion17` (7 steps, GPU-resident latents), and `vocoder` run on **WebGPU**; lightweight `duration_predictor` + INT8 `text_encoder` (~50 ms) run on **WASM**.
 - Adds a **GPU dispatch batch selector (`32 / 64 / 128`)** in the Engine drawer (`32` default), retuned adaptive cost prior (`400 ms + 6.5 ms/char`), and `fetchMs` telemetry.
-- Live verified on **GTX 1050 Ti WebGPU**: **`392.4 ms`** warm synthesis (**`10.47×` real-time**, `0.40 s` wall time for `4.11 s` audio) and **CPU · WASM (6 threads)**: **`1.60×` real-time**.
+- Live verified on **GTX 1050 Ti WebGPU**: **`392.4 ms`** warm synthesis (**`10.47×` real-time**, up to **`14.14×`** in 8-length sweep, **`12.41×`** on 555-char live narration) and **CPU · WASM (6 threads)**: **`1.60×` real-time**.
 
 ## v2.7 vs v2.5 Profile (86.7 MB, Up to 14.14× Real-Time)
 
