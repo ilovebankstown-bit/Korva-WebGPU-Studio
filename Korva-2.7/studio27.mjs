@@ -111,7 +111,7 @@ function run(opts, start, fallback = '') {
           if (d.needLead) w.postMessage({ kind: 'lead', ms: live.buffered() });
         } catch (e) { return fail(e.message); }
       }
-      if (count && !live) parts.push(new Float32Array(Math.round(sr * 0.3)));
+      if (count && !live && !d.joined) parts.push(new Float32Array(Math.round(sr * 0.3)));
       parts.push(d.pcm); count++;
       return;
     }
@@ -282,7 +282,7 @@ $('pair').onclick = async () => {
         if (d.pcm) clips.push({ pcm: d.pcm, sr: d.sr, readyMs: performance.now() - at });
         if (d.done) { clearTimeout(timer); resolve(d.stats); }
       };
-      w.postMessage({ ...opts, text, batching });
+      w.postMessage({ ...opts, text, batching, raw: true });
     });
     const responseMs = performance.now() - at;
     r.instanceId ??= stats.instanceId;

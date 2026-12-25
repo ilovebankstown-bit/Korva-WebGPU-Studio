@@ -1,5 +1,6 @@
 import { plan, take } from './plan26.mjs';
 import { normalizeVi } from './vi_norm.mjs';
+import { splitVi } from './split_vi.mjs';
 import { alignWords } from './align.mjs';
 import { identity, profile, begin, stage, finish } from './trace22.mjs';
 import * as ort from './vendor/ort.webgpu.min.mjs';
@@ -172,7 +173,13 @@ async function synth(o) {
   if (cold) await init(o.mode, o.auto);
   begin();
   const start = now(), sr = cfg.ae.sample_rate;
-  const seq = o.live && o.batching !== 'whole' ? plan(o.text, o.batching) : split(o.live ? o.text.replace(/\s+/g, ' ') : o.text);
+  // `raw` keeps text as given, so the benchmark measures one clip per passage.
+  const phrases = o.lang === 'vi' && !o.raw
+    ? o.text.split(o.live && o.batching === 'split' ? /\n+|(?<=[.!?])\s+/ : /\n\s*\n+/).flatMap(t => splitVi(t))
+    : null;
+  if (phrases && !phrases.length) throw Error('Please enter readable text.');
+  const seq = phrases ? phrases.map(p => p.text)
+    : o.live && o.batching !== 'whole' ? plan(o.text, o.batching) : split(o.live ? o.text.replace(/\s+/g, ' ') : o.text);
   const noise = gaussian(o.seed), runs = [];
   if (!styles.has(o.voice)) {
     const res = await fetch('voice_styles/' + o.voice + '.bin');
@@ -188,14 +195,16 @@ async function synth(o) {
   const { style_ttl, style_dp } = styles.get(o.voice);
   let bufferMs = 0;
   let cost = { ...(o.model || { fixed: 400, perChar: 6.5 }) };
-  const adaptive = o.live && o.batching === 'adaptive';
+  const adaptive = !phrases && o.live && o.batching === 'adaptive';
 
   for (let ix = 0; seq.length; ix++) {
     const str = adaptive ? take(seq, ix, bufferMs, cost) : seq.shift();
     const count = ix + 1 + seq.length;
     stage('frontend');
     const t = now();
-    const ids = Array.from(normalized(str, o.lang), c => table[c.codePointAt(0)]).filter(i => i >= 0);
+    // A comma keeps the voice from ending the sentence at a mid-sentence break.
+    const spoken = phrases?.[ix].open && /[\p{L}\p{M}\p{N}]$/u.test(str) ? str + ',' : str;
+    const ids = Array.from(normalized(spoken, o.lang), c => table[c.codePointAt(0)]).filter(i => i >= 0);
     if (!ids.length) throw Error('Please enter readable text.');
     const base = { text_ids: new ort.Tensor('int64', BigInt64Array.from(ids, BigInt), [1, ids.length]), text_mask: mask(ids.length) };
     const { duration } = await session.duration_predictor.run({ ...base, style_dp });
@@ -255,7 +264,7 @@ async function synth(o) {
     const ratio = Math.min(2, Math.max(0.5, (now() - t) / (cost.fixed + cost.perChar * str.length)));
     const kCost = 0.75 + 0.25 * ratio;
     cost = { fixed: cost.fixed * kCost, perChar: cost.perChar * kCost };
-    postMessage({ pcm, sr, index: ix, total: count, text: str, words, needLead: !!next }, [pcm.buffer]);
+    postMessage({ pcm, sr, index: ix, total: count, text: str, words, needLead: !!next, joined: !!phrases?.[ix - 1]?.open }, [pcm.buffer]);
     if (next) bufferMs = await next;
   }
 
