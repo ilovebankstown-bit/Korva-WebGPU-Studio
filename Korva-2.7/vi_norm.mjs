@@ -67,8 +67,18 @@ function viDecimal(intPart, fracPart) {
   return intWords + ' phẩy ' + fracWords;
 }
 
+// Words before "24/7" or "1/2" that mark it as a calendar date.
+const DATE_CUE = /(?:^|[^\p{L}])(?:ngày|hôm|sáng|trưa|chiều|tối|(?<!ngày )đêm|mùng|mồng|từ|đến|tới|trước|sau|vào|chủ nhật|thứ (?:hai|ba|tư|năm|sáu|bảy|[2-7]))[\s,(]*$/iu;
+// Nouns after "1/2" that mark it as a fraction.
+const FRACTION_UNIT = /^\s?(?:cốc|ly|chén|bát|thìa|muỗng|lít|kg|km|ml|cân|lạng|mét|quả|trái|củ|cái|chiếc|miếng|gói|hộp|chai|ổ|phần|số|tổng|diện tích|dân số|quãng đường|chặng đường|thời gian)(?![\p{L}\d])/iu;
+
 export function normalizeVi(text) {
-  let s = text;
+  let s = text.normalize('NFC');
+
+  // 0. Drop unambiguous thousands separators: $1,000 / $1.000 / 1,250,000
+  //    A lone "1,250" stays a decimal, as Vietnamese uses the comma for decimals.
+  s = s.replace(/\$[1-9]\d{0,2}(?:(?:,\d{3})+|(?:\.\d{3})+)(?!\d)/g, m => m.replace(/[.,]/g, ''));
+  s = s.replace(/(?<![\d.,])[1-9]\d{0,2}(?:,\d{3}){2,}(?!,?\d)/g, m => m.replaceAll(',', ''));
 
   // 1. Version numbers: v2.7, v1.1.0 -> vê hai chấm bảy
   s = s.replace(/\b[vV](\d+(?:\.\d+)+)\b/g, (_, ver) =>
@@ -84,6 +94,23 @@ export function normalizeVi(text) {
   // 3. Full dates: 25/12/2026 or 25-12-2026
   s = s.replace(/\b(0?[1-9]|[12]\d|3[01])[/-](0?[1-9]|1[0-2])[/-](\d{4})\b/g, (_, d, m, y) =>
     `${viInt(d)} tháng ${viInt(m)} năm ${viInt(y)}`
+  );
+
+  // 3b. ISO dates: 2026-12-25
+  s = s.replace(/(?<![\d-])([12]\d{3})-(0?[1-9]|1[0-2])-(0?[1-9]|[12]\d|3[01])(?![\d-])/g, (_, y, m, d) =>
+    `${viInt(d)} tháng ${viInt(m)} năm ${viInt(y)}`
+  );
+
+  // 3c. "24/7" (round the clock), unless context makes it 24 July
+  s = s.replace(/(?<![\d/.,-])24\/7(?![\d/]|\s?[–‑—-]\s?\d)/g, (m, at, all) =>
+    DATE_CUE.test(all.slice(0, at)) ? m : 'hai mươi tư trên bảy'
+  );
+
+  // 3d. Fractions before a unit: 1/2 cốc, 3/4 kg
+  s = s.replace(/(?<![\d/.,-])(\d{1,2})\/(\d{1,2})(?![\d/])/g, (m, a, b, at, all) =>
+    +a > 0 && +a < +b && !DATE_CUE.test(all.slice(0, at)) && FRACTION_UNIT.test(all.slice(at + m.length))
+      ? `${viInt(a)} phần ${+b === 4 ? 'tư' : viInt(b)}`
+      : m
   );
 
   // 4. Short dates: 25/12
