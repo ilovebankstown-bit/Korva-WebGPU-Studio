@@ -6,7 +6,7 @@ import { identity, profile, begin, stage, finish } from './trace22.mjs';
 import * as ort from './vendor/ort.webgpu.min.mjs';
 
 // Adapted from dogenthq/KorvaTTS 0.1.3, Apache-2.0. See NOTICE.
-const CACHE_NAME = 'korva-v2.7-mini';
+const CACHE_NAME = 'korva-v2.7-mini-v2';
 const instanceId = crypto.randomUUID();
 const params = new URL(location.href).searchParams;
 const requested = Number(params.get('limit'));

@@ -1,7 +1,7 @@
 import { fixtures } from './fixtures25.mjs';
 import { fit } from './plan26.mjs';
 
-const CACHE_NAME = 'korva-v2.7-mini';
+const CACHE_NAME = 'korva-v2.7-mini-v2';
 let calibration;
 const modelKey = o => [o.mode, o.threads, o.limit, o.lang, o.voice, o.steps, o.speed].join('/');
 const $ = id => document.getElementById(id);
@@ -130,7 +130,7 @@ function run(opts, start, fallback = '') {
     $('wav').download = 'Korva-2.7-Mini-' + opts.voice + '.wav';
     $('who').textContent = $('voice').selectedOptions[0].text;
     const elapsed = performance.now() - start;
-    $('meta').textContent = `${seconds.toFixed(2)} s · ${opts.mode === 'gpu' ? 'WebGPU' : 'CPU WASM'} · ${opts.steps} steps · 11.5M Student Q8 · limit ${opts.limit}`;
+    $('meta').textContent = `${seconds.toFixed(2)} s · ${opts.mode === 'gpu' ? 'WebGPU' : 'CPU WASM'} · ${opts.steps} steps · 21.8M Student Q8 · limit ${opts.limit}`;
     $('result').hidden = false;
     draw(pcm);
     deviceLabel(d.stats);
@@ -259,7 +259,7 @@ $('pair').onclick = async () => {
   const r = { version: '2.7-mini', settings: opts, rows: [], scores: [], finished: false, hidden: document.hidden };
   $('player').pause(); stopLive(); reset('batch test'); busy(true); $('kernels').replaceChildren();
   $('meter').hidden = false; $('meter').value = 0; $('raw').download = 'Korva-2.7-Mini-Bench-' + Date.now() + '.json';
-  $('report').hidden = true; $('outcome').textContent = 'Warming 11.5M Student Q8 engine…'; render(r);
+  $('report').hidden = true; $('outcome').textContent = 'Warming 21.8M Student Q8 engine…'; render(r);
 
   let rejectNow, stopped = false, w;
   const refs = {};
