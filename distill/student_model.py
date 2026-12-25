@@ -44,14 +44,28 @@ PRESETS = {
 }
 
 
-def build_rope(seq_len: int, head_dim: int, device: torch.device, dtype: torch.dtype, base: float = 10000.0, scale: float = 10.0):
+def build_fractional_rope(
+    seq_len: int,
+    mask: torch.Tensor | None,
+    head_dim: int,
+    device: torch.device,
+    dtype: torch.dtype,
+    base: float = 10000.0,
+    scale: float = 10.0,
+):
+    """Exact Supertonic 3 / KorvaTTS fractional RoPE: angle(i, k) = (i / len) * (scale / base^(k/half))."""
     half = head_dim // 2
-    inv_freq = 1.0 / (base ** (torch.arange(0, half, device=device, dtype=torch.float32) / half))
-    pos = torch.arange(seq_len, device=device, dtype=torch.float32) / scale
-    angles = torch.outer(pos, inv_freq)  # [L, half]
-    cos = torch.cos(angles).to(dtype)[None, None, :, :]  # [1, 1, L, half]
-    sin = torch.sin(angles).to(dtype)[None, None, :, :]
-    return cos, sin
+    theta = scale / (base ** (torch.arange(0, half, device=device, dtype=torch.float32) / half))  # [half]
+    pos = torch.arange(seq_len, device=device, dtype=torch.float32)  # [L]
+    if mask is not None:
+        # mask: [B, 1, L] -> lengths: [B, 1]
+        lengths = mask.sum(dim=-1).clamp(min=1.0).float()  # [B, 1]
+        frac_pos = pos[None, :] / lengths  # [B, L]
+    else:
+        frac_pos = (pos / float(max(seq_len, 1)))[None, :]  # [1, L]
+    # Pure broadcast multiply (exports as Mul, never Einsum)
+    angles = frac_pos[:, None, :, None] * theta[None, None, None, :]  # [B, 1, L, half]
+    return torch.cos(angles).to(dtype), torch.sin(angles).to(dtype)
 
 
 def apply_rope(x: torch.Tensor, cos: torch.Tensor, sin: torch.Tensor) -> torch.Tensor:
@@ -141,8 +155,8 @@ class CrossAttention1D(nn.Module):
         v = self.v_proj(kv_in).view(B, T_k, self.n_heads, self.head_dim).transpose(1, 2)
 
         if self.use_rope:
-            cos_q, sin_q = build_rope(T_q, self.head_dim, x.device, q.dtype, self.rotary_base, self.rotary_scale)
-            cos_k, sin_k = build_rope(T_k, self.head_dim, x.device, k.dtype, self.rotary_base, self.rotary_scale)
+            cos_q, sin_q = build_fractional_rope(T_q, x_mask, self.head_dim, x.device, q.dtype, self.rotary_base, self.rotary_scale)
+            cos_k, sin_k = build_fractional_rope(T_k, kv_mask, self.head_dim, x.device, k.dtype, self.rotary_base, self.rotary_scale)
             q = apply_rope(q, cos_q, sin_q)
             k = apply_rope(k, cos_k, sin_k)
 

@@ -250,7 +250,10 @@ def main():
                 v_pred = model(zt, te, style, l_mask, t_mask, t)
                 diff = (v_pred - v_target) * l_mask
                 denom = l_mask.sum() * 144.0 + 1e-6
-                loss = diff.abs().sum() / denom + 0.5 * (diff.pow(2).sum() / denom)
+                # Velocity L1 + MSE + endpoint x1 reconstruction L1 (reduces latent noise)
+                x1_pred = zt + (1.0 - t[:, None, None]) * v_pred
+                x1_l1 = ((x1_pred - x1) * l_mask).abs().sum() / denom
+                loss = diff.abs().sum() / denom + 0.5 * (diff.pow(2).sum() / denom) + 0.25 * x1_l1
 
             scaler.scale(loss).backward()
             scaler.unscale_(opt)
