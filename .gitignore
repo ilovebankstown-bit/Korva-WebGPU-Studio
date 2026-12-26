@@ -17,6 +17,13 @@ Korva-2.5-q4/
 **/__pycache__/
 *.py[cod]
 
+# Local distillation datasets, checkpoints, and training venv
+.venv-train/
+.venv-cache/
+distill/runs/
+distill/data*/
+distill/corpus_*.txt
+
 # OS clutter
 .DS_Store
 Thumbs.db

@@ -159,6 +159,7 @@ def main():
     ap.add_argument("--preset", choices=list(PRESETS.keys()), default="small")
     ap.add_argument("--epochs", type=int, default=120)
     ap.add_argument("--batch-size", type=int, default=32)
+    ap.add_argument("--grad-accum", type=int, default=1, help="Gradient accumulation steps")
     ap.add_argument("--lr", type=float, default=5e-4)
     ap.add_argument("--ema-decay", type=float, default=0.998)
     ap.add_argument("--num-workers", type=int, default=2)
@@ -199,7 +200,8 @@ def main():
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, betas=(0.9, 0.98), weight_decay=1e-2)
     scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
 
-    total_steps = max(1, args.epochs * len(train_loader))
+    steps_per_epoch = max(1, len(train_loader) // max(1, args.grad_accum))
+    total_steps = max(1, args.epochs * steps_per_epoch)
     warmup_steps = min(500, total_steps // 10)
 
     def lr_lambda(step: int) -> float:
@@ -233,7 +235,9 @@ def main():
         train_loss_sum = 0.0
         n_batches = 0
 
-        for te, style, z0, x1, t_mask, l_mask in train_loader:
+        opt.zero_grad(set_to_none=True)
+        accum = max(1, args.grad_accum)
+        for b_idx, (te, style, z0, x1, t_mask, l_mask) in enumerate(train_loader):
             te = te.to(device, non_blocking=True)
             style = style.to(device, non_blocking=True)
             z0 = z0.to(device, non_blocking=True)
@@ -245,7 +249,6 @@ def main():
             zt = (1.0 - t[:, None, None]) * z0 + t[:, None, None] * x1
             v_target = x1 - z0
 
-            opt.zero_grad(set_to_none=True)
             with torch.amp.autocast("cuda", dtype=torch.float16, enabled=use_amp):
                 v_pred = model(zt, te, style, l_mask, t_mask, t)
                 diff = (v_pred - v_target) * l_mask
@@ -255,17 +258,19 @@ def main():
                 x1_l1 = ((x1_pred - x1) * l_mask).abs().sum() / denom
                 loss = diff.abs().sum() / denom + 0.5 * (diff.pow(2).sum() / denom) + 0.25 * x1_l1
 
-            scaler.scale(loss).backward()
-            scaler.unscale_(opt)
-            torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-            scaler.step(opt)
-            scaler.update()
-            sched.step()
-            update_ema(ema_model, model, args.ema_decay)
-
+            scaler.scale(loss / accum).backward()
             train_loss_sum += float(loss.item())
             n_batches += 1
-            global_step += 1
+
+            if (b_idx + 1) % accum == 0 or (b_idx + 1) == len(train_loader):
+                scaler.unscale_(opt)
+                torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+                scaler.step(opt)
+                scaler.update()
+                opt.zero_grad(set_to_none=True)
+                sched.step()
+                update_ema(ema_model, model, args.ema_decay)
+                global_step += 1
 
         # Validation with EMA weights
         ema_model.eval()

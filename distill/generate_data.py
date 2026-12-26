@@ -18,6 +18,15 @@ from pathlib import Path
 from typing import List, Tuple
 
 import numpy as np
+try:
+    import torch as _torch
+    _tlib = os.path.join(os.path.dirname(_torch.__file__), "lib")
+    if os.path.isdir(_tlib):
+        os.environ["PATH"] = _tlib + os.pathsep + os.environ.get("PATH", "")
+        if hasattr(os, "add_dll_directory"):
+            os.add_dll_directory(_tlib)
+except Exception:
+    pass
 import onnxruntime as ort
 
 
